@@ -4779,3 +4779,119 @@ class TestBatch72CredelioQuattro:
         assert "同定された寄生虫に応じた適切な駆虫薬" not in e["treatment_ja"]
         assert "credelio_quattro" in [x["id"] for x in find_drugs_in_text(e["treatment_ja"])]
         assert "praziquantel" in [x["id"] for x in find_drugs_in_text(e["treatment_ja"])]
+
+
+class TestBatch92EcgPmsgSerotropin:
+    """eCG／PMSG（セロトロピン） — 犬の精巣下降不全が効能に入る唯一の国内製剤。
+
+    収載前は、停留精巣エントリが「ホルモン療法は推奨されない」と書くだけで、
+    それでも投与を選ぶ臨床家が用量にたどり着けなかった（referenced-but-absent）。
+    """
+
+    def test_entry_present_with_bilingual_label_dosing(self):
+        from api.drug_dictionary import DRUGS
+
+        drug = next((d for d in DRUGS if d["id"] == "ecg_pmsg"), None)
+        assert drug is not None, "eCG／PMSG が薬品辞書に収載されていない"
+        assert drug["category"] == "reproductive_hormones"
+
+        for species in ("dog", "horse"):
+            info = drug["species_info"][species]
+            assert info["safe"] is True
+            for field in ("dosage", "dosage_ja", "notes", "notes_ja"):
+                assert info.get(field), f"{species}.{field} が空"
+
+        dog = drug["species_info"]["dog"]
+        # 添付文書の用量と溶解後濃度
+        assert "50-200" in dog["dosage"] and "50-200単位" in dog["dosage_ja"]
+        assert "200 IU/mL" in dog["dosage"] or "200単位/mL" in dog["dosage_ja"]
+        assert "0.25 mL" in dog["dosage"] or "0.25mL" in dog["dosage_ja"]
+
+    def test_dog_notes_carry_the_definitional_safety_facts(self):
+        from api.drug_dictionary import DRUGS
+
+        drug = next(d for d in DRUGS if d["id"] == "ecg_pmsg")
+        notes_ja = drug["species_info"]["dog"]["notes_ja"]
+        notes_en = drug["species_info"]["dog"]["notes"]
+
+        # 第一選択は外科であること
+        assert "両側精巣摘出" in notes_ja
+        assert "NOT the recommended" in notes_en
+        # 鼠径型限定・適期・挙睾除外
+        assert "鼠径型" in notes_ja and "腹腔内型は反応しない" in notes_ja
+        assert "8-16週齢" in notes_ja
+        assert "挙睾" in notes_ja and "retractile" in notes_en
+        # 増量してはならない薬理学的根拠
+        assert "増量してはならない" in notes_ja
+        assert "遺伝形質" in notes_ja
+
+    def test_mechanism_states_insl3_is_not_acutely_lh_regulated(self):
+        """増量が無意味である理由（INSL3 は LH の急性調節を受けない）が機序に書かれていること。"""
+        from api.drug_dictionary import DRUGS
+
+        drug = next(d for d in DRUGS if d["id"] == "ecg_pmsg")
+        assert "INSL3" in drug["mechanism"] and "INSL3" in drug["mechanism_ja"]
+        assert "RXFP2" in drug["mechanism_ja"]
+        assert "急性の調節を受けず" in drug["mechanism_ja"]
+
+    def test_cat_is_gated_off_with_no_label_indication(self):
+        from api.drug_dictionary import DRUGS
+
+        drug = next(d for d in DRUGS if d["id"] == "ecg_pmsg")
+        cat = drug["species_info"]["cat"]
+        assert cat["safe"] is False
+        assert "確立されていない" in cat["dosage_ja"]
+        assert "hCG" in cat["dosage_ja"]
+
+    def test_search_resolves_brand_and_generic_names(self):
+        from api.drug_dictionary import search_drugs
+
+        for query in ("セロトロピン", "血清性性腺刺激ホルモン", "PMSG", "せろとろぴん"):
+            hits = search_drugs(query)
+            assert any(d["id"] == "ecg_pmsg" for d in hits), f"{query} で引けない"
+
+    def test_no_electrocardiogram_false_positive_chips(self):
+        """bare「ECG」は心電図。治療文の ECG 言及に薬品チップが付いてはならない。"""
+        from api.drug_dictionary import find_drugs_in_text
+
+        for text in (
+            "Monitor ECG continuously during infusion; ECG changes indicate hyperkalemia.",
+            "心電図（ECG）モニタリングを継続する。ECG異常があれば高カリウム血症を疑う。",
+            "Perform an echocardiogram and ECG before anaesthesia.",
+        ):
+            hits = find_drugs_in_text(text)
+            assert not any(d["id"] == "ecg_pmsg" for d in hits), f"ECG誤チップ: {text}"
+
+    def test_text_matcher_resolves_serotropin_from_treatment_text(self):
+        from api.drug_dictionary import find_drugs_in_text
+
+        for text in (
+            "精巣下降不全にはセロトロピン 50-200単位を皮下投与する。",
+            "血清性性腺刺激ホルモン（PMSG）500単位を筋注。",
+        ):
+            hits = find_drugs_in_text(text)
+            assert any(d["id"] == "ecg_pmsg" for d in hits), f"解決できない: {text}"
+
+    def test_canine_cryptorchidism_entry_carries_the_numbers_but_keeps_the_stance(self):
+        """停留精巣エントリ: 用量は示すが「非推奨・外科が第一選択」は後退させない。"""
+        import json
+
+        with open("diseases_all_species.json", encoding="utf-8") as fh:
+            data = json.load(fh)
+        entry = next(e for e in data if e.get("name") == "Cryptorchidism" and e.get("species") == "Dog")
+
+        ja = entry["treatment_ja"]
+        en = entry["treatment"]
+
+        # スタンスは維持
+        assert "両精巣摘出（去勢）を推奨" in ja
+        assert "推奨されない" in ja
+        assert "NOT recommended" in en
+        # 具体値が入っている
+        assert "セロトロピン" in ja and "50-200単位" in ja
+        assert "44 IU/kg" in ja and "44 IU/kg" in en
+        # 適応の限定
+        assert "鼠径型に限る" in ja and "8-16週齢" in ja
+        # 客観的な有効率（ヒト外挿であることを明示）
+        assert "ヒト小児" in ja and "約20%" in ja
+        assert "no canine randomised trial" in en

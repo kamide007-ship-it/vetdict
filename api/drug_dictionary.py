@@ -115,6 +115,7 @@ from api.drug_batch_88 import DRUGS_BATCH_88
 from api.drug_batch_89 import DRUGS_BATCH_89
 from api.drug_batch_90 import DRUGS_BATCH_90
 from api.drug_batch_91 import DRUGS_BATCH_91
+from api.drug_batch_92 import DRUGS_BATCH_92
 from api.drug_brand_names import BRAND_NAME_ALIASES
 
 drug_bp = Blueprint("drug_dictionary", __name__)
@@ -11147,6 +11148,13 @@ for _drug91 in DRUGS_BATCH_91:
     if _drug91["id"] not in _drug_index:
         DRUGS.append(_drug91)
         _drug_index[_drug91["id"]] = _drug91
+
+# Batch 92 (2026-12 第84弾: eCG／PMSG（血清性性腺刺激ホルモン・セロトロピン） — 犬の精巣下降不全が
+# 効能に入る唯一の国内製剤なのに未収載だった referenced-but-absent）
+for _drug92 in DRUGS_BATCH_92:
+    if _drug92["id"] not in _drug_index:
+        DRUGS.append(_drug92)
+        _drug_index[_drug92["id"]] = _drug92
 
 # ---------------------------------------------------------------------------
 # 動物種カバレッジ自動拡張: 類似種への自動展開で「✕」表示を低減
