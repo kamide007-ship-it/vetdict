@@ -89,5 +89,16 @@ class TestCheckerCandidateJump:
         assert ".disease-result.chat-card-flash" in CSS
 
     def test_sw_bumped(self):
+        """SW は round58 の v198 以降であること。
+
+        以前は "vetdict-v198" を完全一致で固定していたため、後続セッションが
+        静的資産を変更して CACHE_NAME を正しくインクリメントするたびに失敗していた。
+        意図（この回の静的変更に対して SW が bump 済みであること）は保ったまま、
+        下限比較に変更する。
+        """
+        import re
+
         sw = (ROOT / "static" / "sw.js").read_text(encoding="utf-8")
-        assert "vetdict-v198" in sw
+        m = re.search(r"const CACHE_NAME = 'vetdict-v(\d+)'", sw)
+        assert m, "sw.js に CACHE_NAME が見つからない"
+        assert int(m.group(1)) >= 198, f"CACHE_NAME が v198 未満: v{m.group(1)}"
