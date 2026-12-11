@@ -60,13 +60,27 @@ app.secret_key = _secret
 app.VERSION = VERSION  # Make VERSION available to decorators
 
 _allowed_origins = os.getenv("CORS_ALLOWED_ORIGINS", "").strip()
+
+# 南相馬アニマルクリニックのホームページに置く「症状の相談」チャットボットからの呼び出し。
+# 許可するのは症状チャット（/api/diagnostic-chat/）だけで、ほかの API（決済など）は広げない。
+CLINIC_SITE_ORIGINS = ["https://www.minamisoma-vet.com", "https://minamisoma-vet.com"]
+CLINIC_CHAT_RESOURCE = r"/api/diagnostic-chat/*"
+
+
+def _cors_resources(base_origins):
+    """API ごとの CORS 許可を返す（flask-cors は長いパターンから順に当てるので、チャットの方が優先される）。"""
+    base = [o.strip() for o in base_origins if o and o.strip()]
+    chat = base + [o for o in CLINIC_SITE_ORIGINS if o not in base]
+    return {CLINIC_CHAT_RESOURCE: {"origins": chat}, r"/api/*": {"origins": base}}
+
+
 if _allowed_origins:
-    CORS(app, resources={r"/api/*": {"origins": _allowed_origins.split(",")}})
+    CORS(app, resources=_cors_resources(_allowed_origins.split(",")))
 elif is_debug_mode_enabled():
     CORS(app)
     logger.warning("CORS_ALLOWED_ORIGINS not set — allowing all origins (debug mode only)")
 else:
-    CORS(app, resources={r"/api/*": {"origins": ["https://vetdict.info"]}})
+    CORS(app, resources=_cors_resources(["https://vetdict.info"]))
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 TEMPLATES_DIR = str(ROOT_DIR / "templates")
