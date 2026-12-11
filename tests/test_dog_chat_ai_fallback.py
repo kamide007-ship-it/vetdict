@@ -42,10 +42,13 @@ def test_dog_lameness_returns_candidates_with_ai_enabled(monkeypatch):
     assert matches, "候補が0件にならないこと"
 
 
-def test_fallback_is_disabled_when_calling_the_extractor(monkeypatch):
-    fake = _with_ai(monkeypatch, [], "claude_failed")
-    dc.extract_symptoms_from_text("吐いています")
-    assert fake.calls and fake.calls[0].get("allow_fallback") is False
+def test_naive_fallback_result_is_ignored_even_when_manual_finds_nothing(monkeypatch):
+    # 抽出器の素朴な部分一致（AI失敗時の代替）は、予備としても使わない。
+    # 抽出器へは allow_fallback=True のまま渡す（失敗結果をキャッシュしない分岐を保つ）。
+    fake = _with_ai(monkeypatch, ["lameness_or_limping"], "manual_alias")
+    got = dc.extract_symptoms_from_text("ふむふむ、なんとなく様子が違う気がする")
+    assert got == []
+    assert fake.calls and fake.calls[0].get("allow_fallback") is True
 
 
 def test_real_model_output_only_used_when_manual_finds_nothing(monkeypatch):

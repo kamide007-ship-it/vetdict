@@ -895,7 +895,9 @@ def extract_symptoms_from_text(text: str) -> list:
                     text=text,
                     patient_species="dog",
                     language="auto",
-                    allow_fallback=False,
+                    # 失敗時の結果をキャッシュしない従来の分岐を保つため True のまま。
+                    # 素朴な部分一致の代替結果は下の method 判定で使わない。
+                    allow_fallback=True,
                 )
                 symptoms = result.get("symptoms", [])
                 method = result.get("method", "unknown")
