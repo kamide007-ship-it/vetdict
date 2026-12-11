@@ -879,7 +879,14 @@ def extract_symptoms_from_text(text: str) -> list:
     Returns:
         List of matched symptom IDs
     """
-    # Attempt AI extraction if enabled
+    # Attempt AI extraction if enabled.
+    # 2026-12: AI の結果はここでは返さず、下の手動抽出（最長一致・否定ガード・
+    # 丁寧語正規化・レガシー語彙へのフォールバック）で何も取れなかった時の
+    # 予備としてだけ使う。以前は AI 側が何か返すとそのまま返しており、AI が
+    # 失敗した時の素朴な部分一致（_manual_extraction）が lameness_or_limping
+    # など犬の旧語彙に無いIDを返して、本番の犬のチャットが候補0件になっていた
+    # （例:「後ろ足を引きずっています」）。
+    _ai_symptoms: list = []
     if _AI_EXTRACTION_ENABLED:
         extractor = _get_ai_extractor()
         if extractor:
@@ -888,18 +895,19 @@ def extract_symptoms_from_text(text: str) -> list:
                     text=text,
                     patient_species="dog",
                     language="auto",
+                    # 失敗時の結果をキャッシュしない従来の分岐を保つため True のまま。
+                    # 素朴な部分一致の代替結果は下の method 判定で使わない。
                     allow_fallback=True,
                 )
                 symptoms = result.get("symptoms", [])
                 method = result.get("method", "unknown")
                 confidence = result.get("confidence", 0.0)
                 logger.info(f"Symptom extraction: method={method} confidence={confidence} symptoms={len(symptoms)}")
-                if symptoms:
-                    return symptoms
-                # If AI found no symptoms but no error, continue to manual fallback
+                # 実際のモデル出力だけを予備に残す（素朴な部分一致の代替結果は使わない）
+                if method == "claude" and symptoms:
+                    _ai_symptoms = [str(s) for s in symptoms]
             except Exception as e:
                 logger.warning("AI extraction failed, falling back to manual: %s", e)
-                # Fall through to manual extraction
 
     # Manual extraction (original algorithm)
     from api.chat.symptom_extractor import normalize_chat_text
@@ -1224,6 +1232,13 @@ def extract_symptoms_from_text(text: str) -> list:
                     _ep >= 0 and not is_negated_mention(frag, _ep + len(_ne))
                 ):
                     matched_symptoms.add(symptom["id"])
+
+    # 手動抽出で何も取れなかった時だけ、AI の結果を旧語彙に寄せて使う
+    if not matched_symptoms and _ai_symptoms:
+        for sid in _ai_symptoms:
+            resolved = _resolve_legacy_id(sid)
+            if resolved:
+                matched_symptoms.add(resolved)
 
     # 部位特異的な所見は同部位の汎用IDを包含する（種別経路と同じ _SUBSUMES）
     from api.chat.symptom_extractor import _SUBSUMES
