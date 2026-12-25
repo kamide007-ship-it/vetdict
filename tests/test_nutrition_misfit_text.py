@@ -10,9 +10,9 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "template_elimination"))
 
 from clinical_fields_generator import resolve_true_category  # noqa: E402
-from fix_misapplied_nutrition import EN_GENERIC_PREFIXES, FIELDS, has_template  # noqa: E402
+from fix_misapplied_nutrition import FIELDS, has_template  # noqa: E402
 from nutrition_misfit_prognosis import PROGNOSIS  # noqa: E402
-from nutrition_misfit_texts import TARGETS, TEXTS, lookup  # noqa: E402
+from nutrition_misfit_texts import ADDED, SUPERSEDED, TARGETS, TEXTS, lookup  # noqa: E402
 
 DATA = json.loads((ROOT / "diseases_all_species.json").read_text(encoding="utf-8"))
 
@@ -35,7 +35,7 @@ def test_stored_reviewed_fields_carry_no_nutrition_template():
         if texts:
             seen += 1
             bad += _hits(entry.get, species, texts, True)
-    assert seen >= 99
+    assert seen >= 510
     assert not bad
 
 
@@ -46,7 +46,7 @@ def test_english_follows_the_reviewed_japanese():
         texts = lookup(str(entry.get("name") or ""), str(entry.get("species", "")).lower().replace(" ", "_"))
         for field, key in FIELDS.items():
             follows = key in texts and entry.get(f"{field}_ja") == texts[key][0]
-            if follows and str(entry.get(field) or "").startswith(EN_GENERIC_PREFIXES):
+            if follows and entry.get(field) != texts[key][1]:
                 bad.append((entry["species"], entry["name"], field))
     assert not bad
 
@@ -57,7 +57,7 @@ def test_served_pages_carry_no_nutrition_template():
 
     stored = {(str(e.get("species", "")).lower().replace(" ", "_"), e.get("name")) for e in DATA}
     seen, bad = 0, []
-    for species in sorted({s for group in TARGETS.values() for s in group}):
+    for species in sorted({s for group in TARGETS.values() for s in group} | {s for _, s in ADDED}):
         for disease in vetdict_api._load_diseases(species):
             get = disease.get if isinstance(disease, dict) else lambda k, d=disease: getattr(d, k, None)
             name = str(get("name") or get("name_en") or "")
@@ -65,7 +65,7 @@ def test_served_pages_carry_no_nutrition_template():
             if texts and (species, name) in stored:
                 seen += 1
                 bad += _hits(get, species, texts, False)
-    assert seen >= 90
+    assert seen >= 400
     assert not bad
 
 
@@ -110,8 +110,17 @@ def test_real_nutritional_diseases_stay_nutritional(ja, en):
     assert resolve_true_category(ja, en, "nutritional") == "nutritional"
 
 
+def test_no_stored_field_carries_the_template_or_an_outdated_text():
+    for entry in DATA:
+        for field in FIELDS:
+            for name in (field, f"{field}_ja"):
+                value = entry.get(name)
+                assert not has_template(field, value), (entry["species"], entry["name"], name)
+                assert value not in SUPERSEDED, (entry["species"], entry["name"], name)
+
+
 def test_texts_are_bilingual_and_dose_free():
-    for name, fields in TEXTS.items():
+    for name, fields in [*TEXTS.items(), *ADDED.items()]:
         for key, (ja, en) in fields.items():
             assert any("぀" <= c <= "ヿ" for c in ja), (name, key)
             assert not any("぀" <= c <= "ヿ" for c in en), (name, key)

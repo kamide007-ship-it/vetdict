@@ -641,6 +641,13 @@ def _load_diseases(species_key: str) -> list:
             result = apply_treatment_overrides(result, species_key)
         except ImportError:
             pass
+        # Again after merging duplicates, which can bring older text back.
+        try:
+            from api.species.reviewed_texts import apply_reviewed_texts
+
+            apply_reviewed_texts(result, species_key)
+        except ImportError:
+            pass
         return result
     except ImportError:
         return []
