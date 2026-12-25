@@ -7917,3 +7917,14 @@ n8n を挟む価値は (a) プロンプト・モデルをデプロイなしで n
 - 英語表示の薬品辞書に、日本語が混じる用量文が約80行ある（用量に関わるため獣医師確認の上で英訳する）
 - 疾患DBの推奨検査名の一部が「日本語 (English)」の併記のまま。チャットの過去の回答は切替前の言語のまま
 - テスト: `tests/test_language_toggle_mobile.py`、ServiceWorker v202
+
+## 2026-12セッション（第87弾: 候補に無い病気の記録 + 疾患数の自動表示）
+
+- 鑑別結果・チャット・ガイドの全てに「候補に無い病気で確定した」欄を追加（`_caseFeedbackOther`）。0件の結果にも出る
+- 症例の記録先: `CASE_FEEDBACK_DB` → `VETDICT_DATA_DIR` → `/var/data`（ディスクがある時）→ `instance/`（デプロイで消える）。
+  今どちらかは `/api/n8n/status` の `case_feedback_persistent` で分かる
+- **疾患数は `api/data/disease_count.json` の1か所から出す**。テンプレート・app.js・共有リンクに数字を書かない。
+  疾患を増減したら `python scripts/update_disease_count.py` を実行する（manifest.json・robots.txt も書き換わる）。
+  忘れると `tests/test_disease_count_label.py` が落ちる
+- 実数（2026-12-25）: 6,525件（21動物種の合計。同じ病気を動物種ごとに数える）
+- ServiceWorker v203
