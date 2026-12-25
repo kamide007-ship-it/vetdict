@@ -121,9 +121,13 @@ def test_horse_treatment_remains_japanese_by_design():
 
 def test_horse_overlay_covers_expected_records():
     from api.species.equine_diseases import DISEASE_DATABASE
+    from api.species.reviewed_texts import _texts
 
     ids_with_en = {d.id for d in DISEASE_DATABASE if d.etiology_en}
-    assert ids_with_en == set(HORSE_ENGLISH.keys())
+    # Source-checked texts (api/data/reviewed_texts.json) bring their own English causes.
+    reviewed = _texts()["horse"]
+    ids_reviewed = {d.id for d in DISEASE_DATABASE if "causes" in reviewed.get(d.name_en, {})}
+    assert ids_with_en == set(HORSE_ENGLISH.keys()) | ids_reviewed
     # Every overlay entry must actually attach (id must exist in the database).
     db_ids = {d.id for d in DISEASE_DATABASE}
     for overlay_id in HORSE_ENGLISH:

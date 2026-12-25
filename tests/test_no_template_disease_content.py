@@ -1298,8 +1298,15 @@ def test_no_cross_species_prognosis_template():
         if prog and sp and name:
             by_species[prog].add(sp)
             by_names[prog].add(name)
+    # A source-checked prognosis may be shared inside one animal class, because the
+    # sources themselves describe the class (e.g. visceral gout in reptiles).
+    classes = ({"Bird", "Parakeet", "Parrot"}, {"Reptile", "Tortoise", "Snake", "Lizard"})
+    reviewed_file = Path(__file__).resolve().parent.parent / "scripts/template_elimination/nutrition_texts_batch2.json"
+    reviewed = reviewed_file.read_text(encoding="utf-8")
     failures = []
     for prog, species_set in by_species.items():
+        if any(species_set <= c for c in classes) and json.dumps(prog, ensure_ascii=False) in reviewed:
+            continue
         if len(species_set) >= 3 and len(by_names[prog]) >= 3:
             failures.append(
                 f"{len(species_set)} species × {len(by_names[prog])} diseases share prognosis_ja: "

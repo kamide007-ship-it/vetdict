@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from nutrition_misfit_texts import SPECIES_PROGNOSIS, SUPERSEDED, TEXTS, lookup  # noqa: E402
+from nutrition_misfit_texts import FINAL, SPECIES_PROGNOSIS, SUPERSEDED, TEXTS, lookup  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "diseases_all_species.json"
@@ -45,11 +45,6 @@ SIGNATURES = (
     "deficiency, excess or imbalance of essential nutrients",
 )
 EN_PREVENTION_SIGNATURE = "species-specific nutritional requirements"
-JA_OTHER_TEMPLATES = (
-    "腫瘍性疾患は基本的に感染性ではなく",
-    "罹患臓器と腫瘍の種類により多様",
-    "外部寄生虫）の感染が直接的な原因である",
-)
 # Dehydration also carried the kidney, skin and endocrine prevention templates.
 DEHYDRATION_PREVENTION = (
     "予防は腎機能の早期スクリーニング",
@@ -92,11 +87,13 @@ def fix_entry(entry: dict) -> list[str]:
         # The Japanese is ours: the English must say the same thing, not boilerplate.
         if ja_bad or entry.get(f"{field}_ja") == ja:
             en_bad = True
-        # Tumour and parasite boilerplate on diseases that are neither.
+        # And the other way round: no older Japanese next to our English.
         if en_bad or entry.get(field) == en:
-            ja_bad = ja_bad or any(s in str(entry.get(f"{field}_ja")) for s in JA_OTHER_TEMPLATES)
+            ja_bad = True
         if field == "prognosis" and (entry.get("name"), species) in SPECIES_PROGNOSIS:
             ja_bad = en_bad = True  # written for this entry alone, both languages together
+        if key in FINAL.get((str(entry.get("name")), species), {}):
+            ja_bad = en_bad = True
         for name, bad, text in ((f"{field}_ja", ja_bad, ja), (field, en_bad, en)):
             if bad and entry.get(name) != text:
                 entry[name] = text

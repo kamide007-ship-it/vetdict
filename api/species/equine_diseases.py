@@ -12327,6 +12327,10 @@ def _enrich_horse_diseases() -> None:
 
 _enrich_horse_diseases()
 
+from api.species.reviewed_texts import apply_reviewed_texts  # noqa: E402
+
+apply_reviewed_texts(DISEASE_DATABASE, "horse")
+
 
 def _apply_horse_english() -> None:
     """Attach faithful English translations to Japanese-first horse records.

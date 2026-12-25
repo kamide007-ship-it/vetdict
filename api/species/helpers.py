@@ -1151,6 +1151,9 @@ def enrich_diseases(diseases: List[Dict[str, Any]], species: str) -> List[Dict[s
         result = apply_treatment_overrides(result, species)
     except ImportError:
         pass
+    from api.species.reviewed_texts import apply_reviewed_texts
+
+    apply_reviewed_texts(result, species)
     return result
 
 

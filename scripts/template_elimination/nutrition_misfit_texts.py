@@ -1280,6 +1280,10 @@ ADDED: dict[tuple[str, str], dict[str, Pair]] = {
 SPECIES_PROGNOSIS: dict[tuple[str, str], Pair] = {
     (item["name"], item["species"]): (item["P"][0], item["P"][1]) for item in _BATCH2["species_prognosis"]
 }
+# Corrections from the independent check against sources; these win over everything above.
+FINAL: dict[tuple[str, str], dict[str, Pair]] = {
+    (item["name"], item["species"]): {k: (v[0], v[1]) for k, v in item["texts"].items()} for item in _BATCH2["final"]
+}
 
 
 def lookup(name: str, species: str) -> dict[str, Pair]:
@@ -1287,7 +1291,9 @@ def lookup(name: str, species: str) -> dict[str, Pair]:
     base = STORED_ALIASES.get((species, name), name).split("(")[0].strip()
     texts = {**ADDED.get((base, species), {}), **_first_batch(base, species)}
     own = SPECIES_PROGNOSIS.get((name, species))
-    return {**texts, "P": own} if own else texts
+    if own:
+        texts["P"] = own
+    return {**texts, **FINAL.get((name, species), {})}
 
 
 def _first_batch(base: str, species: str) -> dict[str, Pair]:

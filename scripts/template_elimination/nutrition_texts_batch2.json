@@ -11145,5 +11145,375 @@
     "In bearded dragons, liver fat tends to be heavier in adults and in females. Without liver damage, weight can be restored over several months. Severe fatty liver may take months before eating resumes and needs caution."
    ]
   }
+ ],
+ "final": [
+  {
+   "name": "Cellulitis",
+   "species": "bird",
+   "texts": {
+    "P": [
+     "早く抗菌薬の治療を始め、傷を処置することが大切である。膿瘍や組織の壊死、敗血症に進むと、予後は慎重から不良になる。",
+     "Early antibacterial therapy and wound care are important. Progression to abscess, tissue necrosis or sepsis makes the prognosis guarded to poor."
+    ],
+    "V": [
+     "けんかによる咬傷を防ぎ、相性の悪い個体を分ける。床や寝床を清潔で乾いた状態に保ち、とがった部分をなくす。小さな傷も、早く洗って様子を見る。腫れ・熱感・痛みや、馬の急な跛行があれば、早めに受診する。",
+     "Prevent bite wounds by separating incompatible animals. Keep flooring and bedding clean and dry and remove sharp edges. Clean and watch even small wounds, and seek care early for swelling, heat or pain, or sudden lameness in a horse."
+    ],
+    "C": [
+     "咬傷や刺し傷、注射や手術の創から、細菌が皮下に入って広がる。馬ではブドウ球菌が多く、はっきりした傷が無くても起こる。ウサギでは、パスツレラによる皮下の感染と膿瘍が多い。",
+     "Bacteria enter the subcutis through bites, punctures, injection or surgical wounds and spread. In horses staphylococci predominate and cases can arise without an obvious wound. In rabbits subcutaneous infection and abscesses are often due to Pasteurella."
+    ]
+   }
+  },
+  {
+   "name": "Goiter (Thyroid Enlargement)",
+   "species": "bird",
+   "texts": {
+    "V": [
+     "種子だけの食事を続けず、ペレットを中心にする。呼吸の音や声の変化に気づいたら、早めに診せる。捕まえる時は胸を押さえない。",
+     "Do not continue a seed-only diet; base it on pellets. Seek care early if breathing sounds or voice change. Do not press the chest when holding the bird."
+    ]
+   }
+  },
+  {
+   "name": "Obesity",
+   "species": "bird",
+   "texts": {
+    "P": [
+     "理想体重を2割超えると、肥満とされる。脂肪肝や動脈硬化、関節炎が進んだ例は慎重にみる。餌は少しずつ減らし、毎週の体重で確かめる。",
+     "A bird more than about a fifth over ideal weight is considered obese. Advanced fatty liver, vessel disease or arthritis calls for caution. Reduce food gradually and check weight weekly."
+    ]
+   }
+  },
+  {
+   "name": "Pericarditis",
+   "species": "bird",
+   "texts": {
+    "P": [
+     "原因と進み具合で変わる。鳥では、見つかった時に進んでいることがあり、慎重に見る。心膜液がたまり心臓が圧迫されると、急に悪化することがある。",
+     "Varies with the cause and stage. In birds it may already be advanced when found, so the outlook is guarded. Effusion that compresses the heart can cause sudden deterioration."
+    ],
+    "V": [
+     "確実な予防法はない。呼吸器の感染や傷など、細菌感染を早く治療する。飼育場所を清潔に保ち、けんかを防ぐ。呼吸が速い時や動きたがらない時は、早めに受診する。馬では、胸や腹の下のむくみにも注意する。",
+     "There is no sure prevention. Treat bacterial infections such as respiratory disease and wounds early, keep housing clean and prevent fighting. Seek care early for rapid breathing or reluctance to move. In horses also watch for swelling under the chest or belly."
+    ]
+   }
+  },
+  {
+   "name": "Vitamin A Deficiency",
+   "species": "ferret",
+   "texts": {
+    "P": [
+     "実験では、ビタミンAを補うと早く回復した。欠乏が進んだ例では、命に関わる。",
+     "In an experimental study, ferrets recovered quickly once vitamin A was supplied. Advanced deficiency can be fatal."
+    ]
+   }
+  },
+  {
+   "name": "Vitamin E Deficiency",
+   "species": "ferret",
+   "texts": {
+    "P": [
+     "フェレットでの経過はまとめられていない。早く食事を直すことが第一になる。広い範囲に炎症がある例は慎重に見る。",
+     "The course in ferrets is not well described. Early diet correction comes first. The outlook is guarded when inflammation is widespread."
+    ]
+   }
+  },
+  {
+   "name": "Heat Stroke",
+   "species": "guinea_pig",
+   "texts": {
+    "P": [
+     "暑さに弱い動物で、よだれや速い呼吸の段階で冷やせば助かることがある。けいれんや昏睡に進むと死亡しやすい。英国の調査で死亡した3頭は、いずれも神経の症状があり、2頭は安楽死だった。",
+     "Guinea pigs tolerate heat poorly, and cooling at the stage of drooling or rapid breathing can save them. Death becomes likely once seizures or coma develop. In a UK survey all three that died had neurological signs, and two of them were euthanised."
+    ]
+   }
+  },
+  {
+   "name": "Cellulitis",
+   "species": "horse",
+   "texts": {
+    "P": [
+     "早く抗菌薬の治療を始め、傷を処置することが大切である。肢の蜂窩織炎は命に関わることがあり、発熱や蹄葉炎を伴う例では生存率が下がる。治った後の再発もある。",
+     "Early antibacterial therapy and wound care are important. Limb cellulitis can be life-threatening; fever at admission or laminitis lowers survival, and recurrence occurs."
+    ],
+    "V": [
+     "けんかによる咬傷を防ぎ、相性の悪い個体を分ける。床や寝床を清潔で乾いた状態に保ち、とがった部分をなくす。小さな傷も、早く洗って様子を見る。腫れ・熱感・痛みや、馬の急な跛行があれば、早めに受診する。",
+     "Prevent bite wounds by separating incompatible animals. Keep flooring and bedding clean and dry and remove sharp edges. Clean and watch even small wounds, and seek care early for swelling, heat or pain, or sudden lameness in a horse."
+    ],
+    "C": [
+     "咬傷や刺し傷、注射や手術の創から、細菌が皮下に入って広がる。馬ではブドウ球菌が多く、はっきりした傷が無くても起こる。ウサギでは、パスツレラによる皮下の感染と膿瘍が多い。",
+     "Bacteria enter the subcutis through bites, punctures, injection or surgical wounds and spread. In horses staphylococci predominate and cases can arise without an obvious wound. In rabbits subcutaneous infection and abscesses are often due to Pasteurella."
+    ]
+   }
+  },
+  {
+   "name": "Pericarditis",
+   "species": "horse",
+   "texts": {
+    "P": [
+     "原因と進み具合で大きく変わる。早く見つけて積極的に治療すれば、回復する例がある。心膜液がたまり心臓が圧迫されると、急に悪化することがある。",
+     "Varies with the cause and stage. Horses can recover when the disease is found early and treated aggressively. Effusion that compresses the heart can cause sudden deterioration."
+    ],
+    "V": [
+     "確実な予防法はない。呼吸器の感染や傷など、細菌感染を早く治療する。飼育場所を清潔に保ち、けんかを防ぐ。呼吸が速い時や動きたがらない時は、早めに受診する。馬では、胸や腹の下のむくみにも注意する。",
+     "There is no sure prevention. Treat bacterial infections such as respiratory disease and wounds early, keep housing clean and prevent fighting. Seek care early for rapid breathing or reluctance to move. In horses also watch for swelling under the chest or belly."
+    ]
+   }
+  },
+  {
+   "name": "Perinatal Asphyxia Syndrome (Dummy Foal / NMS)",
+   "species": "horse",
+   "texts": {
+    "P": [
+     "合併症がなければ、7割あまりが助かる。敗血症・昏睡・くり返すけいれんがある例や、5日たっても良くならない例は慎重から不良。",
+     "About 70–75% of uncomplicated cases survive. Sepsis, coma, repeated seizures or no improvement by 5 days carries a guarded to poor outlook."
+    ],
+    "V": [
+     "危険の高い妊娠を見分け、分娩に立ち会う。赤い膜が先に出た時は、すぐに破って介助する。胎盤炎を早く治療する。",
+     "Identify high-risk pregnancies and attend the birth. If red membranes appear first, open them at once and assist. Treat placentitis early."
+    ],
+    "T": [
+     "感染しない。胎盤炎や敗血症を伴う時は、その細菌に注意する。",
+     "Not contagious. Where placentitis or sepsis is present, take care with those bacteria."
+    ]
+   }
+  },
+  {
+   "name": "Hypervitaminosis A",
+   "species": "lizard",
+   "texts": {
+    "P": [
+     "皮膚の障害が狭い例の見通しは、比較的良い。治るまで数か月かかることがある。広く皮膚がはがれた例は、感染と脱水で命に関わる。",
+     "The outlook is fairly good when skin damage is limited, but healing can take several months. Wide skin loss is life-threatening through infection and dehydration."
+    ]
+   }
+  },
+  {
+   "name": "Goiter",
+   "species": "parakeet",
+   "texts": {
+    "V": [
+     "種子だけの食事を続けず、ペレットを中心にする。呼吸の音や声の変化に気づいたら、早めに診せる。捕まえる時は胸を押さえない。",
+     "Do not continue a seed-only diet; base it on pellets. Seek care early if breathing sounds or voice change. Do not press the chest when holding the bird."
+    ]
+   }
+  },
+  {
+   "name": "Goiter – Severe Tracheal Compression",
+   "species": "parakeet",
+   "texts": {
+    "V": [
+     "種子だけの食事を続けず、ペレットを中心にする。呼吸の音や声の変化に気づいたら、早めに診せる。捕まえる時は胸を押さえない。",
+     "Do not continue a seed-only diet; base it on pellets. Seek care early if breathing sounds or voice change. Do not press the chest when holding the bird."
+    ]
+   }
+  },
+  {
+   "name": "Pantothenic Acid Deficiency",
+   "species": "parakeet",
+   "texts": {
+    "S": [
+     "嘴の角と足の皮膚に、かさぶたができる。羽がもろく、成長が遅い。孵化の前に死ぬヒナが増える。",
+     "Crusts form at the beak corners and on the feet. Feathers are brittle and growth is slow. More chicks die before hatching."
+    ]
+   }
+  },
+  {
+   "name": "Barbering (Fur Chewing)",
+   "species": "rabbit",
+   "texts": {
+    "P": [
+     "命に関わることは少ない。原因を除けば毛は生えそろうが、環境が変わらないとくり返す。飲み込んだ毛は胃腸の動きが落ちた時に問題になる。",
+     "Rarely dangerous. Fur regrows once the cause is removed, but the habit recurs if the environment is unchanged. Swallowed fur matters when gut movement slows."
+    ]
+   }
+  },
+  {
+   "name": "Cellulitis",
+   "species": "rabbit",
+   "texts": {
+    "P": [
+     "早く抗菌薬の治療を始め、傷を処置することが大切である。膿瘍や組織の壊死、敗血症に進むと、予後は慎重から不良になる。",
+     "Early antibacterial therapy and wound care are important. Progression to abscess, tissue necrosis or sepsis makes the prognosis guarded to poor."
+    ],
+    "V": [
+     "けんかによる咬傷を防ぎ、相性の悪い個体を分ける。床や寝床を清潔で乾いた状態に保ち、とがった部分をなくす。小さな傷も、早く洗って様子を見る。腫れ・熱感・痛みや、馬の急な跛行があれば、早めに受診する。",
+     "Prevent bite wounds by separating incompatible animals. Keep flooring and bedding clean and dry and remove sharp edges. Clean and watch even small wounds, and seek care early for swelling, heat or pain, or sudden lameness in a horse."
+    ],
+    "C": [
+     "咬傷や刺し傷、注射や手術の創から、細菌が皮下に入って広がる。馬ではブドウ球菌が多く、はっきりした傷が無くても起こる。ウサギでは、パスツレラによる皮下の感染と膿瘍が多い。",
+     "Bacteria enter the subcutis through bites, punctures, injection or surgical wounds and spread. In horses staphylococci predominate and cases can arise without an obvious wound. In rabbits subcutaneous infection and abscesses are often due to Pasteurella."
+    ]
+   }
+  },
+  {
+   "name": "Obesity",
+   "species": "rabbit",
+   "texts": {
+    "V": [
+     "牧草を主にし、ペレットとおやつの量を決める。走れる広さを用意する。体重を定期的に量り、食事を急に減らさない。",
+     "Feed mainly hay and limit pellets and treats. Provide space to run. Weigh regularly and do not cut food abruptly."
+    ],
+    "S": [
+     "体に脂肪がつき、骨の輪郭に触れにくい。動きたがらず、わきやおなかがたるむ。毛づくろいができず、お尻が汚れる。",
+     "Fat deposits make bony landmarks hard to feel. The rabbit is reluctant to move, with folds at the axillae and abdomen. Poor grooming leaves the hindquarters soiled."
+    ]
+   }
+  },
+  {
+   "name": "Pericarditis",
+   "species": "rabbit",
+   "texts": {
+    "P": [
+     "原因と進み具合で変わる。小型の哺乳類では、見つかった時に進んでいることがあり、慎重に見る。心膜液がたまり心臓が圧迫されると、急に悪化することがある。",
+     "Varies with the cause and stage. In small mammals it may already be advanced when found, so the outlook is guarded. Effusion that compresses the heart can cause sudden deterioration."
+    ],
+    "V": [
+     "確実な予防法はない。呼吸器の感染や傷など、細菌感染を早く治療する。飼育場所を清潔に保ち、けんかを防ぐ。呼吸が速い時や動きたがらない時は、早めに受診する。馬では、胸や腹の下のむくみにも注意する。",
+     "There is no sure prevention. Treat bacterial infections such as respiratory disease and wounds early, keep housing clean and prevent fighting. Seek care early for rapid breathing or reluctance to move. In horses also watch for swelling under the chest or belly."
+    ]
+   }
+  },
+  {
+   "name": "Hypervitaminosis A",
+   "species": "reptile",
+   "texts": {
+    "P": [
+     "皮膚の障害が狭い例の見通しは、比較的良い。治るまで数か月かかることがある。広く皮膚がはがれた例は、感染と脱水で命に関わる。",
+     "The outlook is fairly good when skin damage is limited, but healing can take several months. Wide skin loss is life-threatening through infection and dehydration."
+    ]
+   }
+  },
+  {
+   "name": "Hypervitaminosis A",
+   "species": "snake",
+   "texts": {
+    "P": [
+     "皮膚の障害が狭い例の見通しは、比較的良い。治るまで数か月かかることがある。広く皮膚がはがれた例は、感染と脱水で命に関わる。",
+     "The outlook is fairly good when skin damage is limited, but healing can take several months. Wide skin loss is life-threatening through infection and dehydration."
+    ]
+   }
+  },
+  {
+   "name": "Hypervitaminosis A",
+   "species": "tortoise",
+   "texts": {
+    "P": [
+     "皮膚の障害が狭い例の見通しは、比較的良い。治るまで数か月かかることがある。広く皮膚がはがれた例は、感染と脱水で命に関わる。",
+     "The outlook is fairly good when skin damage is limited, but healing can take several months. Wide skin loss is life-threatening through infection and dehydration."
+    ]
+   }
+  },
+  {
+   "name": "Pericarditis",
+   "species": "hamster",
+   "texts": {
+    "P": [
+     "原因と進み具合で変わる。小型の哺乳類では、見つかった時に進んでいることがあり、慎重に見る。心膜液がたまり心臓が圧迫されると、急に悪化することがある。",
+     "Varies with the cause and stage. In small mammals it may already be advanced when found, so the outlook is guarded. Effusion that compresses the heart can cause sudden deterioration."
+    ]
+   }
+  },
+  {
+   "name": "Dehydration",
+   "species": "guinea_pig",
+   "texts": {
+    "P": [
+     "軽いうちに水分を補えば、回復しうる。体温が下がり反応が鈍い例は、命に関わる。先の見通しは元の病気で決まる。水分が足りず食べない状態が続くと、腸の動きも落ちて見通しが悪くなる。",
+     "Mild cases can recover with early fluids. Low body temperature and poor response are life-threatening. The longer outlook depends on the underlying disease. When dehydration and not eating continue, the gut slows as well and the outlook worsens."
+    ]
+   }
+  },
+  {
+   "name": "Dehydration",
+   "species": "chinchilla",
+   "texts": {
+    "P": [
+     "軽いうちに水分を補えば、回復しうる。体温が下がり反応が鈍い例は、命に関わる。先の見通しは元の病気で決まる。水分が足りず食べない状態が続くと、腸の動きも落ちて見通しが悪くなる。",
+     "Mild cases can recover with early fluids. Low body temperature and poor response are life-threatening. The longer outlook depends on the underlying disease. When dehydration and not eating continue, the gut slows as well and the outlook worsens."
+    ]
+   }
+  },
+  {
+   "name": "Dehydration",
+   "species": "degu",
+   "texts": {
+    "P": [
+     "軽いうちに水分を補えば、回復しうる。体温が下がり反応が鈍い例は、命に関わる。先の見通しは元の病気で決まる。草食で腸の発酵に頼るため、食べない状態が続くほど見通しは悪くなる。",
+     "Mild cases can recover with early fluids. Low body temperature and poor response are life-threatening. The longer outlook depends on the underlying disease. Degus are herbivores that rely on hindgut fermentation, so the outlook worsens the longer they do not eat."
+    ]
+   }
+  },
+  {
+   "name": "Dehydration",
+   "species": "hamster",
+   "texts": {
+    "P": [
+     "軽いうちに水分を補えば、回復しうる。体温が下がり反応が鈍い例は、命に関わる。先の見通しは元の病気で決まる。体が小さく、わずかな水分の損失でも影響が大きい。",
+     "Mild cases can recover with early fluids. Low body temperature and poor response are life-threatening. The longer outlook depends on the underlying disease. The body is small, so even a small fluid loss matters."
+    ]
+   }
+  },
+  {
+   "name": "Dehydration",
+   "species": "sugar_glider",
+   "texts": {
+    "P": [
+     "軽いうちに水分を補えば、回復しうる。体温が下がり反応が鈍い例は、命に関わる。先の見通しは元の病気で決まる。体が小さく、わずかな水分の損失でも影響が大きい。",
+     "Mild cases can recover with early fluids. Low body temperature and poor response are life-threatening. The longer outlook depends on the underlying disease. The body is small, so even a small fluid loss matters."
+    ]
+   }
+  },
+  {
+   "name": "Septicemia",
+   "species": "guinea_pig",
+   "texts": {
+    "P": [
+     "予後は慎重から不良。早く治療を始めた例で助かることがある。体温が下がり反応がない例は、短時間で死亡しうる。食べない状態が続くと腸の動きも落ち、さらに悪くなる。",
+     "Guarded to poor. Early treatment saves some animals. Those that are cold and unresponsive may die within hours. Continued loss of appetite slows the gut and makes the outlook worse."
+    ]
+   }
+  },
+  {
+   "name": "Septicemia",
+   "species": "degu",
+   "texts": {
+    "P": [
+     "予後は慎重から不良。早く治療を始めた例で助かることがある。体温が下がり反応がない例は、短時間で死亡しうる。食べない状態が続くと腸の動きも落ち、さらに悪くなる。",
+     "Guarded to poor. Early treatment saves some animals. Those that are cold and unresponsive may die within hours. Continued loss of appetite slows the gut and makes the outlook worse."
+    ]
+   }
+  },
+  {
+   "name": "Iron Storage Disease (Hemochromatosis)",
+   "species": "reptile",
+   "texts": {
+    "P": [
+     "早く見つけて鉄を減らす治療に反応すれば、維持できることがある。症状が出た時には肝臓の傷みが進んでいることがあり、慎重にみる。",
+     "Animals found early that respond to iron reduction may be maintained. Liver damage may already be advanced when signs appear, so the outlook is guarded."
+    ]
+   }
+  },
+  {
+   "name": "Calcium Deficiency",
+   "species": "snake",
+   "texts": {
+    "P": [
+     "まだ食べている例の予後は良い。骨の変形は残る。テタニーや多くの骨折がある例、腎臓病が背景の例は慎重にみる。",
+     "The outlook is good in animals still eating. Bone deformity remains. Tetany, multiple fractures or underlying kidney disease calls for caution."
+    ]
+   }
+  },
+  {
+   "name": "Calcium Deficiency",
+   "species": "lizard",
+   "texts": {
+    "P": [
+     "まだ食べている例の予後は良い。骨の変形は残る。テタニーや多くの骨折がある例、腎臓病が背景の例は慎重にみる。",
+     "The outlook is good in animals still eating. Bone deformity remains. Tetany, multiple fractures or underlying kidney disease calls for caution."
+    ]
+   }
+  }
  ]
 }
