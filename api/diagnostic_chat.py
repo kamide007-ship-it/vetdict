@@ -194,6 +194,10 @@ EQUINE_SYMPTOM_ALIASES: dict[str, str | tuple[str, ...]] = {
     "蹄から悪臭": ("hoof_thrush", "hoof_foul_odor"),
     "蹄が臭": ("hoof_thrush", "hoof_foul_odor"),
     "黒い汁": "hoof_thrush",
+    # 2026-12 第59回: 蹄叉腐爛の削蹄時所見（「蹄の底から黒い臭い液が出ました」）
+    "蹄の底から黒い": ("hoof_thrush", "hoof_foul_odor", "hoof_discharge"),
+    "蹄から黒い": ("hoof_thrush", "hoof_foul_odor"),
+    "黒い臭い液": ("hoof_thrush", "hoof_foul_odor"),
     "背中を触ると嫌が": "body_back_pain",
     "腱が腫れて熱": ("limb_tendon_swelling", "limb_tendon_heat"),
     "腱が熱": "limb_tendon_heat",

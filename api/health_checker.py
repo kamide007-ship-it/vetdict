@@ -939,6 +939,16 @@ SYMPTOMS = [
         "name_en": "Vulvar Discharge (Pus / Abnormal Secretion)",
         "category": "general",
     },
+    # 2026-12 audit round 59: epidemiologic-context flag (same gated design as
+    # postpartum_lactating). CLOSED-cervix pyometra has NO discharge and is the
+    # form that deteriorates fastest, yet the only trigger the entry had was
+    # vulvar_discharge — an intact bitch with post-estrus PU/PD never surfaced it.
+    {
+        "id": "intact_female_estrus",
+        "name_ja": "未避妊で発情のあとである",
+        "name_en": "Intact Female, Post-Estrus",
+        "category": "general",
+    },
     # 2026-09 audit round 26: exposure-context flags (postpartum_lactating
     # precedent). The two most common food-toxicosis owner reports in Japan
     # had no legacy chat entry at all — the ingestion statement itself is the
@@ -968,6 +978,15 @@ SYMPTOMS = [
         "name_ja": "ぶどう・レーズンを食べた",
         "name_en": "Grape / Raisin Ingestion",
         "category": "general",
+    },
+    # 2026-12 audit round 59: the single most common accidental-ingestion
+    # complaint (toys, socks, stones) had no flag, so 「おもちゃの破片を飲み込んで
+    # しまい何度も吐く」 ranked acute gastroenteritis/MCT first.
+    {
+        "id": "foreign_body_ingestion",
+        "name_ja": "異物（おもちゃ・靴下・石など）を飲み込んだ",
+        "name_en": "Foreign Body Ingestion (Toy / Sock / Stone)",
+        "category": "digestive",
     },
     # 2026-09 audit round 29: leptospirosis exposure-context flag. Contact
     # with stagnant/river water or rodents is the decisive epidemiologic
@@ -4086,11 +4105,15 @@ DISEASES = [
         # of them let this small entry hijack endocrine/GI complaints on
         # precision (verified: PU/PD+weight-loss and vomiting+anorexia both
         # ranked pyometra first). The entry therefore matches ONLY on its
-        # defining sign; the clusters below amplify it whenever discharge is
-        # stated with systemic context (same guard pattern as the
-        # testicular-tumor entry's feminization pair).
+        # defining signs; the clusters below amplify it whenever discharge or
+        # the intact/post-estrus context is stated with systemic signs (same
+        # guard pattern as the testicular-tumor entry's feminization pair).
+        # Round 59: intact_female_estrus added — the flag itself is gated
+        # (extracted only on explicit 未避妊/発情後 statements), so closed-cervix
+        # pyometra (no discharge, fastest deterioration) finally surfaces.
         "symptoms": [
             "vulvar_discharge",
+            "intact_female_estrus",
         ],
         "severity": "emergency",
         "recommended_tests": ["ultrasound", "blood_test", "xray"],
@@ -4129,6 +4152,35 @@ DISEASES = [
         "breed_risks": {
             "shiba_inu": 1.4,
             "akita": 1.4,
+        },
+    },
+    # 2026-12 audit round 59: the classic accidental-ingestion complaint
+    # (「おもちゃの破片を飲み込んでしまい何度も吐く」) had no legacy entry, so it
+    # ranked acute gastroenteritis/MCT first with no mention of obstruction.
+    # Name mirrors the dog module's "Foreign Body Obstruction" so the chat
+    # card's 疾患DBで詳細を開く pivot lands exactly.
+    {
+        "id": "gi_foreign_body",
+        "prevalence_tier": "common",
+        "name_ja": "消化管異物閉塞",
+        "name_en": "Foreign Body Obstruction",
+        "description_ja": "おもちゃ・靴下・石・果物の種・とうもろこしの芯などの誤飲による胃・腸管の閉塞。若齢犬と拾い食い癖のある犬に多く、頻回嘔吐（完全閉塞では飲水直後の嘔吐）・食欲廃絶・元気消失・腹部疼痛が典型です。ひも状異物（ひも・ストッキング）は腸管が手繰り寄せられ穿孔しやすく特に危険。診断はX線（不透過性異物・ガス貯留パターン）＋超音波、不明瞭ならバリウム造影または内視鏡。胃内で内視鏡摘出できない場合や腸閉塞は外科（胃切開・腸切開、壊死があれば腸切除吻合）。摂取直後の胃内滞留なら催吐で回収できることもありますが、尖った異物・腐食性物質では催吐禁忌です（Ettinger 8th ed; Hayes 2009 JSAP）。放置すると脱水・電解質異常から穿孔性腹膜炎に至る救急疾患です。",
+        "description_en": "Gastric or intestinal obstruction from swallowed toys, socks, stones, fruit pits or corn cobs. Young dogs and indiscriminate eaters are over-represented. Repeated vomiting (immediately after drinking when obstruction is complete), anorexia, lethargy and abdominal pain are classic. Linear foreign bodies (string, stockings) plicate the bowel and perforate — especially dangerous. Diagnosis: radiographs (radiopaque object, gas patterns) plus ultrasound; contrast study or endoscopy when equivocal. Endoscopic retrieval for gastric objects when feasible, otherwise surgery (gastrotomy/enterotomy; resection-anastomosis for devitalised bowel). Emesis can retrieve a recently swallowed gastric object but is contraindicated for sharp or corrosive items (Ettinger 8th ed; Hayes 2009 JSAP). Untreated cases progress through dehydration and electrolyte derangement to septic peritonitis — an emergency.",
+        # Ingestion-gated on purpose (allium/chocolate guard pattern): the
+        # clinical signs (vomiting, anorexia, lethargy, abdominal pain) are
+        # all nonspecific GI signs, and carrying them would let this entry
+        # hijack every gastroenteritis complaint without any ingestion
+        # history. The entry matches ONLY on the stated ingestion; the
+        # clusters amplify it when vomiting accompanies the report.
+        "symptoms": [
+            "foreign_body_ingestion",
+        ],
+        "severity": "emergency",
+        "recommended_tests": ["xray", "ultrasound", "blood_test"],
+        "breed_risks": {
+            "labrador_retriever": 1.5,
+            "golden_retriever": 1.3,
+            "french_bulldog": 1.3,
         },
     },
     {
@@ -5441,6 +5493,9 @@ _PATHOGNOMONIC_CLUSTERS = [
     # exposure flag alone must put the toxicosis on top of whatever nonspecific
     # signs accompany it (round-26 audit; worms_in_stool precedent).
     (frozenset({"onion_ingestion"}), "allium_toxicosis", 1.8),
+    # Round 59: accidental foreign-body ingestion (toys/socks/stones)
+    (frozenset({"foreign_body_ingestion"}), "gi_foreign_body", 1.8),
+    (frozenset({"foreign_body_ingestion", "vomiting"}), "gi_foreign_body", 2.0),
     (frozenset({"onion_ingestion", "dark_urine"}), "allium_toxicosis", 2.0),
     (frozenset({"chocolate_ingestion"}), "chocolate_toxicosis", 1.8),
     (frozenset({"chocolate_ingestion", "tremors"}), "chocolate_toxicosis", 2.0),
@@ -5472,6 +5527,11 @@ _PATHOGNOMONIC_CLUSTERS = [
     # be excluded before vaginitis. Single-sign cluster follows the oral_mass /
     # worms_in_stool precedent; the PU/PD and distension pairs strengthen it.
     (frozenset({"vulvar_discharge"}), "pyometra", 1.6),
+    # Round 59: closed-cervix presentation — intact post-estrus bitch with
+    # PU/PD or lethargy and no discharge (Hagman 2018; Ettinger 8th ed)
+    (frozenset({"intact_female_estrus", "excessive_thirst"}), "pyometra", 1.8),
+    (frozenset({"intact_female_estrus", "lethargy"}), "pyometra", 1.5),
+    (frozenset({"intact_female_estrus", "vulvar_discharge"}), "pyometra", 2.0),
     (frozenset({"vulvar_discharge", "excessive_thirst"}), "pyometra", 2.0),
     (frozenset({"vulvar_discharge", "bloating"}), "pyometra", 1.8),
     (frozenset({"itching", "skin_rashes", "diarrhea"}), "allergic_dermatitis", 1.6),

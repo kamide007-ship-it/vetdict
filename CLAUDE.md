@@ -7796,3 +7796,124 @@ Playwright（iPhone 13・実タッチ）で再現: `.disease-detail.open` は開
 
 ### テスト
 - `tests/test_round58_audit.py`（12件）
+
+## 2026-12セッション（第84弾: n8n×AI連携レイヤー — AIセカンドオピニオン + 症例フィードバックループ）
+
+### 背景（開発者リクエスト「n8nの機能を用いてvetdictとAIをつなげ症例の精度アップや様々な機能改善を」）
+アプリ内直叩きのAI症状抽出（`VETDICT_USE_AI_SYMPTOM_EXTRACTION` / SymptomExtractor）は既存だが、
+n8n を挟む価値は (a) プロンプト・モデルをデプロイなしで n8n 画面上で編集できる、
+(b) Anthropic APIキーが VetDict/Render に存在しない（n8n クレデンシャルのみ）、
+(c) Sheets記録・通知等の後続ノードを自由に追加できる、(d) 定期実行 — と整理し、
+**同期のセカンドオピニオン**と**週次の精度改善ループ**の2機能を実装。
+
+### バックエンド（`api/n8n_api.py` 新規 Blueprint、4エンドポイント）
+- `GET /api/n8n/status` — 機能フラグ（秘密は返さない）。second_opinion は
+  **N8N_SECOND_OPINION_URL と N8N_SHARED_SECRET の両方が揃って初めて有効**（fail-closed）。
+  case_feedback はローカルSQLite完結のため常時有効
+- `POST /api/n8n/second-opinion` — 鑑別結果（種・症状ID・上位候補・自由文）を検証し
+  n8n Webhook へ `X-VetDict-Token` 付きで転送（stdlib urllib、タイムアウト既定90s）。
+  応答の opinion は制御文字除去+8000字上限でサニタイズ。未構成503 / 上流障害502 /
+  レート制限 10req/分/IP（AI呼び出しは高価 — analyze-symptoms の60より厳格）
+- `POST /api/n8n/case-feedback` — 「この疾患で確定した」を `instance/case_feedback.db`
+  （WAL、PIIなし: 種・症状ID・疾患名・ランク・outcome・sourceのみ）に記録。
+  N8N_FEEDBACK_URL 構成時は fire-and-forget で転送（失敗してもローカル記録は残る）。30req/分/IP
+- `GET /api/n8n/feedback-export` — n8n 定期ワークフロー用（`X-VetDict-Token` を
+  hmac.compare_digest で検証、未構成503/不一致403）。`summary.top_missed` =
+  **確定診断が候補の上位3位に入らなかった症例**（種×疾患で集計、平均ランク・症状例付き）—
+  CLAUDE.md「診断精度を改善する手順」（エイリアス/_SYN/tier）に直結する改善対象リスト。
+  rank1_rate・種別件数も返却
+- 環境変数のみで構成（ソースに既定値なし — PayPalと同方針）。vetdict_api に try/except 登録
+
+### フロントエンド（app.js — 3結果面に2つの新UI）
+- **🤖 AIセカンドオピニオン（β）**: チェッカー結果・自由チャット最終・問診最終の結果セット末尾。
+  `/api/n8n/status` を遅延フェッチ（ensureN8nStatus memoized）し、**サーバー構成時のみ可視化**
+  （未構成デプロイでは `.ai-so-hidden` のまま一切出ない dead-UI ゼロ設計）。押下で種・症状ID・
+  上位5候補（信頼度付き）をPOST→「AIが検討中…」→ `.ai-opinion-box`（pre-wrap、escapeHtml）+
+  免責（「診断ではなく臨床判断を代替しません」）。GA4 `ai_second_opinion`
+- **✓ この疾患で確定した**: 候補カード単位のフィードバックチップ（チェッカー詳細カード・
+  チャット候補カード・問診最終カード、rank自動付与）。押下→記録→「✓ 記録しました
+  （精度改善に活用されます）」。常時表示（n8n構成不要）。GA4 `case_feedback`
+- 委譲ハンドラ2系統（チェッカー結果 contentDiv + _attachChatNavHandlers の3チャットコンテナ）に
+  `.ai-so-btn`/`.case-fb-btn` ルーティング。CSS（紫系 ai-opinion-box・緑系 case-fb、
+  モバイル44px/40pxタップ目標）。ServiceWorker: `CACHE_NAME` v199 → **v200**
+
+### n8nワークフロー雛形（`docs/n8n/`、インポート可能なJSON）+ セットアップガイド
+- `vetdict_second_opinion.json`: Webhook（Header Auth: X-VetDict-Token）→ Code（プロンプト構築 —
+  上位候補の妥当性/漏れている鑑別/レッドフラグ/次の検査、断定診断禁止・不確実性明示）→
+  Claude Messages API（**claude-opus-5-6**、effort medium=UI待ち時間とのバランス、
+  `fallbacks:"default"`+`anthropic-beta: server-side-fallback-2026-07-01`=安全性拒否時の
+  サーバー側フォールバック、stop_reason refusal のハンドリング付き）→ Respond
+- `vetdict_weekly_accuracy_digest.json`: Schedule（月曜8:37）→ feedback-export →
+  Claude（effort high — 取りこぼしごとの原因仮説とエイリアス/tier改善候補、
+  少数例から一般化しない・獣医師レビュー前提を明記）→ SMTP メール
+- クレデンシャルは全て `REPLACE_ME` プレースホルダ（実キーはn8n内にのみ保存）。
+  `docs/N8N_INTEGRATION.md` に日本語セットアップ手順（n8n Cloud/自己ホスト、Render環境変数、
+  API リファレンス、セキュリティ注意）
+
+### 回帰テスト（tests/test_n8n_integration.py 新規、10件）
+- status の fail-closed（URL+secret 両方必須）、second-opinion の 503/転送+トークン/
+  サニタイズ（制御文字・8000字）/検証400/上流502、case-feedback の SQLite 記録+検証、
+  export のゲート（503/403）+ top_missed/rank1_rate 集計、フロント配線（3面レンダラー・
+  委譲2系統・CSS・SW≥v200）、ワークフローJSONの妥当性+モデル指定+秘密非混入+ドキュメント網羅
+
+### テスト・CI
+- 新規10件 + 関連スイート187件合格、ruff check/format clean、node --check（app.js/sw.js）通過
+- データ変更なし（配信DB・検索インデックス不変 — フィードバックDBは実行時生成）
+
+## 2026-12セッション（第85弾: チャット精度第59回 — 閉鎖性子宮蓄膿症の文脈フラグ + 誤飲（消化管異物閉塞）のレガシー新設）
+
+### エラーチェック（結果: ベースライン健全）
+- フルテスト **5,088件合格**（101 skip、カバレッジ83.02%）、PR #865（第84弾 n8n連携）CI全チェック合格
+- 配信SQLite・薬用量・麻酔の完全性は第84弾時点から不変（データ変更なしのため再監査省略）
+
+### 診断チャット精度 第59回（73症例・2波スイープ 13 MISS → 残り2: 犬のマダニ付着・ハムスターの皮膚腫瘤）
+- **閉鎖性子宮蓄膿症の文脈フラグ `intact_female_estrus` 新設**（レガシー症状は誤飲フラグと合わせて108→110）:
+  パイオの discharge ゲート設計（第32弾）は正しかったが、**分泌物の無い閉鎖型（最も重症化が速い型）への
+  到達経路がゼロ**で、「避妊していないメスで発情のあと元気がなく多飲」が糖尿病/CKDのみだった →
+  未避妊/避妊していない/発情のあと/発情後 等8エイリアス + クラスタ {flag+多飲}×1.8/{flag+嗜眠}×1.5/
+  {flag+分泌物}×2.0（Hagman 2018; Ettinger 8th ed）→ rank 1。
+  ガード検証: 開放性（分泌物あり）rank 1 不変・素のPU/PD主訴は糖尿病/CKD維持・フェレット発情持続経路不変
+- **誤飲フラグ `foreign_body_ingestion` + 消化管異物閉塞エントリ新設**（レガシー109→110疾患）:
+  最頻の事故主訴「おもちゃの破片を飲み込んでしまい何度も吐く」が急性胃腸炎/MCT上位だった →
+  ingestion-gated 設計（allium/chocolate と同型）: 飲み込んでしま/誤飲/おもちゃを飲み/靴下を食べ 等10キー +
+  クラスタ {flag}×1.8/{flag+嘔吐}×2.0。名前は dog モジュール「Foreign Body Obstruction／消化管異物閉塞」と
+  完全一致（疾患DBピボット着地）。ひも状異物の危険・催吐禁忌（尖鋭物）を記載（Hayes 2009 JSAP）。
+  素の嘔吐+食欲不振は非ハイジャックをガードで固定
+- **エイリアス・正規化の残穴**: ネギ「の入った」形6キー（「ネギの入ったスープを飲んで」が抽出ゼロ）、
+  熱が下がら→fever（FIP持続熱）、よく鳴い→vocalization_changes（高齢猫甲状腺亢進 — 既存ペア
+  {鳴声変化+体重減少}×1.3 が発火）、トゲが刺さ→paw_redness（肉球刺入異物→趾間皮膚炎ddx）、
+  緑色の粘液→diarrhea_green（フェレットECE）、かさぶたになって治ら→non_healing_wound（白猫耳介SCC top2）、
+  水に浮い→buoyancy_problems、何回もトイレに/少ししか出ず（FIC少量頻尿の語順・ず形）、
+  耳を掻い/頭を振り/耳から茶色いカス（外耳炎連用形 → rank 1）
+- **副詞ストリップ拡張**: うっすら（「白目がうっすら黄色い」→黄疸抽出 → 肝リピ/胆管炎 top）、
+  ぱんぱんに（ひらがな形 — カタカナのみ収載だった）
+- **馬**: 蹄叉腐爛の削蹄時所見「蹄の底から黒い臭い液」→(hoof_thrush, hoof_foul_odor, hoof_discharge)
+  3所見タプル解決 → 蹄叉腐爛 rank 1（従来は抽出ゼロ）
+- **意図的見送り**: 犬「体にマダニがついています」— 正しい着地先エントリ（マダニ寄生）が犬モジュールに無く、
+  マダニ麻痺（rare）/FADへの強制マッピングは臨床的に誤りのため今回はエントリ追加を見送り（次回候補）
+
+### 回帰テスト（tests/test_round59_audit.py 新規、17件）
+- 閉鎖性パイオ rank1 + 開放性不変 + PU/PD非ハイジャック、誤飲rank1 + 嘔吐単独非ハイジャック、
+  ネギの入った形、猫（鳴声+るい痩→甲状腺/持続熱+腹囲→FIP/うっすら黄疸/耳介SCC/少量頻尿）、
+  犬（トゲ→趾間/外耳炎連用形）、フェレット（ECE/発情持続経路ガード）、両生類浮遊、馬蹄叉腐爛
+
+### 表示数値の同期・キャッシュ
+- pendingStats symptoms 108→**110**、レガシー件数アサーション 110症状・110疾患に更新
+- ServiceWorker: `CACHE_NAME` v200 → **v201**
+- データ変更はPythonのみ（配信DB・検索インデックス不変 — レガシーチャットDB/エイリアスは実行時参照）
+
+## 2026-12セッション（第86弾: 言語切替の押しやすさ + スマホヘッダー2段化 + 英語表示の修正）
+
+### 直した不具合
+- 幅320pxで「EN」ボタンが画面外に出て押せなかった → スマホのヘッダーを2段に（上: ロゴ・日本語/English・メニュー、下: 全幅の検索欄）。
+  選択中の言語は白地で表示（従来は紺地に紺色）
+- 検索欄の「動物種」「カテゴリー」絞り込みボタンが同じ位置に重なり、動物種が全画面サイズで押せなかった
+- hreflang で案内していた `?lang=en` が効いていなかった → 保存済み設定より優先。切替時はURLも更新
+- 鑑別結果の表示中に言語を切り替えても本文が元の言語のままだった → 同じ結果を選択言語で再描画（順位は不変）
+- Cookie案内が細い1列につぶれていた、料金カード・登録ボタンが320pxではみ出していた
+- 英語表示: 緊急プロトコルの時間表記（`TIME_TARGET_EN`）とスポンサー欄を英訳
+
+### 残課題
+- 英語表示の薬品辞書に、日本語が混じる用量文が約80行ある（用量に関わるため獣医師確認の上で英訳する）
+- 疾患DBの推奨検査名の一部が「日本語 (English)」の併記のまま。チャットの過去の回答は切替前の言語のまま
+- テスト: `tests/test_language_toggle_mobile.py`、ServiceWorker v202

@@ -1,0 +1,95 @@
+{
+  "name": "VetDict — AIセカンドオピニオン (Claude API)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "vetdict-second-opinion",
+        "authentication": "headerAuth",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "wh-second-opinion",
+      "name": "Webhook (from VetDict)",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [0, 0],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_ME",
+          "name": "VetDict shared secret — Header名: X-VetDict-Token / 値: RenderのN8N_SHARED_SECRETと同じ"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// VetDict からの鑑別結果ペイロードを Claude Messages API リクエストに変換する。\n// プロンプトはここで自由に編集できる（デプロイ不要 — それがこの n8n 層の価値）。\nconst b = $json.body || $json;\nconst lang = b.lang === 'en' ? 'en' : 'ja';\nconst species = String(b.species || 'dog');\nconst symptoms = Array.isArray(b.symptoms) ? b.symptoms.slice(0, 40) : [];\nconst cands = Array.isArray(b.candidates) ? b.candidates.slice(0, 5) : [];\nconst freeText = String(b.free_text || '').slice(0, 2000);\n\nconst candLines = cands.map((c, i) => {\n  const nm = [c.name_ja, c.name].filter(Boolean).join(' / ');\n  const conf = c.confidence != null ? ` (${c.confidence}%)` : '';\n  return `${i + 1}. ${nm}${conf}`;\n}).join('\\n');\n\nconst systemJa = [\n  'あなたは獣医臨床のセカンドオピニオン担当です。一次診療の獣医師が、臨床意思決定支援ツール',\n  'VetDict の鑑別候補リストについて参考意見を求めています。以下を日本語で簡潔に（400字程度、箇条書き可）:',\n  '1) 上位候補の妥当性（症状との整合）',\n  '2) リストから漏れている可能性のある重要な鑑別（特に見逃すと危険なもの）',\n  '3) レッドフラグ・緊急度の評価',\n  '4) 次に行うべき検査の優先順位',\n  '断定的な診断はしないこと。根拠と不確実性を明示し、最終判断は担当獣医師に委ねること。',\n].join('\\n');\nconst systemEn = [\n  'You are a veterinary clinical second-opinion consultant. A primary-care veterinarian is asking for',\n  'a reference opinion on a differential list produced by the clinical decision-support tool VetDict.',\n  'Respond concisely in English (~250 words, bullets allowed):',\n  '1) plausibility of the top candidates given the signs,',\n  '2) important differentials possibly missing from the list (especially dangerous-to-miss ones),',\n  '3) red flags / urgency assessment,',\n  '4) prioritized next diagnostic steps.',\n  'Do not give a definitive diagnosis. State your reasoning and uncertainty; the attending vet decides.',\n].join('\\n');\n\nconst user = lang === 'ja'\n  ? `動物種: ${species}\\n抽出された症状ID: ${symptoms.join(', ') || '(なし)'}\\n${freeText ? `飼い主/獣医師の主訴記述: ${freeText}\\n` : ''}VetDictの鑑別候補（上位）:\\n${candLines || '(候補なし)'}`\n  : `Species: ${species}\\nExtracted symptom IDs: ${symptoms.join(', ') || '(none)'}\\n${freeText ? `Free-text complaint: ${freeText}\\n` : ''}VetDict top differentials:\\n${candLines || '(none)'}`;\n\nreturn [{\n  json: {\n    claude_request: {\n      model: 'claude-opus-5-6',\n      max_tokens: 4096,\n      // UI がボタン押下で待つ経路のため effort は medium（精度優先なら 'high' に上げる）\n      output_config: { effort: 'medium' },\n      // 安全性分類による拒否時はサーバー側フォールバックで別モデルが同一リクエストを継続\n      fallbacks: 'default',\n      system: lang === 'ja' ? systemJa : systemEn,\n      messages: [{ role: 'user', content: user }],\n    },\n  },\n}];"
+      },
+      "id": "code-build-request",
+      "name": "Build Claude request",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [220, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "anthropic-version", "value": "2023-06-01" },
+            { "name": "anthropic-beta", "value": "server-side-fallback-2026-07-01" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.claude_request) }}",
+        "options": { "timeout": 90000 }
+      },
+      "id": "http-claude",
+      "name": "Claude Messages API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [440, 0],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_ME",
+          "name": "Anthropic API key — Header名: x-api-key / 値: platform.claude.com で発行したAPIキー"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// Claude の応答からテキストを取り出す。stop_reason を必ず確認する。\nconst r = $json;\nlet opinion = '';\nif (r.stop_reason === 'refusal') {\n  opinion = 'AIが安全性の観点からこのリクエストへの回答を控えました。症例内容を見直すか、担当獣医師の判断で進めてください。';\n} else {\n  opinion = (r.content || [])\n    .filter((b) => b.type === 'text')\n    .map((b) => b.text)\n    .join('\\n')\n    .trim();\n}\nreturn [{ json: { opinion } }];"
+      },
+      "id": "code-extract",
+      "name": "Extract opinion",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [660, 0]
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ JSON.stringify({ opinion: $json.opinion }) }}",
+        "options": {}
+      },
+      "id": "respond",
+      "name": "Respond to VetDict",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [880, 0]
+    }
+  ],
+  "connections": {
+    "Webhook (from VetDict)": { "main": [[{ "node": "Build Claude request", "type": "main", "index": 0 }]] },
+    "Build Claude request": { "main": [[{ "node": "Claude Messages API", "type": "main", "index": 0 }]] },
+    "Claude Messages API": { "main": [[{ "node": "Extract opinion", "type": "main", "index": 0 }]] },
+    "Extract opinion": { "main": [[{ "node": "Respond to VetDict", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": { "templateCredsSetupCompleted": false }
+}
