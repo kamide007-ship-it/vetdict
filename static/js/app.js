@@ -215,6 +215,20 @@ const I18N={
     drugCompareDisclaimer:"※ 比較は2026年時点の各サービス公開情報に基づく一般的な傾向であり、個別の機能差は変動します。最終判断は必ず原典・添付文書をご確認ください。",
     sponsorTagline:"獣医師が考案・国内製造 — 競走馬理化学研究所の検査合格",
     sponsorSpecies:"対応動物種: 馬・犬・猫",
+    sponsorIntro:"獣医師が考案・国内製造 — 競走馬理化学研究所の検査合格",
+    sponsorSpecies:"対応動物種: 馬・犬・猫",
+    spCatMetabolic:"代謝サポート",
+    spNmnName:"NMN-ミトコンドリアアシスト",
+    spNmnDesc:"NMN 5000mg + システイン 10500mg + α-リポ酸配合。NAD+産生をサポート。",
+    spCatAmino:"アミノ酸",
+    spAminoDesc:"BCAA + 全必須アミノ酸 + カルニチン + シトルリン + グルタミン + ビタミンC配合。",
+    spCatGut:"消化管サポート",
+    spCpDesc:"サイリウム + プレバイオティクス + プロバイオティクス配合。",
+    spCatJoint:"関節・運動器",
+    spJointDesc:"高容量MSM配合。関節・筋肉・腱のサポートに。",
+    spHorseDog:"馬・犬",
+    sponsorOthers:"その他:",
+    labUsgUnit:"比重",
     sponsorEquine:"馬用サプリメント",sponsorCanine:"犬用サプリメント",
     footerDisclaimer:"※ 本サービスは獣医師の臨床意思決定を支援するための参考情報を提供するものであり、確定診断を代替するものではありません。",
     footerCredit:'開発: <a href="https://www.minamisoma-vet.com/" target="_blank" rel="noopener noreferrer">南相馬アニマルクリニック</a> 獣医師 上手 健太郎 (Kentaro Kamide, DVM)',
@@ -492,6 +506,20 @@ const I18N={
     drugCompareDisclaimer:"Note: Comparison reflects publicly available information on each service as of 2026 and represents general tendencies. Always verify against the primary source and product labeling before clinical decisions.",
     sponsorTagline:"Formulated by a veterinarian — Made in Japan — Passed racing lab tests",
     sponsorSpecies:"Supported species: Horse, Dog, Cat",
+    sponsorIntro:"Formulated by a veterinarian, made in Japan — passed testing by the Laboratory of Racing Chemistry",
+    sponsorSpecies:"For horses, dogs and cats",
+    spCatMetabolic:"Metabolic support",
+    spNmnName:"NMN Mitochondria Assist",
+    spNmnDesc:"NMN 5000 mg + cysteine 10500 mg + α-lipoic acid. Supports NAD+ production.",
+    spCatAmino:"Amino acids",
+    spAminoDesc:"BCAAs + all essential amino acids + carnitine + citrulline + glutamine + vitamin C.",
+    spCatGut:"Digestive support",
+    spCpDesc:"Psyllium + prebiotics + probiotics.",
+    spCatJoint:"Joints and mobility",
+    spJointDesc:"High-dose MSM. Supports joints, muscles and tendons.",
+    spHorseDog:"Horses, dogs",
+    sponsorOthers:"Also:",
+    labUsgUnit:"specific gravity",
     sponsorEquine:"Equine Supplements",sponsorCanine:"Canine Supplements",
     footerDisclaimer:"Note: This service provides clinical decision support for veterinary professionals. It does not replace definitive diagnosis.",
     footerCredit:'Developed by: <a href="https://www.minamisoma-vet.com/" target="_blank" rel="noopener noreferrer">Minamisoma Animal Clinic</a> — Kentaro Kamide, DVM',
@@ -782,11 +810,25 @@ function setupLanguageToggle(){
     const btn=e.target.closest("[data-lang]");
     if(!btn||btn.dataset.lang===currentLang)return;
     currentLang=btn.dataset.lang;
-    try{lsSet("vetdict-lang",currentLang);}catch(e){}
+    lsSet("vetdict-lang",currentLang);
+    /* URL に ?lang= が残っていると再読込で元の言語へ戻るため、選択に合わせる */
+    try{
+      const u=new URL(location.href);
+      if(u.searchParams.has("lang")){u.searchParams.set("lang",currentLang);history.replaceState(history.state,"",u);}
+    }catch(e){}
     applyLanguage();
+    /* 表示中の鑑別結果も描き直す。再解析すると地域別有病率で順位が変わるため、同じ結果を使う */
+    if(_lastAnalysis&&document.querySelector("#resultsArea .results-disclaimer")){
+      const y=window.scrollY;
+      renderResults(_lastAnalysis);
+      window.scrollTo(0,y);
+    }
   });
-  // Restore saved language preference
-  try{const saved=lsGet("vetdict-lang");if(saved&&I18N[saved]){currentLang=saved;applyLanguage();}}catch(e){}
+  // ?lang=en / ?lang=ja（hreflang・共有リンク）は保存済みの設定より優先する
+  let wanted=null;
+  try{wanted=new URLSearchParams(location.search).get("lang");}catch(e){}
+  if(wanted!=="ja"&&wanted!=="en")wanted=lsGet("vetdict-lang");
+  if(wanted==="ja"||wanted==="en"){currentLang=wanted;applyLanguage();}
 }
 /* ===== End i18n system ===== */
 
@@ -3401,7 +3443,9 @@ function renderDxCards(diseases,data,cap){
   return out;
 }
 
+let _lastAnalysis=null;
 function renderResults(data){
+  _lastAnalysis=data;
   updateCheckerProgress(3);
   _cardIndex=0;
   const area=document.getElementById("resultsArea");
@@ -8061,7 +8105,7 @@ function renderEmergencyProtocol(p){
   const stepsHtml=(p.steps||[]).map(s=>{
     const text=currentLang==="ja"?s.ja:s.en;
     const phase=s.phase||"";
-    return `<li style="margin:8px 0;padding:8px 12px;background:#fafafa;border-left:3px solid #0891b2;border-radius:4px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start;margin-bottom:4px"><strong style="font-size:.78rem;color:#0c4a6e">${s.order}. ${escapeHtml(phase)}</strong>${s.time_target?`<span style="font-size:.7rem;color:#64748b;white-space:nowrap">⏱ ${escapeHtml(s.time_target)}</span>`:""}</div><div style="font-size:.84rem;color:#1e293b;line-height:1.5">${escapeHtml(text)}</div></li>`;
+    return `<li style="margin:8px 0;padding:8px 12px;background:#fafafa;border-left:3px solid #0891b2;border-radius:4px"><div style="display:flex;justify-content:space-between;gap:8px;align-items:start;margin-bottom:4px"><strong style="font-size:.78rem;color:#0c4a6e">${s.order}. ${escapeHtml(phase)}</strong>${s.time_target?`<span style="font-size:.7rem;color:#64748b;white-space:nowrap">⏱ ${escapeHtml(currentLang==="ja"?s.time_target:(s.time_target_en||s.time_target))}</span>`:""}</div><div style="font-size:.84rem;color:#1e293b;line-height:1.5">${escapeHtml(text)}</div></li>`;
   }).join("");
   /* Key drugs: rows the server resolved to a formulary entry (link_name) become
      one-tap links to the full drug entry — the emergency view is where reaching
