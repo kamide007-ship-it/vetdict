@@ -1,0 +1,26 @@
+{
+  "total": 6525,
+  "species": {
+    "dog": 609,
+    "cat": 548,
+    "horse": 594,
+    "rabbit": 418,
+    "hamster": 280,
+    "guinea_pig": 306,
+    "chinchilla": 230,
+    "ferret": 248,
+    "hedgehog": 224,
+    "sugar_glider": 197,
+    "degu": 178,
+    "bird": 500,
+    "parakeet": 413,
+    "parrot": 262,
+    "reptile": 264,
+    "tortoise": 254,
+    "snake": 221,
+    "lizard": 218,
+    "amphibian": 251,
+    "fish": 45,
+    "exotic_other": 265
+  }
+}

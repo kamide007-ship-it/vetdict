@@ -196,6 +196,31 @@ def test_feedback_export_gated_and_summarises_misses(client, monkeypatch):
     assert missed[0]["count"] == 2
     assert missed[0]["avg_rank"] == 7.0
     assert missed[0]["example_symptoms"] == ["jaundice"]
+    # 候補に出なかった症例も数える（rank1_rate の分母からは抜けるため別に出す）
+    assert missed[0]["unlisted"] == 1
+    assert data["summary"]["confirmed_total"] == 3
+    assert data["summary"]["unlisted_total"] == 1
+    assert data["summary"]["top3_rate"] == 0.333
+
+
+def test_feedback_storage_location(client, monkeypatch, tmp_path):
+    from api import n8n_api
+
+    monkeypatch.delenv("CASE_FEEDBACK_DB")
+    monkeypatch.delenv("VETDICT_DATA_DIR", raising=False)
+    mount = tmp_path / "disk"
+    mount.mkdir()
+    monkeypatch.setattr(n8n_api, "_PERSISTENT_MOUNT", str(mount))
+    # マウントされていないただのフォルダは永続扱いにしない
+    path, persistent = n8n_api._storage()
+    assert persistent is False and "instance" in path
+    assert client.get("/api/n8n/status").get_json()["features"]["case_feedback_persistent"] is False
+    monkeypatch.setattr(n8n_api.os.path, "ismount", lambda p: p == str(mount))
+    assert n8n_api._storage() == (str(mount / "case_feedback.db"), True)
+    monkeypatch.setenv("VETDICT_DATA_DIR", str(tmp_path / "other"))
+    assert n8n_api._storage() == (str(tmp_path / "other" / "case_feedback.db"), True)
+    # 公開ステータスに保存先のパスを出さない
+    assert str(tmp_path) not in client.get("/api/n8n/status").get_data(as_text=True)
 
 
 def test_frontend_wiring_for_ai_bridge():
@@ -211,6 +236,8 @@ def test_frontend_wiring_for_ai_bridge():
     # 委譲ハンドラ（チェッカー結果 + チャット3コンテナ共通）
     assert app_js.count('closest(".ai-so-btn")') >= 2
     assert app_js.count('closest(".case-fb-btn")') >= 2
+    # 候補に無い病気の記録欄（候補あり3面 + 候補ゼロ3面）
+    assert app_js.count("_caseFeedbackOther(") == 7
     # API 呼び出し先
     assert "/api/n8n/second-opinion" in app_js
     assert "/api/n8n/case-feedback" in app_js

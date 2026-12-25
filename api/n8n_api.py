@@ -178,13 +178,32 @@ def _rate_limited(limiter: RateLimiter):
 # ---------------------------------------------------------------------------
 
 
-def _db_path() -> str:
+# Render の永続ディスクの標準的なマウント先。マウントされている時だけ使う。
+_PERSISTENT_MOUNT = "/var/data"
+
+
+def _storage() -> tuple[str, bool]:
+    """(保存先パス, デプロイ後も残る場所か) を返す。
+
+    優先順: CASE_FEEDBACK_DB → VETDICT_DATA_DIR → マウント済みの永続ディスク →
+    アプリ内の instance/（Render ではデプロイのたびに消える）。
+    """
     override = os.getenv("CASE_FEEDBACK_DB")
     if override:
-        return override
+        return override, True
+    data_dir = (os.getenv("VETDICT_DATA_DIR") or "").strip()
+    if not data_dir and os.path.ismount(_PERSISTENT_MOUNT) and os.access(_PERSISTENT_MOUNT, os.W_OK):
+        data_dir = _PERSISTENT_MOUNT
+    if data_dir:
+        os.makedirs(data_dir, exist_ok=True)
+        return os.path.join(data_dir, "case_feedback.db"), True
     base = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "instance")
     os.makedirs(base, exist_ok=True)
-    return os.path.join(base, "case_feedback.db")
+    return os.path.join(base, "case_feedback.db"), False
+
+
+def _db_path() -> str:
+    return _storage()[0]
 
 
 def _db() -> sqlite3.Connection:
@@ -257,6 +276,10 @@ def n8n_status():
     """フロントが機能の出し分けに使う公開ステータス（秘密は一切返さない）。"""
     cfg = _cfg()
     second_opinion = _second_opinion_enabled(cfg)
+    try:
+        persistent = _storage()[1]
+    except OSError:
+        persistent = False
     return jsonify(
         {
             "enabled": second_opinion,
@@ -264,6 +287,8 @@ def n8n_status():
                 # フィードバック収集はローカルSQLiteで完結するため常時有効
                 "second_opinion": second_opinion,
                 "case_feedback": True,
+                # False = 記録がデプロイのたびに消える場所にある（パスは返さない）
+                "case_feedback_persistent": persistent,
             },
         }
     )
@@ -453,8 +478,10 @@ def n8n_feedback_export():
 
     out_rows = []
     by_species: dict = {}
+    confirmed_total = 0
     confirmed_ranked = 0
     confirmed_rank1 = 0
+    confirmed_top3 = 0
     missed: dict = {}
     for ts, species, symptoms_json, diagnosis, diagnosis_ja, rank, outcome, source, lang in rows:
         try:
@@ -476,8 +503,11 @@ def n8n_feedback_export():
         )
         by_species[species] = by_species.get(species, 0) + 1
         if outcome == "confirmed":
+            confirmed_total += 1
             if rank is not None:
                 confirmed_ranked += 1
+                if rank <= 3:
+                    confirmed_top3 += 1
                 if rank == 1:
                     confirmed_rank1 += 1
             # 確定診断が上位3位外（または候補に出なかった）＝エンジンの取りこぼし
@@ -490,6 +520,7 @@ def n8n_feedback_export():
                         "diagnosis": diagnosis,
                         "diagnosis_ja": diagnosis_ja,
                         "count": 0,
+                        "unlisted": 0,
                         "ranks": [],
                         "example_symptoms": symptoms[:10],
                     },
@@ -497,6 +528,8 @@ def n8n_feedback_export():
                 entry["count"] += 1
                 if rank is not None:
                     entry["ranks"].append(rank)
+                else:
+                    entry["unlisted"] += 1
 
     top_missed = sorted(missed.values(), key=lambda e: -e["count"])[:20]
     for entry in top_missed:
@@ -511,6 +544,10 @@ def n8n_feedback_export():
             "summary": {
                 "by_species": by_species,
                 "rank1_rate": round(confirmed_rank1 / confirmed_ranked, 3) if confirmed_ranked else None,
+                # 候補に出なかった症例も分母に入れた率（rank1_rate は候補に出た症例だけ）
+                "top3_rate": round(confirmed_top3 / confirmed_total, 3) if confirmed_total else None,
+                "confirmed_total": confirmed_total,
+                "unlisted_total": confirmed_total - confirmed_ranked,
                 "top_missed": top_missed,
             },
             "rows": out_rows,

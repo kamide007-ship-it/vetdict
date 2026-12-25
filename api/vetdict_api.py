@@ -1151,7 +1151,7 @@ def disease_index(species: str):
 def disease_detail(species: str, disease_slug: str):
     """Server-rendered disease detail page for SEO indexing.
 
-    Each of the 6,400+ diseases gets its own URL that Google can crawl,
+    Each disease gets its own URL that Google can crawl,
     turning the disease database into a long-tail SEO asset.
     """
     from api.disease_store import SPECIES_META
@@ -1994,6 +1994,11 @@ def _anes_drug_segments(name: str) -> list:
 
 # Expose drug-name linking to Jinja templates (anesthesia protocol tables)
 app.jinja_env.globals["anes_drug_links"] = _anes_drug_segments
+
+# 画面に出す疾患数。数字はテンプレートに書かず、api/data/disease_count.json の1か所から出す
+from api.disease_count import disease_count_label  # noqa: E402
+
+app.jinja_env.globals["disease_count_label"] = disease_count_label
 
 
 @app.route("/<path:filename>")
