@@ -87,7 +87,12 @@ def test_wrong_nutritional_tag_is_not_trusted(ja, en):
 
 @pytest.mark.parametrize(
     ("ja", "en"),
-    [("肥満", "Obesity"), ("ビタミンA欠乏症", "Hypovitaminosis A"), ("くる病", "Rickets")],
+    [
+        ("肥満", "Obesity"),
+        ("ビタミンA欠乏症", "Hypovitaminosis A"),
+        ("くる病", "Rickets"),
+        ("種子のみ食症候群", "Seed-Only Diet Syndrome"),
+    ],
 )
 def test_real_nutritional_diseases_stay_nutritional(ja, en):
     assert resolve_true_category(ja, en, "nutritional") == "nutritional"

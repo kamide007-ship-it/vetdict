@@ -551,7 +551,8 @@ def resolve_category_from_name(name_ja: str, name_en: str) -> Optional[str]:
 # Nutritional diseases whose names do not contain the words of the main pattern.
 NUTRITIONAL_NAME = re.compile(
     r"肥満|obesity|飢餓|starvation|壊血病|scurvy|ビタミン|vitamin|ミネラル|mineral|"
-    r"栄養|nutrition|欠乏|deficien|過剰症|hypervitaminosis|甲状腺腫|goit|脂肪織炎|steatitis",
+    r"栄養|nutrition|欠乏|deficien|過剰症|hypervitaminosis|甲状腺腫|goit|脂肪織炎|steatitis|"
+    r"種子のみ食|seed-only diet",
     re.IGNORECASE,
 )
 
