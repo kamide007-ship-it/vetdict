@@ -854,12 +854,15 @@ DRUGS_BATCH_34: list[dict] = [
                     "Dilute stock: 2 mL Lugol's in 30 mL water. Add 1 drop of stock "
                     "per 250 mL drinking water daily until improved (usually days), "
                     "then 2-3x weekly maintenance (Carpenter 6th ed; budgerigar "
-                    "goiter)."
+                    "goiter). The Merck Veterinary Manual instead gives 1 drop of undiluted "
+                    "Lugol's per 250 mL drinking water until the diet is converted and "
+                    "signs have resolved."
                 ),
                 "dosage_ja": (
                     "希釈ストック: ルゴール原液2 mLを水30 mLで希釈。ストック1滴を飲水250 mLに"
                     "添加し毎日（通常数日で改善）、以後は週2-3回の維持投与"
-                    "（Carpenter第6版。セキセイインコ甲状腺腫）。"
+                    "（Carpenter第6版。セキセイインコ甲状腺腫）。Merck獣医マニュアルは、原液1滴を"
+                    "飲水250 mLに入れ、食事の切り替えが済み症状が消えるまで続けるとしている。"
                 ),
                 "notes": (
                     "Convert to an iodine-adequate diet (pellets, iodine block) for "

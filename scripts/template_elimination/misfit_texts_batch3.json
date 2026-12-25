@@ -1,0 +1,1216 @@
+{
+ "dog": {
+  "Zinc-Responsive Dermatosis": {
+   "prevention": [
+    "完全栄養の総合栄養食を与え、カルシウムの補助食品を重ねない。穀物に多いフィチン酸とカルシウムは、亜鉛の吸収を妨げる。シベリアン・ハスキーやアラスカン・マラミュートは吸収の力が生まれつき弱いことがあり、亜鉛の補給を続ける必要がある。",
+    "Feed a complete, balanced diet and do not add calcium supplements: phytate from cereals and excess calcium reduce zinc absorption. Siberian Huskies and Alaskan Malamutes can absorb zinc poorly from birth and may need ongoing supplementation."
+   ]
+  },
+  "Zinc-Responsive Dermatosis - Syndrome I": {
+   "prevention": [
+    "シベリアン・ハスキーとアラスカン・マラミュートに多い、亜鉛の吸収の異常による病気。発症そのものを防ぐ方法はない。再発を防ぐには亜鉛の補給を続ける。フィチン酸の多い食事と、カルシウムの過剰な補給は避ける。",
+    "This form reflects poor zinc absorption, mainly in Siberian Huskies and Alaskan Malamutes, so its onset cannot be prevented. Continued zinc supplementation prevents relapse. Avoid high-phytate diets and excess calcium supplements."
+   ]
+  },
+  "Growth Hormone-Responsive Dermatosis": {
+   "prevention": [
+    "原因がはっきりせず、確立した予防法はない。同じ症状は甲状腺機能低下症やクッシング症候群でも出るため、左右対称の脱毛に気づいたら先にホルモンの検査を受ける。",
+    "The cause is not settled and no preventive measure is established. Hypothyroidism and Cushing syndrome look similar, so symmetrical hair loss should be tested for these first."
+   ]
+  },
+  "Canine Pattern Baldness": {
+   "prevention": [
+    "遺伝が関わると考えられ、発症は防げない。ダックスフンド、チワワ、ウィペット、イタリアン・グレーハウンドに多い。見た目の変化が中心で健康への影響は小さい。毛の薄い所を日焼けと乾燥から守る。",
+    "It appears to be hereditary and cannot be prevented. Dachshunds, Chihuahuas, Whippets and Italian Greyhounds are typical breeds. The change is mostly cosmetic; protect thinly haired skin from sun and dryness."
+   ]
+  },
+  "Vitiligo": {
+   "prevention": [
+    "確立した予防法はない。白くなること自体は体の健康を損なわない。色の抜けた鼻や口の周りは日焼けしやすいため、強い日差しを避ける。ただれや痂皮を伴う時は別の病気を考えて受診する。",
+    "No preventive measure is established. The loss of colour does not harm general health. Keep depigmented skin on the nose and lips out of strong sun, and seek a check if there are erosions or crusts, which point to another disease."
+   ]
+  },
+  "Allergic Rhinitis": {
+   "prevention": [
+    "原因となる花粉、ほこり、カビ、たばこの煙に触れる機会を減らす。部屋の掃除と換気をこまめに行い、寝具を洗う。片側だけの鼻水や鼻血はアレルギー以外の病気を疑い、早めに検査する。",
+    "Reduce contact with likely triggers such as pollen, dust, mould and tobacco smoke by cleaning, airing rooms and washing bedding. Discharge from one nostril or bleeding suggests a different disease and needs early examination."
+   ]
+  },
+  "Color Dilution Alopecia": {
+   "prevention": [
+    "毛の色を薄くするMLPH遺伝子の劣性変異に伴う病気で、発症した犬を治す方法はない。ブルーやフォーンの犬で発症した個体は繁殖に使わない。毛は折れやすいため強いブラッシングを避け、皮膚の乾燥と細菌感染を早めに手当てする。",
+    "The disease accompanies the recessive MLPH variant that dilutes coat colour and cannot be reversed. Do not breed from affected blue or fawn dogs. The hair breaks easily, so groom gently and treat dryness and bacterial infection early."
+   ]
+  },
+  "Poodle Sebaceous Adenitis": {
+   "prevention": [
+    "スタンダード・プードルでは遺伝が関わる。原因は分かっておらず、発症を防ぐ方法はない。発症した犬は繁殖に使わない。フケや脱毛に気づいたら皮膚生検で確かめ、保湿の手入れを早く始める。",
+    "Inheritance plays a part in Standard Poodles, but the cause is unknown and onset cannot be prevented. Do not breed from affected dogs. Confirm scaling and hair loss by skin biopsy so that moisturising care starts early."
+   ]
+  }
+ },
+ "horse": {
+  "Habronemiasis (Summer Sores)": {
+   "prevention": [
+    "馬糞をこまめに集めて堆積処理し、仔虫を運ぶハエを減らす。計画的な駆虫も発生を減らす。ハエの多い季節は傷を覆い、目頭や陰茎の湿った所を毎日確かめる。",
+    "Collect and stack manure regularly to cut the flies that carry the larvae; planned deworming also lowers the incidence. In fly season cover wounds and check moist areas such as the eyes and penis daily."
+   ]
+  },
+  "Culicoides Hypersensitivity (Sweet Itch)": {
+   "prevention": [
+    "ヌカカに刺されないことが予防の中心。暖かい時期は夕方4時から朝7時まで馬房に入れ、頭まで覆う馬衣を使う。扇風機で風を当て、水たまりや湿った堆肥など繁殖場所をなくす。毎年、症状の出る前から始める。",
+    "Prevention means avoiding Culicoides bites. In warm months stable the horse from about 4 PM to 7 AM and use a rug with a hood. Run fans, remove standing water and wet organic matter, and begin each year before signs appear."
+   ]
+  },
+  "Insect Bite Hypersensitivity": {
+   "prevention": [
+    "忌避剤と馬衣で刺される回数を減らし、虫の活動が盛んな時間帯の放牧を避ける。馬糞と堆肥を片づけ、水たまりをなくす。前の年に症状の出た馬は、虫の季節の前に対策を始める。",
+    "Use repellents and rugs, and avoid turnout when insects feed most. Clear manure and compost and drain standing water. Horses affected the previous year should be protected before the insect season starts."
+   ]
+  },
+  "Ventral Midline Dermatitis": {
+   "prevention": [
+    "腹の正中に集まる吸血昆虫を避ける。腹部にも忌避剤を塗り、腹まで覆う馬衣を使う。虫の多い時間は馬房に入れて風を当てる。水辺や湿った堆肥など虫の発生場所を減らす。",
+    "Keep biting flies off the ventral midline. Apply repellent to the belly as well, use a rug with a belly panel, stable the horse under a fan at peak biting times and reduce wet breeding sites."
+   ]
+  },
+  "Atopic Dermatitis": {
+   "prevention": [
+    "体質そのものは防げない。季節や場所と症状の関係を記録し、ほこり、カビた乾草、特定の花粉など疑わしい原因から離す。虫刺されの過敏症が重なりやすいため、虫よけも同時に行う。",
+    "The tendency itself cannot be prevented. Record how signs follow season and place, and move the horse away from suspected triggers such as dust, mouldy hay or certain pollens. Insect hypersensitivity often coexists, so control insects as well."
+   ]
+  },
+  "Contact Dermatitis": {
+   "prevention": [
+    "新しい外用剤、シャンプー、虫よけ、敷料は、狭い範囲で試してから使う。馬具とゼッケンは使うたびに汗と汚れを落とし、洗剤をよくすすぐ。症状の出た物は記録し、二度と触れさせない。",
+    "Try new topical products, shampoos, fly sprays or bedding on a small area first. Clean sweat and dirt from tack and saddle cloths and rinse out detergent. Record anything that caused a reaction and avoid it for good."
+   ]
+  },
+  "Food Allergies": {
+   "prevention": [
+    "馬では食物アレルギーの確かな診断例が少なく、発症前の予防法は確立していない。除去と再給与の試験で原因が分かった飼料は、混合飼料や補助飼料の成分表まで確かめて避ける。飼料は一度に一つずつ変える。",
+    "Well-documented food allergy is uncommon in horses and no way to prevent its onset is established. Once elimination and re-challenge identify an ingredient, avoid it and check the labels of mixes and supplements. Change one feed at a time."
+   ]
+  },
+  "Scratches (Pastern Dermatitis)": {
+   "prevention": [
+    "繋を清潔で乾いた状態に保つ。ぬかるんだ放牧地と濡れた敷料を避け、洗った後は水気を拭き取る。距毛の長い馬では毛の下のダニと湿りを確かめる。小さな傷や痂皮のうちに手当てする。",
+    "Keep the pasterns clean and dry. Avoid muddy paddocks and wet bedding, and dry the legs after washing. In feathered horses look under the hair for mites and moisture. Treat small cracks and crusts early."
+   ]
+  },
+  "Pastern Dermatitis (Scratches)": {
+   "prevention": [
+    "単一の病気ではなく、湿り、ダニ、細菌、日光などいくつもの原因で起こる。繰り返す馬では原因を先に調べる。馬房の衛生を保ち、濡れた走路や草地の後は繋を乾かす。蹄洗と剪毛のしすぎで皮膚を傷めない。",
+    "This is a pattern with several causes, including moisture, mites, bacteria and sunlight, so find the cause in horses that relapse. Keep the stall clean, dry the pasterns after wet tracks or grass, and avoid skin damage from over-washing or close clipping."
+   ]
+  },
+  "Equine Self-Mutilation Syndrome": {
+   "prevention": [
+    "確立した予防法はない。放牧の時間を増やし、ほかの馬の姿が見える環境と、乾草を長く食べられる給餌で退屈を減らす。始まった時は、疝痛や皮膚病など痛みとかゆみの原因を先に除外する。",
+    "No preventive measure is established. More turnout, sight of other horses and forage that lasts most of the day reduce boredom. When the behaviour starts, first rule out causes of pain and itch such as colic or skin disease."
+   ]
+  },
+  "Besnoitiosis": {
+   "prevention": [
+    "馬科での感染経路と生活環は分かっておらず、確実な予防法はない。導入するロバや馬は、眼の強膜と鼻の粘膜の小さな白い囊胞を確かめる。媒介の可能性がある吸血昆虫の対策を行い、感染した個体を群れに入れない。",
+    "The life cycle and route of infection in equids are unknown, so no proven prevention exists. Examine incoming donkeys and horses for small white cysts on the sclera and nasal mucosa, control biting insects as possible vectors and keep infected animals out of the herd."
+   ]
+  },
+  "Cannon Keratosis": {
+   "prevention": [
+    "原因が分かっておらず、確立した予防法はない。見た目の問題が中心である。痂皮を無理にはがさず、管の前面を清潔に保つ。痛みや腫れ、滲出があれば感染など別の病気を調べる。",
+    "The cause is unknown and no preventive measure is established. It is mainly a cosmetic problem. Do not pull off the scale; keep the front of the cannon clean. Pain, swelling or oozing calls for a search for infection or another disease."
+   ]
+  },
+  "Phytophotodermatitis": {
+   "prevention": [
+    "皮膚炎を起こす植物を放牧地と乾草から取り除く。クローバーなどが疑われる草地では、皮膚の白い馬を日中の日差しに当てない。症状が出た馬では、肝臓の病気による光線過敏症を必ず調べる。",
+    "Remove the offending plants from pasture and hay. Keep horses with white skin out of daytime sun on pasture where clover or similar plants are suspected. In any affected horse, check liver function, because liver disease also causes photosensitization."
+   ]
+  },
+  "Alopecia Areata": {
+   "prevention": [
+    "免疫が毛包を攻撃する病気と考えられ、発症を防ぐ方法は分かっていない。かゆみのない円い脱毛でも、皮膚糸状菌症は人やほかの馬にうつるため、培養などで先に除外する。",
+    "The immune system is thought to attack the hair follicles, and no way to prevent it is known. Even when round bald patches do not itch, rule out ringworm first by culture or similar tests, as it spreads to people and other horses."
+   ]
+  },
+  "Thrombophlebitis": {
+   "prevention": [
+    "静脈注射の回数を必要最小限にし、同じ血管への反復を避ける。カテーテルは毛刈りと消毒の後に無菌操作で入れ、血栓のできにくい素材を選ぶ。刺入部の腫れ、熱、痛みを毎日確かめ、異常があればすぐ抜く。大腸炎の馬はとくに注意する。",
+    "Keep intravenous injections to the minimum and avoid repeated use of one vein. Place catheters aseptically after clipping and scrubbing, and choose less thrombogenic material. Check the site daily for swelling, heat and pain and remove the catheter at once if they appear. Horses with colitis are at particular risk."
+   ]
+  }
+ },
+ "rabbit": {
+  "Dermatitis (Non-specific)": {
+   "prevention": [
+    "床材を乾いた清潔な状態に保ち、尿と便をその日のうちに片づける。あごの下が濡れないよう、皿より給水ボトルを使う。よだれや尿漏れは皮膚を荒らすため、歯と泌尿器の病気を早めに調べる。",
+    "Keep bedding dry and remove urine and droppings the same day. A sipper bottle rather than an open bowl keeps the dewlap dry. Drooling and urine leakage damage the skin, so check early for dental and urinary disease."
+   ]
+  },
+  "Cecotrophy Disorders": {
+   "prevention": [
+    "牧草を主食にし、ペレットと甘いおやつを控えて盲腸の働きを保つ。太ると肛門に口が届かなくなるため体重を管理する。歯や関節の痛みでも食べ残すため、尻に軟らかい便が付いたら原因を調べる。",
+    "Base the diet on hay and limit pellets and sweet treats to keep the caecum working well. Control weight, because an obese rabbit cannot reach its anus. Dental or joint pain also leaves cecotrophs uneaten, so investigate a soiled rear end."
+   ]
+  },
+  "Self-Mutilation": {
+   "prevention": [
+    "隠れ場所、かじる物、毎日の運動の時間を用意する。筋肉注射の後や手術の後に自分の肢をかむことがあるため、処置の後は痛みを抑えて様子を見る。ダニや傷があれば早く治す。",
+    "Provide hiding places, things to chew and daily exercise. Rabbits may chew a limb after an intramuscular injection or surgery, so control pain and watch closely after procedures. Treat mites and wounds promptly."
+   ]
+  },
+  "Contact Dermatitis": {
+   "prevention": [
+    "香り付きの床材や粉の多い床材を避け、紙や牧草の床材を使う。ケージを洗った後は洗剤と消毒薬をよくすすいで乾かす。新しい物に替えた後に腹や足が赤くなったら、元に戻す。",
+    "Avoid scented or dusty bedding and use paper or hay instead. Rinse detergent and disinfectant off the cage and let it dry. If the belly or feet redden after a change, go back to the previous material."
+   ]
+  },
+  "Pressure Sores": {
+   "prevention": [
+    "金網の床を避け、柔らかく乾いた床材と平らに休める場所を用意する。太らせない。寝たきりのウサギは数時間おきに体の向きを変え、尿で濡れた毛を乾かす。かかとと腰の皮膚を毎日確かめる。",
+    "Avoid wire floors; give soft, dry bedding and a solid place to rest, and prevent obesity. Turn a recumbent rabbit every few hours, dry urine-soaked fur and inspect the hocks and hips every day."
+   ]
+  },
+  "Ulcerative Dermatitis": {
+   "prevention": [
+    "皮膚が湿ったままになると傷ができやすい。床を乾かし、よだれや尿で濡れた毛を放置しない。同居の相手とけんかする組は分ける。小さな傷のうちに洗って手当てし、深い膿瘍になるのを防ぐ。",
+    "Skin that stays wet breaks down easily, so keep floors dry and do not leave saliva or urine on the coat. Separate rabbits that fight. Clean and treat small wounds before they become deep abscesses."
+   ]
+  },
+  "Aortic Calcification": {
+   "causes": [
+    "カルシウム、リン、ビタミンDのとりすぎと、慢性の腎臓病が関わる。ウサギは食べたカルシウムを多く吸収し、余りを尿へ捨てる。腎臓の働きが落ちると捨てきれず、血管などに沈着しやすくなる。",
+    "Excess calcium, phosphorus or vitamin D and chronic kidney disease are involved. Rabbits absorb much of the calcium they eat and excrete the surplus in urine; when kidney function falls, it can be deposited in vessels and other tissues."
+   ],
+   "pathophysiology": [
+    "大動脈の壁の中ほどの層に、カルシウムとリンの塩が沈む。壁が硬くなると血液を送り出すたびに広がる力が落ち、心臓の負担が増えると考えられる。症状がなく、X線で偶然見つかることも多い。",
+    "Calcium and phosphate salts are deposited in the middle layer of the aortic wall. A stiff wall expands less with each beat, which is thought to add to the work of the heart. Many cases cause no signs and are found by chance on radiographs."
+   ],
+   "prevention": [
+    "成長した後はイネ科の牧草を主食にし、アルファルファを控える。カルシウムとビタミンDの補助食品を使わない。いつでも水を飲めるようにし、中年を過ぎたら腎臓の値とカルシウムを定期的に調べる。",
+    "After growth, base the diet on grass hay and limit alfalfa. Do not use calcium or vitamin D supplements. Keep water freely available and check kidney values and calcium regularly from middle age."
+   ]
+  }
+ },
+ "ferret": {
+  "Otitis Media/Interna": {
+   "prevention": [
+    "耳ダニを見つけて治すことが第一。同居の犬、猫、フェレットも同時に治療する。茶色い耳あかだけなら正常なことも多く、綿棒を奥へ入れない。首の傾きやふらつきはすぐ受診する。",
+    "Find and treat ear mites first, and treat in-contact dogs, cats and ferrets at the same time. Brown wax alone is often normal; do not push swabs deep into the canal. A head tilt or unsteadiness needs prompt attention."
+   ]
+  },
+  "Pressure Sores": {
+   "prevention": [
+    "ハンモックなど柔らかい寝床を用意し、乾いた布にこまめに替える。後肢の弱った個体や動けない個体は、体の向きを変えて肘と腰の皮膚を毎日見る。やせると骨が当たるため体重を保つ。",
+    "Offer soft sleeping places such as hammocks and change the bedding often. For ferrets with weak hind legs or little movement, turn them and check elbows and hips daily. Maintain body weight, because bony points press harder in thin animals."
+   ]
+  }
+ },
+ "hamster": {
+  "Alopecia (Non-parasitic)": {
+   "prevention": [
+    "ハムスター用の配合飼料でたんぱく質の不足を防ぐ。金網や狭い巣箱で毛がこすれないようにする。1匹ずつ飼えば、仲間にかじられる脱毛を防げる。高齢の左右対称の脱毛は、ホルモンや腎臓の病気、リンパ腫を調べる。",
+    "A complete hamster diet prevents protein shortage. Remove cage parts that rub the coat, and house hamsters singly to stop cage-mates chewing hair. In old animals with symmetrical loss, look for hormonal or kidney disease and lymphoma."
+   ]
+  },
+  "Otitis": {
+   "prevention": [
+    "床材を乾いた状態に保ち、粉やほこりの少ない物を選ぶ。けんかによる耳の傷を防ぐため1匹で飼う。耳をかく、頭を傾けるなどの変化に気づいたら、早めに診察を受ける。",
+    "Keep bedding dry and low in dust, and house hamsters singly to prevent bite wounds to the ears. Seek an early examination if the animal scratches an ear or tilts its head."
+   ]
+  },
+  "Ear Infection (Otitis)": {
+   "prevention": [
+    "耳のダニや傷を放置しない。飼い主が耳の中を洗ったり綿棒を入れたりしない。巣材をこまめに替えて湿りをなくす。におい、分泌物、ふらつきが出たらすぐ受診する。",
+    "Do not leave ear mites or injuries untreated, and do not wash the canal or insert swabs at home. Change nesting material often so that it stays dry. Smell, discharge or loss of balance needs prompt care."
+   ]
+  },
+  "Dermatitis (Contact)": {
+   "prevention": [
+    "スギやマツなど香りの強い木くずを避け、紙などの刺激の少ない床材を使う。掃除に使った洗剤を残さない。床材を替えた後に足や腹が赤くなったら、別の種類に替える。",
+    "Avoid aromatic cedar or pine shavings and choose a mild bedding such as paper. Leave no cleaning agent behind. If feet or belly redden after new bedding, switch to another type."
+   ]
+  },
+  "Pododermatitis (Bumblefoot)": {
+   "prevention": [
+    "金網の床と金網の回し車をやめ、平らな面の物にする。床材は厚く敷いて乾かし、尿で濡れた所を毎日取り除く。太らせない。足の裏の赤みと腫れを週に1度見る。",
+    "Replace wire floors and wire wheels with solid surfaces. Lay deep, dry bedding and remove urine-soaked spots daily. Prevent obesity and look at the soles once a week for redness or swelling."
+   ]
+  },
+  "Flank Gland Dermatitis": {
+   "prevention": [
+    "側腹腺は正常なにおいの腺で、雄では黒く目立つ。こすったり搾ったりしない。巣材を清潔に保ち、体がこすれる角や金具をなくす。ただれ、出血、左右差のあるしこりは腫瘍もあるため検査する。",
+    "The flank glands are normal scent glands and look dark in males; do not rub or squeeze them. Keep nesting material clean and remove sharp edges that rub the flanks. Sores, bleeding or a one-sided lump should be examined, because tumours occur here."
+   ]
+  },
+  "Self-Mutilation": {
+   "prevention": [
+    "十分な広さ、深い床材、隠れ家、平らな面の回し車を用意し、昼間は静かに休ませる。急にかみ始めた時は、傷、ダニ、手術の後の痛みなど体の原因を先に調べる。",
+    "Provide space, deep bedding, a hide and a solid wheel, and let the animal rest quietly by day. If chewing starts suddenly, look first for physical causes such as wounds, mites or pain after surgery."
+   ]
+  },
+  "Aortic Calcification": {
+   "causes": [
+    "高齢のハムスターで見つかる変化で、原因はよく分かっていない。ほかの動物では、腎臓の働きの低下、リンの増加、ビタミンDの過剰が関わる。",
+    "This change is found in old hamsters and its cause is not well understood. In other animals, falling kidney function, raised phosphate and excess vitamin D are involved."
+   ],
+   "pathophysiology": [
+    "大動脈の壁にカルシウムとリンの塩が沈み、壁が硬くなる。腎臓病があるとリンがたまり、沈着が進みやすいと考えられる。多くは生前に気づかれない。",
+    "Calcium and phosphate salts are laid down in the wall of the aorta, which becomes stiff. Kidney disease retains phosphate and probably favours the deposits. Most cases go unnoticed during life."
+   ],
+   "prevention": [
+    "確立した予防法はない。ハムスター用の配合飼料を主食にし、カルシウムやビタミンDの補助食品を足さない。太らせず、水を飲む量と尿の変化を見て腎臓病を早く見つける。",
+    "No preventive measure is established. Feed a complete hamster diet without added calcium or vitamin D, avoid obesity and watch water intake and urine so that kidney disease is found early."
+   ]
+  }
+ },
+ "guinea_pig": {
+  "Otitis Media/Interna (Middle/Inner Ear Infection)": {
+   "prevention": [
+    "多くは呼吸器の細菌が耳へ広がって起こる。換気を良くし、過密と急な温度の変化を避ける。ウサギはボルデテラ菌を持つことがあるため同居させない。ビタミンCを毎日与え、首の傾きはすぐ受診する。",
+    "Most cases follow spread of respiratory bacteria to the ear. Ventilate well and avoid crowding and sudden temperature change. Do not house with rabbits, which can carry Bordetella. Give vitamin C daily and seek prompt care for a head tilt."
+   ]
+  },
+  "Otitis Media (Middle Ear Infection)": {
+   "prevention": [
+    "鼻水やくしゃみの段階で治療し、中耳へ広がるのを防ぐ。新しい個体は別の部屋でしばらく観察してから合わせる。床材を乾かし、アンモニアのにおいをためない。",
+    "Treat nasal discharge and sneezing early, before infection reaches the middle ear. Observe new animals in a separate room before introducing them. Keep bedding dry and do not let ammonia build up."
+   ]
+  },
+  "Alopecia (Non-specific Hair Loss)": {
+   "prevention": [
+    "長い牧草をいつでも食べられるようにし、頭数より多い隠れ場所を置く。攻撃する個体は分ける。かゆみのある脱毛はダニ、かゆみのない左右対称の脱毛は卵巣囊腫が多いため、見分けの検査を受ける。",
+    "Offer long-stem hay at all times and more hiding places than animals, and separate aggressive ones. Itchy hair loss suggests mites; symmetrical loss without itch in females suggests ovarian cysts, so have the cause identified."
+   ]
+  },
+  "Bumblefoot (Pododermatitis)": {
+   "prevention": [
+    "平らな床に柔らかく乾いた床材を敷き、金網とざらつく床を使わない。尿と便を毎日片づける。太らせず、ビタミンCを毎日与える。爪を切り、足の裏の赤みと毛の抜けを毎週見る。",
+    "Use a solid floor with soft, dry bedding, never wire or abrasive surfaces, and remove waste daily. Prevent obesity, supply vitamin C every day, trim nails and look at the soles weekly for redness and hair loss."
+   ]
+  },
+  "Ulcerative Dermatitis": {
+   "prevention": [
+    "ビタミンCが足りないと傷が治りにくいため、毎日の食事で補う。床を平らで乾いた状態に保つ。けんかする雄どうしを分け、かみ傷を早く手当てする。ダニのかゆみによるかき傷も治療する。",
+    "Vitamin C shortage slows healing, so supply it daily. Keep the floor smooth and dry. Separate fighting males and treat bite wounds early, and treat mites before scratching breaks the skin."
+   ]
+  },
+  "Aortic Calcification": {
+   "causes": [
+    "くわしい原因は分かっていない。カルシウム、リン、ビタミンDの偏った食事と、慢性の腎臓病が関わると考えられる。モルモットでは、腎臓や胃など軟らかい組織に石灰が沈む転移性石灰化が知られている。",
+    "The exact cause is unknown. Diets with unbalanced calcium, phosphorus and vitamin D, and chronic kidney disease, are thought to contribute. Metastatic calcification of soft tissues such as kidney and stomach is recognised in guinea pigs."
+   ],
+   "pathophysiology": [
+    "カルシウムとリンの塩が、大動脈の壁に沈んで硬くなる。広い範囲に及ぶと血液の流れと心臓の負担に影響すると考えられる。血管が詰まるまで症状が出ないことも多い。",
+    "Calcium and phosphate salts settle in the aortic wall and stiffen it. When extensive, this is thought to affect blood flow and the load on the heart. There are often no signs until a vessel is blocked."
+   ],
+   "treatment": [
+    "沈着した石灰を取り除く治療は確立していない。手術や抗菌薬で治す病気ではない。症状がなければ、食事のカルシウム、リン、ビタミンDの偏りを直し、腎臓の値を追う。腎臓病や心不全があれば、その治療を行う。ビタミンCは通常どおり毎日与える。",
+    "No treatment is established for removing the deposits, and surgery or antibiotics do not cure them. Without signs, correct imbalances of dietary calcium, phosphorus and vitamin D and monitor kidney values. Treat kidney disease or heart failure if present. Continue daily vitamin C as usual."
+   ],
+   "prevention": [
+    "チモシーなどの牧草とモルモット用ペレットを与え、ビタミンCだけを補う。ビタミンDやカルシウムを含む総合ビタミン剤は使わない。成長後はアルファルファを控え、高齢になったら腎臓を調べる。",
+    "Feed timothy or similar hay and guinea pig pellets, and supplement vitamin C alone, not multivitamins with vitamin D or calcium. Limit alfalfa after growth and check kidney function in old age."
+   ]
+  }
+ },
+ "chinchilla": {
+  "Otitis Media/Interna": {
+   "prevention": [
+    "飲み水と給水器を清潔に保つ。緑膿菌は汚れた水から広がり、ストレスで発病しやすくなる。砂浴びの砂はこまめに替える。けがをした耳を放置せず、首の傾きが出たらすぐ受診する。",
+    "Keep drinking water and bottles clean: Pseudomonas aeruginosa spreads in contaminated water and stress favours disease. Change dust-bath material often, do not neglect ear injuries and seek prompt care for a head tilt."
+   ]
+  },
+  "Self-Mutilation": {
+   "prevention": [
+    "自分や仲間の毛をかじる行動は、母から子へ伝わることも多い。暑さ、騒音、過密を減らし、牧草とかじり木をいつも置く。皮膚まで傷つける時は、痛みや皮膚病を先に調べる。",
+    "Fur chewing is often passed from mother to young. Reduce heat, noise and crowding, and always provide hay and wood to gnaw. If the skin itself is injured, first look for pain or skin disease."
+   ]
+  },
+  "Pressure Sores": {
+   "prevention": [
+    "金網の床には板や棚を足し、休む所に柔らかい床材を厚く敷く。尿で濡れた床材はすぐ替える。足の裏の硬い所にひび割れや赤みがないかを定期的に見る。",
+    "Add boards or shelves over wire flooring and lay deep, soft bedding where the animal rests. Replace urine-soaked bedding at once and check the soles regularly for cracks or redness."
+   ]
+  },
+  "Alopecia": {
+   "prevention": [
+    "驚かせたり毛をつかんだりすると、身を守るために毛がまとまって抜ける。両手で体を支え、静かに扱う。砂浴びを続ける。円い脱毛とフケは皮膚糸状菌症を疑い、検査とケージの清掃を行う。",
+    "Fright or grabbing the coat makes fur slip as a defence, so handle calmly and support the body with both hands. Provide regular dust baths. Round bald, scaly patches suggest ringworm: test and clean the environment."
+   ]
+  },
+  "Contact Dermatitis": {
+   "prevention": [
+    "砂浴びにはチンチラ専用の細かい砂を使い、香料入りの物や粗い砂を避ける。砂浴びの後は容器を外し、尿の混ざった砂を使い続けない。湿度が高いと毛と皮膚が蒸れるため、涼しく乾いた部屋で飼う。",
+    "Use fine dust made for chinchillas, not scented or coarse sand. Remove the bath after use and discard soiled dust. Humidity keeps the dense coat damp, so house the animal in a cool, dry room."
+   ]
+  },
+  "Aortic Calcification": {
+   "description": [
+    "大動脈と太い血管の壁に、カルシウムとリンの塩が沈む変化です。チンチラでの原因ははっきりしていません。",
+    "Deposits of calcium and phosphate salts in the walls of the aorta and other large vessels. The cause in chinchillas is not clear."
+   ],
+   "diagnosis": [
+    "胸部と腹部のX線で、大動脈の壁に沿う線状の石灰化を確かめる。血液検査でカルシウム、リン、腎臓の値を測り、腎臓病がないかを調べる。心エコーで弁と大動脈の根元、心臓の働きを見る。チンチラでの頻度と、危険を判断する数値の境目は確立していない。",
+    "Look for linear calcification along the aortic wall on thoracic and abdominal radiographs. Measure calcium, phosphorus and kidney values to detect kidney disease, and use echocardiography to assess the valves, aortic root and heart function. Neither the frequency in chinchillas nor a numerical risk cut-off is established."
+   ]
+  }
+ },
+ "hedgehog": {
+  "Contact Dermatitis": {
+   "prevention": [
+    "再生紙やアスペンなど、柔らかく粉の少ない床材を選ぶ。香り付きやざらついた床材を避ける。湿度は40%未満が望ましい。入浴のしすぎは皮膚を乾かすため、汚れた足だけを洗う。",
+    "Choose soft, low-dust bedding such as recycled paper or aspen and avoid scented or rough substrates. Humidity below 40% is preferred. Frequent bathing dries the skin; wash only soiled feet."
+   ]
+  },
+  "Alopecia": {
+   "prevention": [
+    "針が抜ける原因で多いのは、ダニと皮膚糸状菌症である。新しい個体は分けて検査してから合わせる。見つかったら床材を捨てて用具を消毒し、同居のハリネズミも全て治療する。若い時期の生え替わりとは分けて考える。",
+    "Mites and ringworm are the usual causes of quill loss. Isolate and examine new hedgehogs first. If either is found, discard bedding, disinfect equipment and treat all hedgehogs in the home. Normal quilling in the young is a separate matter."
+   ]
+  },
+  "Pododermatitis": {
+   "prevention": [
+    "柔らかく吸水性のある床材を乾いた状態に保つ。回し車は平らな面の物を使い、毎日洗う。糸くずやほつれた布は足に絡むため入れない。爪を切り、太らせない。",
+    "Keep soft, absorbent bedding dry. Use a solid-surface wheel and wash it daily. Keep out loose threads and frayed fabric, which can wrap around toes. Trim nails and prevent obesity."
+   ]
+  }
+ },
+ "sugar_glider": {
+  "Stress-related Alopecia": {
+   "prevention": [
+    "1匹で飼わず、2匹以上で暮らさせる。袋状の寝床と、夜に登って遊べる広いケージを用意する。組み合わせの悪い相手は分ける。雄の頭頂部の無毛はにおいの腺で正常なことがある。",
+    "Keep at least two gliders together, with a sleeping pouch and a large cage for climbing at night. Separate incompatible pairs. A bald spot on the top of a male’s head can be a normal scent gland."
+   ]
+  },
+  "Dermatitis (Bacterial Skin Infection)": {
+   "prevention": [
+    "けんかの傷と自分でかんだ傷が入り口になる。傷を早く洗って手当てする。寝袋と枝を定期的に洗って乾かし、果汁や食べ残しで汚れた毛を放置しない。糸のほつれた布は使わない。",
+    "Bite and self-inflicted wounds are the way in, so clean and treat them early. Wash and dry pouches and perches regularly, do not leave fruit juice or food on the coat and avoid frayed fabric."
+   ]
+  },
+  "Self-Mutilation - Penile": {
+   "prevention": [
+    "性成熟した雄が相手のいない環境で起こしやすい。仲間と暮らさせ、必要なら去勢を考える。手術では埋没縫合と皮膚用接着剤を使い、鎮痛とエリザベスカラーで傷を守る。陰茎が戻らない時はすぐ受診する。",
+    "Sexually mature males without female company are most at risk. House them with companions and consider castration. After surgery, buried sutures, skin glue, good pain relief and an E-collar protect the wound. A penis that does not retract needs immediate care."
+   ]
+  },
+  "Self-Mutilation - Tail": {
+   "prevention": [
+    "孤独と退屈を避け、夜に仲間や人と過ごす時間を毎日2時間以上とる。尾の傷や骨折は自分でかむきっかけになるため、すぐ治療して痛みを抑える。ケージの隙間に尾を挟まない構造にする。",
+    "Prevent loneliness and boredom with companions and at least two hours of social time each night. Tail wounds and fractures trigger chewing, so treat them and control pain at once. Use a cage in which the tail cannot be trapped."
+   ]
+  },
+  "Ick (Bacterial Skin Infection)": {
+   "prevention": [
+    "「イック」はMerck獣医マニュアルでは、トリコモナス類の原虫による感染症を指す。下痢、育児嚢の分泌物、毛のべたつく子を見たら、皮膚の細菌感染と決めず便を調べる。新しい個体は隔離して検便し、食器と寝袋を洗う。",
+    "In the Merck Veterinary Manual, “ick” means infection with a trichomonad protozoan. If there is diarrhoea, pouch discharge or sticky-coated joeys, test the faeces rather than assume a bacterial skin infection. Quarantine and test new gliders, and wash dishes and pouches."
+   ]
+  },
+  "Ick (Stress-Related Dermatitis)": {
+   "prevention": [
+    "原虫によるイックは、ストレスだけで起こる皮膚炎ではない。導入時は便の検査を受け、下痢の個体を群れから離す。環境の急な変化を避けることは発病を減らす助けになるが、検査と治療の代わりにはならない。",
+    "The protozoal disease called ick is not a skin disorder caused by stress alone. Test faeces on arrival and separate gliders with diarrhoea. Avoiding abrupt change may help, but does not replace testing and treatment."
+   ]
+  },
+  "Crab-Eating (Self-Mutilation Precursor)": {
+   "prevention": [
+    "同じ所をなめ続ける、毛をむしる行動は、自分を傷つける前ぶれになる。早い段階で痛み、感染、寄生虫を調べる。仲間、巣箱、夜の運動の場を整え、かみ傷ができたらその日のうちに受診する。",
+    "Constant licking or plucking at one spot can precede self-injury. Check early for pain, infection and parasites. Provide companions, a nest box and room to exercise at night, and seek care the same day if the skin is broken."
+   ]
+  },
+  "Contact Dermatitis": {
+   "prevention": [
+    "寝袋は無香料の洗剤で洗い、よくすすぐ。芳香剤、アロマ、強い消毒薬をケージの近くで使わない。床材は粉と香りの少ない物にする。皮膚が赤くなったら、直前に替えた物を外す。",
+    "Wash pouches in fragrance-free detergent and rinse well. Do not use air fresheners, essential oils or strong disinfectants near the cage, and choose low-dust, unscented substrate. If the skin reddens, remove whatever was changed last."
+   ]
+  },
+  "Alopecia": {
+   "prevention": [
+    "脱毛は病気の名前ではなく症状である。食事のカルシウムとたんぱく質の偏りを直し、ダニと感染を検査で確かめる。相手に毛をむしられる時は組み合わせを変える。",
+    "Hair loss is a sign, not a diagnosis. Correct imbalances of calcium and protein in the diet, and test for mites and infection. If a companion is pulling the hair, change the grouping."
+   ]
+  },
+  "Otitis Media": {
+   "prevention": [
+    "耳の傷とダニを早く治す。歯の根の感染や顔の腫れは耳の近くへ広がることがあるため放置しない。果物の汁が付いた顔と耳を拭く。首の傾きや回る動きはすぐ受診する。",
+    "Treat ear wounds and mites early. Do not neglect tooth-root infection or facial swelling, which can extend towards the ear. Wipe fruit juice from the face and ears. A head tilt or circling needs prompt care."
+   ]
+  },
+  "Pressure Sores": {
+   "prevention": [
+    "弱って木に登れない個体は、柔らかく乾いた布の上で休ませ、体の向きを変える。後肢の麻痺はカルシウム不足で起こることがあるため、食事を整えて動ける状態を保つ。",
+    "Rest gliders too weak to climb on soft, dry cloth and change their position. Hind-limb weakness can come from calcium deficiency, so a balanced diet helps keep them mobile."
+   ]
+  },
+  "Ulcerative Dermatitis": {
+   "prevention": [
+    "かみ傷と縫合した傷を自分で広げやすい。傷ができたら鎮痛とカラーで守る。マイクロチップを入れた所の皮膚炎も報告されているため、挿入の後は毎日見る。",
+    "Gliders readily enlarge bite wounds and sutured incisions, so protect any wound with pain relief and a collar. Dermatitis at microchip sites has been reported; check the site daily after implantation."
+   ]
+  },
+  "Pododermatitis": {
+   "prevention": [
+    "止まり木は太さの違う天然の枝にし、同じ所に体重がかからないようにする。金網だけの床を避け、尿で濡れた枝と棚を洗う。爪が伸びすぎて引っかからないよう整える。",
+    "Offer natural branches of different widths so that weight is not always on the same spot. Avoid bare wire floors, wash urine-soiled perches and shelves and keep the nails from overgrowing and catching."
+   ]
+  }
+ },
+ "degu": {
+  "Barbering (Over-grooming)": {
+   "prevention": [
+    "デグーは群れで暮らす動物なので、相性の合う仲間と広いケージで飼う。長い牧草をいつも置き、巣箱と走れる回し車を用意する。毛をむしる個体が分かれば分けて飼う。",
+    "Degus live in groups, so keep compatible companions in a large cage with hay always available, a nest box and a wheel. If one animal is doing the barbering, house it separately."
+   ]
+  },
+  "Fur Chewing (Barbering) - Severe": {
+   "prevention": [
+    "皮膚が見えるまで進む前に対策を始める。過密、けんか、隠れ場所の不足を直す。食物繊維の不足とダニ、皮膚糸状菌症も調べる。傷ができた個体は離し、感染を防ぐ。",
+    "Act before bare skin appears. Correct crowding, fighting and lack of hiding places, and check for low dietary fibre, mites and ringworm. Move injured animals away from the group and prevent infection."
+   ]
+  },
+  "Barbering": {
+   "prevention": [
+    "かじり木、牧草、掘れる深い床材で、口と手を使う時間を増やす。ケージの配置や仲間を急に変えない。毛が切れたように短い所が増えていないかを、体重を量る時に確かめる。",
+    "Wood to gnaw, hay and deep bedding to dig in keep mouth and paws busy. Avoid sudden changes of layout or companions, and look for patches of clipped-looking hair when you weigh the animal."
+   ]
+  },
+  "Alopecia": {
+   "prevention": [
+    "鼻の毛だけが薄い時は、金網をかじる癖でこすれていることが多い。かじれない側面のケージに替える。ほかの所の脱毛は、寄生虫、カビ、仲間のかじりを順に調べる。",
+    "Hair loss limited to the nose often comes from gnawing on bars; use a cage without bars to chew. Elsewhere, check in turn for parasites, fungi and chewing by companions."
+   ]
+  },
+  "Sand Bath Dermatitis": {
+   "prevention": [
+    "細かく清潔な砂浴び用の砂を使い、尿の混ざった砂はすぐ捨てる。砂を入れたままにせず、時間を決めて出す。目や鼻が赤くなる時は砂の種類を替え、回数を減らす。砂浴びをやめると毛が脂でべたつく。",
+    "Use clean, fine bathing sand and discard it once soiled. Offer it for set periods rather than leaving it in the cage. If the eyes or nose redden, change the sand and bathe less often; without baths the coat becomes greasy."
+   ]
+  },
+  "Aortic Calcification": {
+   "pathophysiology": [
+    "血管の壁にカルシウムとリンの塩が沈み、硬くなる。人や実験動物では、高血糖と脂質の異常が血管の細胞を傷め、石灰化を進める。糖尿病になりやすいデグーでも、同じしくみが考えられている。",
+    "Calcium and phosphate salts are deposited in vessel walls, which stiffen. In people and laboratory animals, high glucose and abnormal lipids injure vascular cells and promote calcification; the same is thought to happen in degus, which are prone to diabetes."
+   ]
+  }
+ },
+ "bird": {
+  "Ulcerative Dermatitis": {
+   "prevention": [
+    "止まり木の太さと材質を変え、足の裏の同じ所に体重をかけない。太らせず、ビタミンAの足りた食事にする。自分でつつく傷は早く保護し、原因となる痛み、感染、ストレスを調べる。",
+    "Vary the width and texture of perches so that weight does not fall on one spot. Prevent obesity and provide enough vitamin A. Protect self-inflicted wounds early and look for pain, infection or stress behind them."
+   ]
+  },
+  "Alopecia": {
+   "prevention": [
+    "羽が抜ける原因は、換羽、毛引き、ウイルス、栄養の偏りなど多い。水浴びか霧吹きをこまめに行い、遊びと睡眠の時間を保つ。新しい鳥は隔離し、サーコウイルスなどの検査を受けてから合わせる。",
+    "Feather loss has many causes, among them moult, feather plucking, viruses and poor diet. Bathe or mist often and protect time for play and sleep. Quarantine new birds and test for viruses such as circovirus before introduction."
+   ]
+  },
+  "Dermatological Allergic Disease": {
+   "prevention": [
+    "鳥の皮膚アレルギーは診断法が確立しておらず、決まった予防法はない。たばこの煙、香料、ほこりを避け、換気と水浴びを続ける。かゆみや毛引きでは、感染症と内臓の病気を先に調べる。",
+    "Skin allergy in birds has no established diagnostic test and no standard prevention. Avoid tobacco smoke, fragrances and dust, ventilate and offer baths. With itch or plucking, first look for infection and internal disease."
+   ]
+  },
+  "Chronic Dermatitis": {
+   "prevention": [
+    "長引く皮膚炎は、刺激や傷のもとが残っていることが多い。止まり木と床を清潔に保ち、部屋の乾きすぎを避ける。種子だけの食事を改める。治療の途中でやめず、治ったことを確かめる。",
+    "Dermatitis that persists usually has a continuing source of irritation or injury. Keep perches and floor clean, avoid very dry air and move away from an all-seed diet. Finish treatment and have healing confirmed."
+   ]
+  },
+  "Cloacal Prolapse": {
+   "prevention": [
+    "長く続く産卵、いきみ、便秘のもとを減らす。巣になる物と長い日照を避け、カルシウムを足りた状態にする。総排泄腔の乳頭腫や寄生虫も調べる。飛び出した組織は乾かさず、すぐ受診する。",
+    "Reduce the causes of straining: continuous laying, constipation, cloacal papillomas and parasites. Avoid nest-like objects and long days and provide enough calcium. Keep prolapsed tissue moist and seek care at once."
+   ]
+  },
+  "Renal Tumor (Renal Adenocarcinoma)": {
+   "prevention": [
+    "鳥の腎腫瘍に、確立した予防法はない。腫瘍が足の神経を押すため、片足だけの異常をけがと決めない。片足の麻痺、腹部の膨らみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents renal tumor in birds. The mass can press on the nerve to the leg, so do not assume that one-sided lameness is an injury. Seek an early examination for weakness of one leg or a swollen abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Squamous Cell Carcinoma (Skin)": {
+   "prevention": [
+    "鳥の扁平上皮癌に、確立した予防法はない。目の周り、くちばし、翼の先、指をよく見る。治らない傷、痂皮、出血するしこりに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents squamous cell carcinoma in birds. Look closely around the eyes, beak, wing tips and toes. Seek an early examination for a wound that does not heal, crusts or a bleeding lump. Weekly weighing helps to detect change."
+   ]
+  },
+  "Bile Duct Carcinoma (Cholangiocarcinoma)": {
+   "prevention": [
+    "鳥の胆管癌に、確立した予防法はない。内部乳頭腫のあるオウム類では胆管の癌が起こりやすいため、定期的に調べる。体重の減少、緑色の尿酸、総排泄腔のいぼに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents bile duct carcinoma in birds. Parrots with internal papillomatosis are at higher risk of bile duct cancer and need regular checks. Seek an early examination for weight loss, green urates or wart-like growths in the cloaca. Weekly weighing helps to detect change."
+   ]
+  },
+  "Avian Renal Tumor": {
+   "prevention": [
+    "鳥の鳥類腎腫瘍に、確立した予防法はない。腫瘍が足の神経を押すため、片足だけの異常をけがと決めない。片足の麻痺、腹部の膨らみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents avian renal tumor in birds. The mass can press on the nerve to the leg, so do not assume that one-sided lameness is an injury. Seek an early examination for weakness of one leg or a swollen abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Adrenal Tumor": {
+   "prevention": [
+    "鳥の副腎腫瘍に、確立した予防法はない。鳥では報告が少なく、生前の診断は難しい。水を多く飲む、体重の減少、羽の質の低下に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents adrenal tumor in birds. Few cases are reported in birds and diagnosis in life is difficult. Seek an early examination for increased drinking, weight loss or poor feather quality. Weekly weighing helps to detect change."
+   ]
+  },
+  "Thyroid Tumor": {
+   "prevention": [
+    "鳥の甲状腺腫瘍に、確立した予防法はない。ヨウ素の不足による甲状腺腫を先に確かめる。ヨウ素で良くならない腫れは腫瘍を疑う。呼吸の音、吐き戻し、胸の入口の膨らみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents thyroid tumor in birds. Check first for goitre from iodine shortage; a swelling that does not respond to iodine suggests a tumour. Seek an early examination for noisy breathing, regurgitation or a swelling at the chest inlet. Weekly weighing helps to detect change."
+   ]
+  },
+  "Pituitary Tumor": {
+   "prevention": [
+    "鳥の下垂体腫瘍に、確立した予防法はない。セキセイインコで報告が多く、若い鳥にも起こる。水を多く飲む、目が見えにくい、けいれんに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents pituitary tumor in birds. It is reported most in budgerigars and can affect young birds. Seek an early examination for increased drinking, poor vision or seizures. Weekly weighing helps to detect change."
+   ]
+  },
+  "Renal Adenocarcinoma": {
+   "prevention": [
+    "鳥の腎腺癌に、確立した予防法はない。腫瘍が足の神経を押すため、片足だけの異常をけがと決めない。片足の麻痺、腹部の膨らみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents renal adenocarcinoma in birds. The mass can press on the nerve to the leg, so do not assume that one-sided lameness is an injury. Seek an early examination for weakness of one leg or a swollen abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Intestinal Adenocarcinoma": {
+   "prevention": [
+    "鳥の腸腺癌に、確立した予防法はない。症状は感染や異物でも出るため、画像検査で区別する。吐き戻し、体重の減少、便に混じる未消化の餌に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents intestinal adenocarcinoma in birds. Infection and foreign bodies cause the same signs, so imaging is needed to tell them apart. Seek an early examination for regurgitation, weight loss or undigested food in the droppings. Weekly weighing helps to detect change."
+   ]
+  },
+  "Crop Adenocarcinoma": {
+   "prevention": [
+    "鳥のそ嚢腺癌に、確立した予防法はない。症状は感染や異物でも出るため、画像検査で区別する。吐き戻し、体重の減少、便に混じる未消化の餌に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents crop adenocarcinoma in birds. Infection and foreign bodies cause the same signs, so imaging is needed to tell them apart. Seek an early examination for regurgitation, weight loss or undigested food in the droppings. Weekly weighing helps to detect change."
+   ]
+  },
+  "Syringeal Stenosis": {
+   "prevention": [
+    "鳴管の狭まりは、アスペルギルス症などの炎症、異物、気管挿管の後に起こる。カビた床材と餌を避けて換気する。種子の殻を吸い込ませない。麻酔の後の声や呼吸の変化はすぐ伝える。",
+    "Narrowing follows inflammation such as aspergillosis, inhaled material or intubation. Avoid mouldy litter and feed, ventilate, prevent inhalation of seed husks and report voice or breathing changes after anaesthesia."
+   ]
+  },
+  "Polycythemia": {
+   "prevention": [
+    "多くは心臓や肺の病気による酸素不足が原因になる。換気を良くし、煙とほこりを避ける。粉の多い鳥と一緒に飼うコンゴウインコでは、空気清浄と距離をとることが役立つ。脱水を防ぐ。",
+    "It is usually secondary to low oxygen from heart or lung disease. Ventilate and avoid smoke and dust. Macaws kept with powder-down species benefit from air filtration and distance. Prevent dehydration."
+   ]
+  },
+  "Vent Prolapse": {
+   "prevention": [
+    "卵詰まりを防ぐことが中心になる。産卵する雌にはカルシウムと日光または紫外線を確保し、太らせない。一度起こした鳥は再発しやすいため、産卵を抑える環境を続ける。",
+    "Preventing egg binding is central. Laying hens need calcium, sunlight or UV light and a healthy weight. Recurrence is common, so keep conditions that discourage laying."
+   ]
+  },
+  "Reproductive Neoplasia": {
+   "prevention": [
+    "鳥の生殖器腫瘍に、確立した予防法はない。産卵を続けさせない環境にし、長い日照と巣箱を避ける。腹部の膨らみ、呼吸の苦しさ、産卵の異常に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents reproductive neoplasia in birds. Discourage continuous laying by avoiding long days and nest boxes. Seek an early examination for a swollen abdomen, laboured breathing or abnormal laying. Weekly weighing helps to detect change."
+   ]
+  },
+  "Sertoli Cell Tumor": {
+   "prevention": [
+    "鳥のセルトリ細胞腫に、確立した予防法はない。雄の発情が長く続かないよう、明るい時間と巣になる物を減らす。効果は確かめられていない。片足の麻痺、腹部の膨らみ、息の苦しさに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents Sertoli cell tumor in birds. Shorter day length and removing nest-like objects limit prolonged breeding condition in males, although a protective effect is unproven. Seek an early examination for weakness of one leg, a swollen abdomen or laboured breathing. Weekly weighing helps to detect change."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "鳥の白血病に、確立した予防法はない。鶏のウイルス性の白血病に触れないよう、家禽と飼育場所を分ける。飼い鳥の多くは原因不明である。元気のなさ、粘膜の白さ、体重の減少に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents leukemia in birds. Keep pet birds apart from poultry, which carry leukosis viruses; in most pet birds the cause is unknown. Seek an early examination for lethargy, pale membranes or weight loss. Weekly weighing helps to detect change."
+   ]
+  },
+  "Hepatic Neoplasia": {
+   "prevention": [
+    "鳥の肝腫瘍性疾患に、確立した予防法はない。脂肪の多い種子を控え、カビた餌を与えない。体重の減少、緑色の尿酸、くちばしと爪の伸びすぎに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents hepatic neoplasia in birds. Limit fatty seeds and never feed mouldy food. Seek an early examination for weight loss, green urates or an overgrown beak and nails. Weekly weighing helps to detect change."
+   ]
+  },
+  "Gastrointestinal Neoplasia": {
+   "prevention": [
+    "鳥の消化管腫瘍に、確立した予防法はない。症状は感染や異物でも出るため、画像検査で区別する。吐き戻し、体重の減少、便に混じる未消化の餌に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents gastrointestinal neoplasia in birds. Infection and foreign bodies cause the same signs, so imaging is needed to tell them apart. Seek an early examination for regurgitation, weight loss or undigested food in the droppings. Weekly weighing helps to detect change."
+   ]
+  },
+  "Respiratory Neoplasia": {
+   "prevention": [
+    "鳥の呼吸器腫瘍に、確立した予防法はない。たばこの煙と調理の煙を避け、換気する。真菌症との見分けが要る。声の変化、尾を振る呼吸、運動を嫌がる様子に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents respiratory neoplasia in birds. Avoid tobacco and cooking fumes and ventilate. It must be told apart from fungal disease. Seek an early examination for a changed voice, tail bobbing or reluctance to exercise. Weekly weighing helps to detect change."
+   ]
+  },
+  "Dermatological Neoplasia": {
+   "prevention": [
+    "鳥の皮膚腫瘍性疾患に、確立した予防法はない。目の周り、くちばし、翼の先、指をよく見る。治らない傷、痂皮、出血するしこりに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents dermatological neoplasia in birds. Look closely around the eyes, beak, wing tips and toes. Seek an early examination for a wound that does not heal, crusts or a bleeding lump. Weekly weighing helps to detect change."
+   ]
+  },
+  "Urogenital Neoplasia": {
+   "prevention": [
+    "鳥の泌尿生殖器腫瘍に、確立した予防法はない。卵を産む時期の変化と決めず、画像で確かめる。腹部の膨らみ、いきみ、足の麻痺に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents urogenital neoplasia in birds. Do not put the signs down to egg laying; confirm by imaging. Seek an early examination for a swollen abdomen, straining or leg weakness. Weekly weighing helps to detect change."
+   ]
+  },
+  "Neurological Neoplasia": {
+   "prevention": [
+    "鳥の神経系腫瘍に、確立した予防法はない。重金属の中毒と感染を先に除外する。けいれん、ふらつき、首の傾きに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents neurological neoplasia in birds. Rule out heavy-metal poisoning and infection first. Seek an early examination for seizures, loss of balance or a head tilt. Weekly weighing helps to detect change."
+   ]
+  },
+  "Ophthalmological Neoplasia": {
+   "prevention": [
+    "鳥の眼科腫瘍に、確立した予防法はない。目の病気が片側だけ続く時は、奥の腫瘍も考える。目の突出、濁り、大きさの左右差に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents ophthalmological neoplasia in birds. When disease persists in one eye, consider a tumour behind it. Seek an early examination for a bulging or cloudy eye or a difference in size. Weekly weighing helps to detect change."
+   ]
+  },
+  "Cardiovascular Neoplasia": {
+   "prevention": [
+    "鳥の心血管腫瘍に、確立した予防法はない。まれな病気で、多くは心エコーで見つかる。疲れやすさ、呼吸の速さ、腹水に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents cardiovascular neoplasia in birds. It is rare and is mostly found by echocardiography. Seek an early examination for tiring easily, fast breathing or fluid in the abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Musculoskeletal Neoplasia": {
+   "prevention": [
+    "鳥の筋骨格系腫瘍に、確立した予防法はない。軽い力で折れた骨は、腫瘍と代謝性骨疾患の両方を調べる。腫れて硬い翼や足、痛み、骨折に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents musculoskeletal neoplasia in birds. When a bone breaks with little force, check for both tumour and metabolic bone disease. Seek an early examination for a hard swelling of wing or leg, pain or a fracture. Weekly weighing helps to detect change."
+   ]
+  },
+  "Endocrine Neoplasia": {
+   "prevention": [
+    "鳥の内分泌腫瘍に、確立した予防法はない。ホルモンの検査だけで決めず、画像検査を加える。水を多く飲む、体重の変化、羽の異常に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents endocrine neoplasia in birds. Do not rely on hormone tests alone; add imaging. Seek an early examination for increased drinking, weight change or abnormal feathers. Weekly weighing helps to detect change."
+   ]
+  },
+  "Hematological Neoplasia": {
+   "prevention": [
+    "鳥の血液腫瘍性疾患に、確立した予防法はない。鶏のウイルス性の白血病に触れないよう、家禽と飼育場所を分ける。飼い鳥の多くは原因不明である。元気のなさ、粘膜の白さ、体重の減少に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents hematological neoplasia in birds. Keep pet birds apart from poultry, which carry leukosis viruses; in most pet birds the cause is unknown. Seek an early examination for lethargy, pale membranes or weight loss. Weekly weighing helps to detect change."
+   ]
+  }
+ },
+ "parakeet": {
+  "Dermatitis": {
+   "prevention": [
+    "ろう膜や足のかさつきは、トリヒゼンダニのことがある。早く見つけて同居の鳥も治療する。止まり木と巣箱を洗って乾かす。種子だけでなくペレットと緑の野菜を与える。",
+    "Crusting of the cere or feet may be Knemidokoptes mites; find them early and treat cage-mates too. Wash and dry perches and nest boxes, and feed pellets and greens rather than seed alone."
+   ]
+  },
+  "Alopecia": {
+   "prevention": [
+    "セキセイインコの羽が何度も抜ける時は、サーコウイルスやポリオーマウイルスの検査を受ける。導入した鳥はすぐ合わせない。頭の羽だけが抜ける時は、仲間につつかれていないかを見る。",
+    "When a budgerigar loses feathers repeatedly, test for circovirus and polyomavirus, and do not mix newly acquired birds straight away. If only head feathers are missing, watch for pecking by a companion."
+   ]
+  },
+  "Dermatological Allergic Disease": {
+   "prevention": [
+    "インコでアレルギーと確かめられた例は少なく、予防法は決まっていない。粉や香りの強い床材、線香、スプレーを鳥の部屋で使わない。症状が出た日の食べ物と環境の変化を記録する。",
+    "Proven allergy is rare in parakeets and no standard prevention exists. Do not use dusty or scented litter, incense or sprays in the bird room, and note changes in food and surroundings on the day signs appear."
+   ]
+  },
+  "Chronic Dermatitis": {
+   "prevention": [
+    "同じ所をつつき続ける癖ができる前に、原因を見つけて治す。1羽で過ごす時間が長い鳥には、かじれる玩具と放鳥の時間を増やす。皮膚の下のしこりは腫瘍のこともあるため調べる。",
+    "Find and treat the cause before picking at one spot becomes a habit. Give birds left alone for long periods chewable toys and time out of the cage. Have lumps under the skin examined, as they may be tumours."
+   ]
+  },
+  "Renal Tumors": {
+   "prevention": [
+    "インコの腎腫瘍に、確立した予防法はない。腫瘍が足の神経を押すため、片足だけの異常をけがと決めない。片足の麻痺、腹部の膨らみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents renal tumors in parakeets. The mass can press on the nerve to the leg, so do not assume that one-sided lameness is an injury. Seek an early examination for weakness of one leg or a swollen abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Testicular Tumors": {
+   "prevention": [
+    "インコの精巣腫瘍に、確立した予防法はない。雄の発情が長く続かないよう、明るい時間と巣になる物を減らす。効果は確かめられていない。ろう膜の色の変化、片足の麻痺、腹部の膨らみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents testicular tumors in parakeets. Shorter day length and removing nest-like objects limit prolonged breeding condition in males, although a protective effect is unproven. Seek an early examination for a change in cere colour, weakness of one leg or a swollen abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Cloacitis (Vent Infection)": {
+   "prevention": [
+    "総排泄腔の周りの羽に便が付いたままにしない。止まり木と水入れを毎日洗う。長い産卵と下痢の原因を治す。いぼ、結石、寄生虫が隠れていないかを便と視診で確かめる。",
+    "Do not leave droppings caked on the vent feathers and wash perches and water dishes daily. Treat diarrhoea and prolonged laying, and check for papillomas, cloacal stones and parasites."
+   ]
+  },
+  "Preen Gland Tumor (Uropygial Gland)": {
+   "prevention": [
+    "インコの尾脂腺腫瘍に、確立した予防法はない。尾脂腺の詰まりや膿瘍と似るため、細胞の検査で区別する。尾の付け根の腫れ、出血、左右差に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents preen gland tumor in parakeets. Blockage and abscess of the gland look similar, so cytology is needed. Seek an early examination for swelling, bleeding or asymmetry at the base of the tail. Weekly weighing helps to detect change."
+   ]
+  },
+  "Seminoma (Testicular Tumor)": {
+   "prevention": [
+    "インコのセミノーマに、確立した予防法はない。雄の発情が長く続かないよう、明るい時間と巣になる物を減らす。効果は確かめられていない。ろう膜の色の変化、片足の麻痺、腹部の膨らみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents seminoma in parakeets. Shorter day length and removing nest-like objects limit prolonged breeding condition in males, although a protective effect is unproven. Seek an early examination for a change in cere colour, weakness of one leg or a swollen abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Internal Papillomatosis": {
+   "prevention": [
+    "インコの内部乳頭腫症に、確立した予防法はない。ヘルペスウイルスとの関わりが知られている。新しい鳥を隔離して調べ、発症した鳥を繁殖や同居に使わない。総排泄腔や口の中のいぼ、血の混じる便、いきみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents internal papillomatosis in parakeets. A link with psittacine herpesviruses is recognised. Quarantine and test new birds, and do not breed or mix affected ones. Seek an early examination for wart-like growths in the cloaca or mouth, blood in the droppings or straining. Weekly weighing helps to detect change."
+   ]
+  },
+  "Squamous Cell Carcinoma – Oral": {
+   "prevention": [
+    "インコの口腔扁平上皮癌に、確立した予防法はない。ビタミンAの足りた食事で口の粘膜を健康に保つ。口の中の白い塊、よだれ、食べこぼしに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents squamous cell carcinoma of the mouth in parakeets. A diet with enough vitamin A keeps the oral lining healthy. Seek an early examination for a white mass in the mouth, drooling or dropping food. Weekly weighing helps to detect change."
+   ]
+  },
+  "Reproductive Neoplasia": {
+   "prevention": [
+    "インコの生殖器腫瘍に、確立した予防法はない。産卵を続けさせない環境にし、長い日照と巣箱を避ける。腹部の膨らみ、呼吸の苦しさ、産卵の異常に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents reproductive neoplasia in parakeets. Discourage continuous laying by avoiding long days and nest boxes. Seek an early examination for a swollen abdomen, laboured breathing or abnormal laying. Weekly weighing helps to detect change."
+   ]
+  },
+  "Sertoli Cell Tumor": {
+   "prevention": [
+    "インコのセルトリ細胞腫に、確立した予防法はない。雄の発情が長く続かないよう、明るい時間と巣になる物を減らす。効果は確かめられていない。ろう膜の色の変化、片足の麻痺、腹部の膨らみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents Sertoli cell tumor in parakeets. Shorter day length and removing nest-like objects limit prolonged breeding condition in males, although a protective effect is unproven. Seek an early examination for a change in cere colour, weakness of one leg or a swollen abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "インコの白血病に、確立した予防法はない。鶏のウイルス性の白血病に触れないよう、家禽と飼育場所を分ける。飼い鳥の多くは原因不明である。元気のなさ、粘膜の白さ、体重の減少に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents leukemia in parakeets. Keep pet birds apart from poultry, which carry leukosis viruses; in most pet birds the cause is unknown. Seek an early examination for lethargy, pale membranes or weight loss. Weekly weighing helps to detect change."
+   ]
+  },
+  "Papilloma": {
+   "prevention": [
+    "インコの乳頭腫に、確立した予防法はない。ヘルペスウイルスとの関わりが知られている。新しい鳥を隔離して調べ、発症した鳥を繁殖や同居に使わない。総排泄腔や口の中のいぼ、血の混じる便、いきみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents papilloma in parakeets. A link with psittacine herpesviruses is recognised. Quarantine and test new birds, and do not breed or mix affected ones. Seek an early examination for wart-like growths in the cloaca or mouth, blood in the droppings or straining. Weekly weighing helps to detect change."
+   ]
+  },
+  "Papillomatosis (Internal)": {
+   "prevention": [
+    "インコの内臓乳頭腫症に、確立した予防法はない。ヘルペスウイルスとの関わりが知られている。新しい鳥を隔離して調べ、発症した鳥を繁殖や同居に使わない。総排泄腔や口の中のいぼ、血の混じる便、いきみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents papillomatosis in parakeets. A link with psittacine herpesviruses is recognised. Quarantine and test new birds, and do not breed or mix affected ones. Seek an early examination for wart-like growths in the cloaca or mouth, blood in the droppings or straining. Weekly weighing helps to detect change."
+   ]
+  },
+  "Hepatic Neoplasia": {
+   "prevention": [
+    "インコの肝腫瘍性疾患に、確立した予防法はない。脂肪の多い種子を控え、カビた餌を与えない。体重の減少、緑色の尿酸、くちばしと爪の伸びすぎに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents hepatic neoplasia in parakeets. Limit fatty seeds and never feed mouldy food. Seek an early examination for weight loss, green urates or an overgrown beak and nails. Weekly weighing helps to detect change."
+   ]
+  },
+  "Gastrointestinal Neoplasia": {
+   "prevention": [
+    "インコの消化管腫瘍に、確立した予防法はない。症状は感染や異物でも出るため、画像検査で区別する。吐き戻し、体重の減少、便に混じる未消化の餌に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents gastrointestinal neoplasia in parakeets. Infection and foreign bodies cause the same signs, so imaging is needed to tell them apart. Seek an early examination for regurgitation, weight loss or undigested food in the droppings. Weekly weighing helps to detect change."
+   ]
+  },
+  "Respiratory Neoplasia": {
+   "prevention": [
+    "インコの呼吸器腫瘍に、確立した予防法はない。たばこの煙と調理の煙を避け、換気する。真菌症との見分けが要る。声の変化、尾を振る呼吸、運動を嫌がる様子に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents respiratory neoplasia in parakeets. Avoid tobacco and cooking fumes and ventilate. It must be told apart from fungal disease. Seek an early examination for a changed voice, tail bobbing or reluctance to exercise. Weekly weighing helps to detect change."
+   ]
+  },
+  "Dermatological Neoplasia": {
+   "prevention": [
+    "インコの皮膚腫瘍性疾患に、確立した予防法はない。目の周り、くちばし、翼の先、指をよく見る。治らない傷、痂皮、出血するしこりに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents dermatological neoplasia in parakeets. Look closely around the eyes, beak, wing tips and toes. Seek an early examination for a wound that does not heal, crusts or a bleeding lump. Weekly weighing helps to detect change."
+   ]
+  },
+  "Urogenital Neoplasia": {
+   "prevention": [
+    "インコの泌尿生殖器腫瘍に、確立した予防法はない。卵を産む時期の変化と決めず、画像で確かめる。腹部の膨らみ、いきみ、足の麻痺に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents urogenital neoplasia in parakeets. Do not put the signs down to egg laying; confirm by imaging. Seek an early examination for a swollen abdomen, straining or leg weakness. Weekly weighing helps to detect change."
+   ]
+  },
+  "Neurological Neoplasia": {
+   "prevention": [
+    "インコの神経系腫瘍に、確立した予防法はない。重金属の中毒と感染を先に除外する。けいれん、ふらつき、首の傾きに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents neurological neoplasia in parakeets. Rule out heavy-metal poisoning and infection first. Seek an early examination for seizures, loss of balance or a head tilt. Weekly weighing helps to detect change."
+   ]
+  },
+  "Ophthalmological Neoplasia": {
+   "prevention": [
+    "インコの眼科腫瘍に、確立した予防法はない。目の病気が片側だけ続く時は、奥の腫瘍も考える。目の突出、濁り、大きさの左右差に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents ophthalmological neoplasia in parakeets. When disease persists in one eye, consider a tumour behind it. Seek an early examination for a bulging or cloudy eye or a difference in size. Weekly weighing helps to detect change."
+   ]
+  },
+  "Cardiovascular Neoplasia": {
+   "prevention": [
+    "インコの心血管腫瘍に、確立した予防法はない。まれな病気で、多くは心エコーで見つかる。疲れやすさ、呼吸の速さ、腹水に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents cardiovascular neoplasia in parakeets. It is rare and is mostly found by echocardiography. Seek an early examination for tiring easily, fast breathing or fluid in the abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Musculoskeletal Neoplasia": {
+   "prevention": [
+    "インコの筋骨格系腫瘍に、確立した予防法はない。軽い力で折れた骨は、腫瘍と代謝性骨疾患の両方を調べる。腫れて硬い翼や足、痛み、骨折に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents musculoskeletal neoplasia in parakeets. When a bone breaks with little force, check for both tumour and metabolic bone disease. Seek an early examination for a hard swelling of wing or leg, pain or a fracture. Weekly weighing helps to detect change."
+   ]
+  },
+  "Endocrine Neoplasia": {
+   "prevention": [
+    "インコの内分泌腫瘍に、確立した予防法はない。ホルモンの検査だけで決めず、画像検査を加える。水を多く飲む、体重の変化、羽の異常に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents endocrine neoplasia in parakeets. Do not rely on hormone tests alone; add imaging. Seek an early examination for increased drinking, weight change or abnormal feathers. Weekly weighing helps to detect change."
+   ]
+  },
+  "Hematological Neoplasia": {
+   "prevention": [
+    "インコの血液腫瘍性疾患に、確立した予防法はない。鶏のウイルス性の白血病に触れないよう、家禽と飼育場所を分ける。飼い鳥の多くは原因不明である。元気のなさ、粘膜の白さ、体重の減少に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents hematological neoplasia in parakeets. Keep pet birds apart from poultry, which carry leukosis viruses; in most pet birds the cause is unknown. Seek an early examination for lethargy, pale membranes or weight loss. Weekly weighing helps to detect change."
+   ]
+  },
+  "Systemic Neoplasia (Metastatic)": {
+   "prevention": [
+    "インコの全身性腫瘍に、確立した予防法はない。最初のしこりを小さいうちに調べることが、広がりを防ぐ助けになる。急な体重の減少、しこり、息の苦しさに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents systemic neoplasia in parakeets. Examining the first lump while it is small is the best chance of limiting spread. Seek an early examination for rapid weight loss, lumps or laboured breathing. Weekly weighing helps to detect change."
+   ]
+  }
+ },
+ "parrot": {
+  "Dermatitis": {
+   "prevention": [
+    "天然の枝の止まり木を使い、紙やすりの付いた物を避ける。毎日のように霧吹きや水浴びをさせる。羽をつつき始めたら、感染、金属中毒、肝臓の病気、退屈を分けて調べる。",
+    "Use natural branch perches, not sandpaper covers, and mist or bathe the bird often. When feather picking starts, investigate infection, metal toxicity, liver disease and boredom separately."
+   ]
+  },
+  "Alopecia": {
+   "prevention": [
+    "オウム類の羽の異常では、嘴羽毛病のサーコウイルスを検査する。羽、羽の粉、便でうつるため、陽性の鳥を分ける。採食に時間のかかる玩具と規則正しい睡眠で、毛引きのきっかけを減らす。",
+    "Test parrots with abnormal feathers for the circovirus of psittacine beak and feather disease. It spreads in feathers, dander and droppings, so separate positive birds. Foraging toys and regular sleep reduce triggers for plucking."
+   ]
+  },
+  "Iodine Deficiency (Thyroid Hyperplasia)": {
+   "treatment": [
+    "ヨウ素を補い、食事を直すことが治療の中心。Merck獣医マニュアルでは、ルゴール液1滴を飲み水250 mLに加える。ペレットなどヨウ素を含む食事を食べるようになり、症状が消えるまで続ける。呼吸が苦しい鳥は、触るのを最小限にして酸素室で落ち着かせる。すでにペレットを十分食べている鳥には、ヨウ素を足さない。 抗甲状腺薬は使わない。",
+    "Iodine and a corrected diet are the basis of treatment. The Merck Veterinary Manual gives one drop of Lugol’s iodine in 250 mL of drinking water until the bird eats pellets or another fortified diet and signs have gone. Handle birds in respiratory distress as little as possible and stabilise them in oxygen. Do not add iodine for birds already eating enough pellets. Antithyroid drugs are not indicated."
+   ]
+  },
+  "Egg Yolk Peritonitis": {
+   "prevention": [
+    "続けて卵を産ませないことが大切である。日照を短くし、巣箱と巣材を取り除き、背中をなでない。カルシウムの足りた食事にし、太らせない。産卵を繰り返す鳥は、ホルモンによる抑制を獣医師と相談する。",
+    "The aim is to stop repeated laying. Shorten day length, remove nest boxes and material and avoid stroking the back. Feed enough calcium and prevent obesity. For persistent layers, discuss hormonal control with a veterinarian."
+   ]
+  },
+  "Seminoma (Testicular Tumor)": {
+   "prevention": [
+    "オウム類のセミノーマに、確立した予防法はない。雄の発情が長く続かないよう、明るい時間と巣になる物を減らす。効果は確かめられていない。片足の麻痺、腹部の膨らみ、息の苦しさに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents seminoma in parrots. Shorter day length and removing nest-like objects limit prolonged breeding condition in males, although a protective effect is unproven. Seek an early examination for weakness of one leg, a swollen abdomen or laboured breathing. Weekly weighing helps to detect change."
+   ]
+  },
+  "Reproductive Neoplasia": {
+   "prevention": [
+    "オウム類の生殖器腫瘍に、確立した予防法はない。産卵を続けさせない環境にし、長い日照と巣箱を避ける。腹部の膨らみ、呼吸の苦しさ、産卵の異常に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents reproductive neoplasia in parrots. Discourage continuous laying by avoiding long days and nest boxes. Seek an early examination for a swollen abdomen, laboured breathing or abnormal laying. Weekly weighing helps to detect change."
+   ]
+  },
+  "Testicular Tumor": {
+   "prevention": [
+    "オウム類の精巣腫瘍に、確立した予防法はない。雄の発情が長く続かないよう、明るい時間と巣になる物を減らす。効果は確かめられていない。片足の麻痺、腹部の膨らみ、息の苦しさに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents testicular tumor in parrots. Shorter day length and removing nest-like objects limit prolonged breeding condition in males, although a protective effect is unproven. Seek an early examination for weakness of one leg, a swollen abdomen or laboured breathing. Weekly weighing helps to detect change."
+   ]
+  },
+  "Sertoli Cell Tumor": {
+   "prevention": [
+    "オウム類のセルトリ細胞腫に、確立した予防法はない。雄の発情が長く続かないよう、明るい時間と巣になる物を減らす。効果は確かめられていない。片足の麻痺、腹部の膨らみ、息の苦しさに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents Sertoli cell tumor in parrots. Shorter day length and removing nest-like objects limit prolonged breeding condition in males, although a protective effect is unproven. Seek an early examination for weakness of one leg, a swollen abdomen or laboured breathing. Weekly weighing helps to detect change."
+   ]
+  },
+  "Renal Tumor": {
+   "prevention": [
+    "オウム類の腎腫瘍に、確立した予防法はない。腫瘍が足の神経を押すため、片足だけの異常をけがと決めない。片足の麻痺、腹部の膨らみに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents renal tumor in parrots. The mass can press on the nerve to the leg, so do not assume that one-sided lameness is an injury. Seek an early examination for weakness of one leg or a swollen abdomen. Weekly weighing helps to detect change."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "オウム類の白血病に、確立した予防法はない。鶏のウイルス性の白血病に触れないよう、家禽と飼育場所を分ける。飼い鳥の多くは原因不明である。元気のなさ、粘膜の白さ、体重の減少に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents leukemia in parrots. Keep pet birds apart from poultry, which carry leukosis viruses; in most pet birds the cause is unknown. Seek an early examination for lethargy, pale membranes or weight loss. Weekly weighing helps to detect change."
+   ]
+  },
+  "Hepatic Neoplasia": {
+   "prevention": [
+    "オウム類の肝腫瘍性疾患に、確立した予防法はない。脂肪の多い種子を控え、カビた餌を与えない。体重の減少、緑色の尿酸、くちばしと爪の伸びすぎに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents hepatic neoplasia in parrots. Limit fatty seeds and never feed mouldy food. Seek an early examination for weight loss, green urates or an overgrown beak and nails. Weekly weighing helps to detect change."
+   ]
+  },
+  "Gastrointestinal Neoplasia": {
+   "prevention": [
+    "オウム類の消化管腫瘍に、確立した予防法はない。症状は感染や異物でも出るため、画像検査で区別する。吐き戻し、体重の減少、便に混じる未消化の餌に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents gastrointestinal neoplasia in parrots. Infection and foreign bodies cause the same signs, so imaging is needed to tell them apart. Seek an early examination for regurgitation, weight loss or undigested food in the droppings. Weekly weighing helps to detect change."
+   ]
+  },
+  "Respiratory Neoplasia": {
+   "prevention": [
+    "オウム類の呼吸器腫瘍に、確立した予防法はない。たばこの煙と調理の煙を避け、換気する。真菌症との見分けが要る。声の変化、尾を振る呼吸、運動を嫌がる様子に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
+    "No established measure prevents respiratory neoplasia in parrots. Avoid tobacco and cooking fumes and ventilate. It must be told apart from fungal disease. Seek an early examination for a changed voice, tail bobbing or reluctance to exercise. Weekly weighing helps to detect change."
+   ]
+  }
+ },
+ "reptile": {
+  "Necrotic Dermatitis (Vesicular Dermatitis)": {
+   "prevention": [
+    "床が湿って汚れた飼育環境で起こりやすい。床材を乾かし、便と食べ残しをすぐ取り除く。温度と湿度は種に合わせる。床暖房は覆いを付けて直接触れさせない。水ぶくれの段階で受診する。",
+    "Damp, dirty enclosures favour this disease. Keep the substrate dry, remove faeces and food at once and match temperature and humidity to the species. Shield floor heaters from direct contact and seek care at the blister stage."
+   ]
+  },
+  "Ulcerative Dermatitis": {
+   "prevention": [
+    "ケージを清潔で乾いた状態に保ち、水場から床へ水があふれないようにする。温度の勾配をつくり、熱源で焼けどをさせない。とがった飾りを除く。脱皮の残りと腹側の赤みを毎週見る。",
+    "Keep the enclosure clean and dry and do not let water spill onto the substrate. Provide a temperature gradient, guard heat sources against burns and remove sharp items. Check weekly for retained shed and reddened ventral skin."
+   ]
+  },
+  "Dermatological Allergic Disease": {
+   "prevention": [
+    "爬虫類のアレルギー性皮膚病は、確かな報告が乏しく、予防法は決まっていない。赤みや脱皮の異常の多くは、湿度、温度、ダニ、感染で説明できる。先にこれらを測って直す。",
+    "Allergic skin disease is poorly documented in reptiles and has no established prevention. Most redness and shedding problems are explained by humidity, temperature, mites or infection, so measure and correct these first."
+   ]
+  },
+  "Chronic Dermatitis": {
+   "prevention": [
+    "治っても飼育環境が同じなら繰り返す。温度計と湿度計を置いて記録し、床材を替える日を決める。新しい個体はダニと真菌を調べる間、別の部屋で飼う。",
+    "It returns if the husbandry stays the same. Record temperature and humidity with instruments and set days for changing substrate. House new animals in another room while they are checked for mites and fungi."
+   ]
+  },
+  "Ovarian Neoplasia": {
+   "prevention": [
+    "爬虫類の卵巣腫瘍に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。腹部の膨らみ、長く続く食欲の低下があれば画像検査を受ける。卵や卵胞の停滞と似る。",
+    "No established measure prevents ovarian neoplasia in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for a swollen body or long-lasting loss of appetite. It resembles retained eggs or follicles."
+   ]
+  },
+  "Testicular Tumor": {
+   "prevention": [
+    "爬虫類の精巣腫瘍に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。腹部の膨らみ、排便のしにくさ、食欲の低下があれば画像検査を受ける。便秘や結石と似る。",
+    "No established measure prevents testicular tumor in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for a swollen body, difficulty passing faeces or poor appetite. It resembles constipation or stones."
+   ]
+  },
+  "Hepatic Neoplasia": {
+   "prevention": [
+    "爬虫類の肝腫瘍に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。体重の減少、体の中ほどの膨らみ、黄色い尿酸があれば画像検査を受ける。脂肪肝や感染と似る。",
+    "No established measure prevents hepatic neoplasia in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for weight loss, mid-body swelling or yellow urates. It resembles fatty liver or infection."
+   ]
+  },
+  "Tail Amputation": {
+   "prevention": [
+    "尾を失う原因は、挟み込み、同居の相手の攻撃、脱皮の残り、焼けどである。尾をつかんで持ち上げない。黒ずみや乾きが広がる前に受診すれば、切る範囲を小さくできる。",
+    "Tails are lost through trapping, attacks by cage-mates, retained shed and burns. Never lift by the tail. Seeking care before darkening or drying spreads can limit how much is removed."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "爬虫類の脂肪腫に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。皮膚の下の柔らかいしこりがあれば画像検査を受ける。餌の量を体格に合わせ、太らせない。",
+    "No established measure prevents lipoma in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for a soft lump under the skin. Match food to body size and prevent obesity."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "爬虫類の骨肉腫に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。背骨、あご、足の硬い腫れがあれば画像検査を受ける。骨の感染や代謝性骨疾患と似る。",
+    "No established measure prevents osteosarcoma in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for a hard swelling of spine, jaw or limb. It resembles bone infection or metabolic bone disease."
+   ]
+  },
+  "Gastrointestinal Neoplasia": {
+   "prevention": [
+    "爬虫類の消化管腫瘍に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。吐き戻し、体重の減少、便の異常があれば画像検査を受ける。クリプトスポリジウムなどの寄生虫と似る。",
+    "No established measure prevents gastrointestinal neoplasia in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for regurgitation, weight loss or abnormal faeces. It resembles parasitic disease such as cryptosporidiosis."
+   ]
+  },
+  "Respiratory Neoplasia": {
+   "prevention": [
+    "爬虫類の呼吸器腫瘍に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。口を開けた呼吸、泡、泳ぎの傾きがあれば画像検査を受ける。肺炎と似る。",
+    "No established measure prevents respiratory neoplasia in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for open-mouth breathing, bubbles or listing when swimming. It resembles pneumonia."
+   ]
+  },
+  "Dermatological Neoplasia": {
+   "prevention": [
+    "爬虫類の皮膚腫瘍性疾患に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。治らない傷、色の変わる斑、しこりがあれば画像検査を受ける。膿瘍と似る。",
+    "No established measure prevents dermatological neoplasia in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for a wound that does not heal, a patch changing colour or a lump. It resembles an abscess."
+   ]
+  },
+  "Urogenital Neoplasia": {
+   "prevention": [
+    "爬虫類の泌尿生殖器腫瘍に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。腹部の膨らみ、いきみ、尿酸の異常があれば画像検査を受ける。結石や痛風と似る。",
+    "No established measure prevents urogenital neoplasia in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for a swollen body, straining or abnormal urates. It resembles stones or gout."
+   ]
+  }
+ },
+ "tortoise": {
+  "Ulcerative Dermatitis": {
+   "prevention": [
+    "甲羅と皮膚の小さな傷から細菌が入る。水ガメではろ過と水替えで水質を保ち、全身を乾かせる陸場を置く。リクガメでは湿った不潔な床を避ける。甲羅の柔らかい所やにおいに気づいたら受診する。",
+    "Bacteria enter through small injuries of shell and skin. For aquatic turtles, filter and change the water and provide a dry basking site; for tortoises, avoid damp, dirty ground. Soft or smelly areas of shell need examination."
+   ]
+  },
+  "Ovarian Neoplasia": {
+   "prevention": [
+    "カメの卵巣腫瘍に、確立した予防法はない。甲長と体重を月に1度記録し、足の付け根の膨らみを見る。腹部の膨らみ、長く続く食欲の低下があれば画像検査を受ける。卵や卵胞の停滞と似る。",
+    "No established measure prevents ovarian neoplasia in tortoises. Record shell length and weight monthly and look for swelling at the limb openings. Arrange imaging for a swollen body or long-lasting loss of appetite. It resembles retained eggs or follicles."
+   ]
+  },
+  "Testicular Tumor": {
+   "prevention": [
+    "カメの精巣腫瘍に、確立した予防法はない。甲長と体重を月に1度記録し、足の付け根の膨らみを見る。腹部の膨らみ、排便のしにくさ、食欲の低下があれば画像検査を受ける。便秘や結石と似る。",
+    "No established measure prevents testicular tumor in tortoises. Record shell length and weight monthly and look for swelling at the limb openings. Arrange imaging for a swollen body, difficulty passing faeces or poor appetite. It resembles constipation or stones."
+   ]
+  },
+  "Hepatic Neoplasia": {
+   "prevention": [
+    "カメの肝腫瘍に、確立した予防法はない。甲長と体重を月に1度記録し、足の付け根の膨らみを見る。体重の減少、体の中ほどの膨らみ、黄色い尿酸があれば画像検査を受ける。脂肪肝や感染と似る。",
+    "No established measure prevents hepatic neoplasia in tortoises. Record shell length and weight monthly and look for swelling at the limb openings. Arrange imaging for weight loss, mid-body swelling or yellow urates. It resembles fatty liver or infection."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "カメの脂肪腫に、確立した予防法はない。甲長と体重を月に1度記録し、足の付け根の膨らみを見る。皮膚の下の柔らかいしこりがあれば画像検査を受ける。餌の量を体格に合わせ、太らせない。",
+    "No established measure prevents lipoma in tortoises. Record shell length and weight monthly and look for swelling at the limb openings. Arrange imaging for a soft lump under the skin. Match food to body size and prevent obesity."
+   ]
+  },
+  "Gastrointestinal Neoplasia": {
+   "prevention": [
+    "カメの消化管腫瘍に、確立した予防法はない。甲長と体重を月に1度記録し、足の付け根の膨らみを見る。吐き戻し、体重の減少、便の異常があれば画像検査を受ける。クリプトスポリジウムなどの寄生虫と似る。",
+    "No established measure prevents gastrointestinal neoplasia in tortoises. Record shell length and weight monthly and look for swelling at the limb openings. Arrange imaging for regurgitation, weight loss or abnormal faeces. It resembles parasitic disease such as cryptosporidiosis."
+   ]
+  },
+  "Respiratory Neoplasia": {
+   "prevention": [
+    "カメの呼吸器腫瘍に、確立した予防法はない。甲長と体重を月に1度記録し、足の付け根の膨らみを見る。口を開けた呼吸、泡、泳ぎの傾きがあれば画像検査を受ける。肺炎と似る。",
+    "No established measure prevents respiratory neoplasia in tortoises. Record shell length and weight monthly and look for swelling at the limb openings. Arrange imaging for open-mouth breathing, bubbles or listing when swimming. It resembles pneumonia."
+   ]
+  }
+ },
+ "snake": {
+  "Ulcerative Dermatitis": {
+   "prevention": [
+    "腹側のうろこの赤みが最初のサインになる。床材を乾かし、湿度は種に合わせて高すぎないようにする。床下のヒーターは温度調節器で管理する。清潔な環境でもボールパイソンでは起こることがあり、脱皮のたびに腹を見る。",
+    "Reddened belly scales are the first sign. Keep the substrate dry, hold humidity within the range for the species and run under-floor heaters on a thermostat. Ball pythons can be affected even in clean cages, so inspect the belly at each shed."
+   ]
+  },
+  "Egg Binding / Dystocia": {
+   "prevention": [
+    "産卵の前に、湿った巣箱と種に合う温度を用意する。やせた雌、太った雌、若すぎる雌を繁殖に使わない。日頃から動ける広さで筋力を保つ。一部だけ産んで止まった時は、早めにX線で確かめる。",
+    "Before laying, provide a humid nest box and the correct temperature. Do not breed thin, obese or immature females, and give room to move so that muscle strength is kept. If laying stops part way, take radiographs early."
+   ]
+  },
+  "Testicular Tumor": {
+   "prevention": [
+    "ヘビの精巣腫瘍に、確立した予防法はない。月に1度体重を量り、体の太さの変化を触って確かめる。腹部の膨らみ、排便のしにくさ、食欲の低下があれば画像検査を受ける。便秘や結石と似る。",
+    "No established measure prevents testicular tumor in snakes. Weigh monthly and feel along the body for a change in girth. Arrange imaging for a swollen body, difficulty passing faeces or poor appetite. It resembles constipation or stones."
+   ]
+  },
+  "Ovarian Tumor": {
+   "prevention": [
+    "ヘビの卵巣腫瘍に、確立した予防法はない。月に1度体重を量り、体の太さの変化を触って確かめる。腹部の膨らみ、長く続く食欲の低下があれば画像検査を受ける。卵や卵胞の停滞と似る。",
+    "No established measure prevents ovarian tumor in snakes. Weigh monthly and feel along the body for a change in girth. Arrange imaging for a swollen body or long-lasting loss of appetite. It resembles retained eggs or follicles."
+   ]
+  },
+  "Hepatic Neoplasia": {
+   "prevention": [
+    "ヘビの肝腫瘍に、確立した予防法はない。月に1度体重を量り、体の太さの変化を触って確かめる。体重の減少、体の中ほどの膨らみ、黄色い尿酸があれば画像検査を受ける。脂肪肝や感染と似る。",
+    "No established measure prevents hepatic neoplasia in snakes. Weigh monthly and feel along the body for a change in girth. Arrange imaging for weight loss, mid-body swelling or yellow urates. It resembles fatty liver or infection."
+   ]
+  },
+  "Intestinal Prolapse": {
+   "prevention": [
+    "いきみのもとになる寄生虫、便秘、脱水を防ぐ。便の検査を定期的に行い、体に合う大きさの餌を与える。水入れと温度を整える。出た腸は湿らせて守り、押し戻さずに受診する。",
+    "Prevent straining from parasites, constipation and dehydration. Test faeces regularly, feed prey of suitable size and maintain water and temperature. Keep exposed bowel moist and seek care without pushing it back."
+   ]
+  },
+  "Tail Amputation": {
+   "prevention": [
+    "尾の切断は、壊死や重いけがの治療である。脱皮の残りが尾の先を締めないよう、湿度を保ち、脱皮のたびに先端を見る。扉に挟まない。生き餌のネズミにかませない。",
+    "Amputation is a treatment for dead or badly injured tissue. Maintain humidity so that retained shed does not constrict the tip, and inspect it at each shed. Avoid trapping the tail in doors and bites from live prey."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "ヘビの脂肪腫に、確立した予防法はない。月に1度体重を量り、体の太さの変化を触って確かめる。皮膚の下の柔らかいしこりがあれば画像検査を受ける。餌の量を体格に合わせ、太らせない。",
+    "No established measure prevents lipoma in snakes. Weigh monthly and feel along the body for a change in girth. Arrange imaging for a soft lump under the skin. Match food to body size and prevent obesity."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "ヘビの骨肉腫に、確立した予防法はない。月に1度体重を量り、体の太さの変化を触って確かめる。背骨、あご、足の硬い腫れがあれば画像検査を受ける。骨の感染や代謝性骨疾患と似る。",
+    "No established measure prevents osteosarcoma in snakes. Weigh monthly and feel along the body for a change in girth. Arrange imaging for a hard swelling of spine, jaw or limb. It resembles bone infection or metabolic bone disease."
+   ]
+  }
+ },
+ "lizard": {
+  "Nannizziopsis Dermatitis": {
+   "prevention": [
+    "接触でうつる真菌症である。新しいトカゲは別の部屋で隔離し、黄色い痂皮や黒ずんだうろこがないか確かめる。感染した個体は離し、用具を共有しない。種に合った温度と湿度を保ち、皮膚の傷を防ぐ。",
+    "This fungal disease spreads by contact. Quarantine new lizards in a separate room and look for yellow crusts or darkened scales. Isolate infected animals, do not share equipment, keep temperature and humidity right for the species and prevent skin injury."
+   ]
+  },
+  "Ulcerative Dermatitis": {
+   "prevention": [
+    "日光浴の場所と電球の間に距離をとり、焼けどを防ぐ。同居の相手やコオロギにかまれた傷も入り口になるため、食べ残した虫を取り除く。指と尾に脱皮の残りがないかを確かめる。",
+    "Keep a safe distance between basking site and lamp to prevent burns. Bites from cage-mates or crickets also open the skin, so remove uneaten insects. Check toes and tail for retained shed."
+   ]
+  },
+  "Testicular Tumor": {
+   "prevention": [
+    "トカゲの精巣腫瘍に、確立した予防法はない。月に1度体重を量り、腹と足のしこりを確かめる。腹部の膨らみ、排便のしにくさ、食欲の低下があれば画像検査を受ける。便秘や結石と似る。",
+    "No established measure prevents testicular tumor in lizards. Weigh monthly and check belly and limbs for lumps. Arrange imaging for a swollen body, difficulty passing faeces or poor appetite. It resembles constipation or stones."
+   ]
+  },
+  "Ovarian Tumor": {
+   "prevention": [
+    "トカゲの卵巣腫瘍に、確立した予防法はない。月に1度体重を量り、腹と足のしこりを確かめる。腹部の膨らみ、長く続く食欲の低下があれば画像検査を受ける。卵や卵胞の停滞と似る。",
+    "No established measure prevents ovarian tumor in lizards. Weigh monthly and check belly and limbs for lumps. Arrange imaging for a swollen body or long-lasting loss of appetite. It resembles retained eggs or follicles."
+   ]
+  },
+  "Hepatic Neoplasia": {
+   "prevention": [
+    "トカゲの肝腫瘍に、確立した予防法はない。月に1度体重を量り、腹と足のしこりを確かめる。体重の減少、体の中ほどの膨らみ、黄色い尿酸があれば画像検査を受ける。脂肪肝や感染と似る。",
+    "No established measure prevents hepatic neoplasia in lizards. Weigh monthly and check belly and limbs for lumps. Arrange imaging for weight loss, mid-body swelling or yellow urates. It resembles fatty liver or infection."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "トカゲの脂肪腫に、確立した予防法はない。月に1度体重を量り、腹と足のしこりを確かめる。皮膚の下の柔らかいしこりがあれば画像検査を受ける。餌の量を体格に合わせ、太らせない。",
+    "No established measure prevents lipoma in lizards. Weigh monthly and check belly and limbs for lumps. Arrange imaging for a soft lump under the skin. Match food to body size and prevent obesity."
+   ]
+  }
+ },
+ "amphibian": {
+  "Ulcerative Dermatitis": {
+   "prevention": [
+    "両生類の皮膚は水を通すため、水質が予防の中心になる。塩素を抜いた水を使い、アンモニアと亜硝酸を測って水を替える。触る時はぬらした無粉の手袋を使う。赤みや傷のある個体は離す。",
+    "Amphibian skin is permeable, so water quality is the key. Use dechlorinated water, measure ammonia and nitrite and change the water. Handle with moistened powder-free gloves and isolate animals with redness or sores."
+   ]
+  },
+  "Chromatophore Neoplasia": {
+   "prevention": [
+    "確立した予防法はない。強い紫外線の当てすぎを避け、斑の大きさを写真で記録する。色の濃い、または色の抜けた斑が広がる変化は、早めに組織を調べる。",
+    "No preventive measure is established. Avoid excessive UV exposure and photograph the patch to follow its size. Have a dark or pale patch that spreads examined by biopsy early."
+   ]
+  },
+  "Egg Binding (Dystocia)": {
+   "prevention": [
+    "産卵に合う水温、水位、産卵場所を用意する。雄がいない、環境が合わないなどで卵がたまることがある。餌にカルシウムをまぶし、太らせない。腹の張りが続く時は超音波で確かめる。",
+    "Provide the right water temperature, depth and egg-laying site. Eggs can be retained when there is no male or conditions are unsuitable. Dust food with calcium, prevent obesity and use ultrasound when the abdomen stays swollen."
+   ]
+  },
+  "Testicular Tumor": {
+   "prevention": [
+    "両生類の精巣腫瘍に、確立した予防法はない。触りすぎず、容器の外から体の形の左右差を見る。腹部の膨らみ、排便のしにくさ、食欲の低下があれば画像検査を受ける。便秘や結石と似る。",
+    "No established measure prevents testicular tumor in amphibians. Handle as little as possible and look for asymmetry of the body from outside the enclosure. Arrange imaging for a swollen body, difficulty passing faeces or poor appetite. It resembles constipation or stones."
+   ]
+  },
+  "Ovarian Tumor": {
+   "prevention": [
+    "両生類の卵巣腫瘍に、確立した予防法はない。触りすぎず、容器の外から体の形の左右差を見る。腹部の膨らみ、長く続く食欲の低下があれば画像検査を受ける。卵や卵胞の停滞と似る。",
+    "No established measure prevents ovarian tumor in amphibians. Handle as little as possible and look for asymmetry of the body from outside the enclosure. Arrange imaging for a swollen body or long-lasting loss of appetite. It resembles retained eggs or follicles."
+   ]
+  },
+  "Hepatic Neoplasia": {
+   "prevention": [
+    "両生類の肝腫瘍に、確立した予防法はない。触りすぎず、容器の外から体の形の左右差を見る。体重の減少、体の中ほどの膨らみ、黄色い尿酸があれば画像検査を受ける。脂肪肝や感染と似る。",
+    "No established measure prevents hepatic neoplasia in amphibians. Handle as little as possible and look for asymmetry of the body from outside the enclosure. Arrange imaging for weight loss, mid-body swelling or yellow urates. It resembles fatty liver or infection."
+   ]
+  },
+  "Tail Amputation": {
+   "prevention": [
+    "有尾類では、同居の個体や餌の虫にかまれて尾を失うことが多い。大きさの違う個体を分け、餌を行き渡らせる。水を清潔に保ち、傷からの細菌と水カビの感染を防ぐ。",
+    "In salamanders and newts, bites from tank-mates are a common cause. Separate animals of different sizes and make sure all are fed. Clean water prevents bacterial and water-mould infection of wounds."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "両生類の脂肪腫に、確立した予防法はない。触りすぎず、容器の外から体の形の左右差を見る。皮膚の下の柔らかいしこりがあれば画像検査を受ける。餌の量を体格に合わせ、太らせない。",
+    "No established measure prevents lipoma in amphibians. Handle as little as possible and look for asymmetry of the body from outside the enclosure. Arrange imaging for a soft lump under the skin. Match food to body size and prevent obesity."
+   ]
+  }
+ }
+}
