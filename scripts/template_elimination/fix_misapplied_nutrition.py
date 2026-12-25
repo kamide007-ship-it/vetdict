@@ -15,7 +15,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from nutrition_misfit_texts import TEXTS, lookup  # noqa: E402
+from nutrition_misfit_texts import SPECIES_PROGNOSIS, SUPERSEDED, TEXTS, lookup  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "diseases_all_species.json"
@@ -45,15 +45,16 @@ SIGNATURES = (
     "deficiency, excess or imbalance of essential nutrients",
 )
 EN_PREVENTION_SIGNATURE = "species-specific nutritional requirements"
-# English boilerplate that stayed behind when only the Japanese text was fixed.
-EN_GENERIC_PREFIXES = (
-    "Prevention of nutritional diseases requires",
-    "The pathophysiology of nutritional diseases",
-    "Prevention includes appropriate husbandry (proper diet",
-    "Maintain appropriate husbandry, balanced nutrition",
-    "Prevention of metabolic and endocrine diseases involves",
-    "Prevention of feather follicle cyst (chronic) includes appropriate",
-    "Clinical signs of ",
+JA_OTHER_TEMPLATES = (
+    "腫瘍性疾患は基本的に感染性ではなく",
+    "罹患臓器と腫瘍の種類により多様",
+    "外部寄生虫）の感染が直接的な原因である",
+)
+# Dehydration also carried the kidney, skin and endocrine prevention templates.
+DEHYDRATION_PREVENTION = (
+    "予防は腎機能の早期スクリーニング",
+    "予防はアレルゲン管理と環境衛生",
+    "予防は適正体重維持と適切な栄養管理",
 )
 CAUSE_FILLER = "適切な診断と治療管理が重要である"
 
@@ -73,17 +74,29 @@ def fix_entry(entry: dict) -> list[str]:
     if not texts:
         return []
     changed = []
+    for name in [n for f in FIELDS for n in (f, f"{f}_ja")]:
+        if entry.get(name) in SUPERSEDED:
+            entry[name] = SUPERSEDED[entry[name]]
+            changed.append(name)
     for field, key in FIELDS.items():
         if key not in texts:
             continue
         ja, en = texts[key]
         ja_bad = has_template(field, entry.get(f"{field}_ja"))
         en_bad = has_template(field, entry.get(field))
+        if field == "prevention" and str(entry.get("name")).startswith("Dehydration"):
+            stamped = any(s in str(entry.get("prevention_ja")) for s in DEHYDRATION_PREVENTION)
+            ja_bad, en_bad = ja_bad or stamped, en_bad or stamped
         if field == "causes" and en_bad and CAUSE_FILLER in str(entry.get("causes_ja") or ""):
             ja_bad = True
         # The Japanese is ours: the English must say the same thing, not boilerplate.
-        if (ja_bad or entry.get(f"{field}_ja") == ja) and str(entry.get(field) or "").startswith(EN_GENERIC_PREFIXES):
+        if ja_bad or entry.get(f"{field}_ja") == ja:
             en_bad = True
+        # Tumour and parasite boilerplate on diseases that are neither.
+        if en_bad or entry.get(field) == en:
+            ja_bad = ja_bad or any(s in str(entry.get(f"{field}_ja")) for s in JA_OTHER_TEMPLATES)
+        if field == "prognosis" and (entry.get("name"), species) in SPECIES_PROGNOSIS:
+            ja_bad = en_bad = True  # written for this entry alone, both languages together
         for name, bad, text in ((f"{field}_ja", ja_bad, ja), (field, en_bad, en)):
             if bad and entry.get(name) != text:
                 entry[name] = text
