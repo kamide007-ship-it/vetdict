@@ -43,6 +43,19 @@ SPECIES_PREVALENCE = {
     # DOG — 50 entries
     # ==================================================================
     "dog": {
+        # 2026-12 gap audit additions
+        "Transmissible Venereal Tumor (TVT)": "uncommon",
+        "Pneumothorax": "uncommon",
+        "Narcolepsy-Cataplexy": "rare",
+        "Lafora Disease": "rare",
+        "Cutaneous Adverse Food Reaction (Food Allergy)": "common",
+        "Salmonellosis": "uncommon",
+        "Campylobacteriosis": "uncommon",
+        "Thermal Burn Injury": "uncommon",
+        "Erythema Multiforme": "rare",
+        "X-linked Muscular Dystrophy": "rare",
+        "Polycythemia Vera (Primary Erythrocytosis)": "rare",
+        "Thymoma": "rare",
         # very_common — daily/weekly presentations
         "Ear Infection (Otitis)": "very_common",
         "Periodontal Disease": "very_common",
