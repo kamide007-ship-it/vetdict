@@ -25,13 +25,8 @@ def _add(name: str, **fields: Pair) -> None:
 _add(
     "Persistent Right Aortic Arch",
     P=(
-        "手術の時期で大きく変わる。食道の拡張が軽いうちに血管輪を切離できた子犬では、吐き戻しが治まるか大きく減ることが多い。"
-        "手術が遅れると食道の拡張が残り、吐き戻しと誤嚥性肺炎が続くことがある。術後も立位での給餌と、肺炎の早期発見が要る。"
-        "手術をしない場合、食道の拡張が進み、予後は悪い。",
-        "Outcome depends largely on how early surgery is done. When the vascular ring is divided before marked oesophageal dilation develops, "
-        "regurgitation usually resolves or improves greatly. With late surgery the oesophagus may stay dilated, with continuing regurgitation and "
-        "aspiration pneumonia. Upright feeding and early detection of pneumonia remain important after surgery. Without surgery the dilation "
-        "progresses and the prognosis is poor.",
+        "手術を受けた子犬の多くで、吐き戻しは治まるか大きく減る。食道の拡張は手術の後も残ることが多いが、それだけで見通しが悪いとは言えない。一方で、症状が残って食事の工夫を続ける例や、手術の後の数か月に誤嚥性肺炎などで亡くなる例もある。術後も立位での給餌と、肺炎の早期発見が要る。手術をしない場合、食道の拡張が進み、予後は悪い。",
+        "In most puppies regurgitation resolves or improves greatly after surgery. Oesophageal dilation often remains afterwards, but on its own it does not mean a poor outcome. Some dogs keep signs and need long-term feeding changes, and some die or are euthanased within the first months, for example because of aspiration pneumonia. Upright feeding and early detection of pneumonia remain important after surgery. Without surgery the dilation progresses and the prognosis is poor.",
     ),
     S=(
         "離乳して固形食に変わる頃から、食後すぐに未消化の食べ物を吐き戻す。食欲はあるのに体重が増えず、同腹の子犬より小さい。"
@@ -48,10 +43,8 @@ _add(
 _add(
     "Hypertrophic Osteodystrophy",
     P=(
-        "多くは2〜4週間で自然に治まり、予後は良い。ただし再発をくり返す子犬がいる。40℃を超える高熱・食欲廃絶・起立不能を伴う重症型では、"
-        "骨の変形が残ることや、命に関わることがある。",
-        "Most cases are self-limiting within 2-4 weeks and the prognosis is good, although some puppies relapse. Severe forms with fever above 40 °C, "
-        "anorexia and inability to stand can leave permanent bone deformity or be fatal.",
+        "軽症から中等症では、予後は良いことが多い。成長板が閉じるまでは、再発をくり返す子犬がいる。高熱・食欲廃絶・起立不能を伴う重症型では、予後は慎重に見る。骨の変形が残ることや、命に関わることがある。",
+        "The prognosis is usually good in mild to moderate cases. Some puppies relapse until the growth plates close. In severe forms with high fever, anorexia and inability to stand the prognosis is guarded; permanent bone deformity can remain and some cases are fatal.",
     ),
     S=(
         "急速に成長する大型犬の子犬で、手首の上（橈骨・尺骨の遠位）や足首の上が左右とも腫れて熱をもち、触ると強く痛がる。"
@@ -67,10 +60,8 @@ _add(
 _add(
     "Weimaraner Hypertrophic Osteodystrophy",
     P=(
-        "ほかの犬種のHODより重く、再発しやすい。早く治療に反応した子犬は、成長とともに治まることが多い。"
-        "高熱や多臓器の症状が続く例では、命に関わることがあり、慎重に見る。",
-        "More severe and more prone to relapse than HOD in other breeds. Puppies that respond early to treatment usually recover as they mature. "
-        "Cases with persistent high fever or multi-organ signs can be fatal, so the prognosis is guarded.",
+        "治療に早く反応し、成長とともに治まる子犬が多い。きょうだい犬にもHODがある子犬では、再発が多いと報告されている。非ステロイド性抗炎症薬だけでは治まらない例もあり、反応が乏しければ治療を見直す。高熱や多臓器の症状が続く例では、命に関わることがあり、慎重に見る。",
+        "Many puppies respond quickly to treatment and recover as they mature. Relapse is reported more often in puppies whose littermates are also affected. Some cases do not settle on non-steroidal anti-inflammatory drugs alone, so treatment is reviewed when the response is poor. Cases with persistent high fever or multi-organ signs can be fatal, so the prognosis is guarded.",
     ),
     S=(
         "ワイマラナーの子犬で、四肢の骨端近くの腫れと強い痛み、高熱、起立困難が急に現れる。下痢、呼吸器の症状、皮膚の膿疱など、骨以外の症状を伴うことがある。"
@@ -87,11 +78,8 @@ _add(
 _add(
     "Fanconi Syndrome",
     P=(
-        "原因と腎機能で変わる。薬剤や中毒による後天性の例は、原因を除くと回復することがある。遺伝性の例は治らないが、"
-        "重炭酸と電解質の補正を続け、定期的に血液ガスと腎機能を調べると、長く安定する犬もいる。腎不全や重い代謝性アシドーシスに進むと、予後は悪い。",
-        "Depends on the cause and renal function. Acquired cases caused by drugs or toxins may recover once the cause is removed. The inherited form is "
-        "not curable, but with ongoing bicarbonate and electrolyte correction and regular monitoring of blood gases and renal function some dogs stay "
-        "stable for a long time. Progression to renal failure or severe metabolic acidosis carries a poor prognosis.",
+        "原因と腎機能で変わる。ジャーキーなどの食品・薬剤・中毒による後天性の例は、原因を除くと回復することがある。遺伝性の例は治らないが、重炭酸と電解質の補正を続け、定期的に血液ガスと腎機能を調べると、長く生きる犬が多い。バセンジーが中心の60頭の調査では、診断後の生存期間の中央値は約5年で、寿命は大きく縮まなかった。腎不全や重い代謝性アシドーシスに進むと、予後は悪い。",
+        "Depends on the cause and renal function. Acquired cases caused by foods such as jerky treats, drugs or toxins may recover once the cause is removed. The inherited form is not curable, but many dogs live for years with ongoing bicarbonate and electrolyte correction and regular monitoring of blood gases and renal function. In a survey of 60 dogs, mostly Basenjis, median survival after diagnosis was about 5 years and lifespan was not substantially shortened. Progression to renal failure or severe metabolic acidosis carries a poor prognosis.",
     ),
     V=(
         "遺伝性の例は、バセンジーなど素因のある犬種で、遺伝子検査の結果を見て交配を決める。素因のある犬種では、尿糖を定期的に調べると早く見つかる。"
@@ -150,10 +138,8 @@ _add(
 _add(
     "Pyruvate Kinase Deficiency",
     P=(
-        "犬では予後が悪い。慢性の溶血性貧血が続き、骨髄線維症・骨硬化症や、鉄の沈着による肝不全が進む。多くは若いうちに亡くなり、1〜5歳での死亡が多いとされる。"
-        "輸血などの支持療法は、進行を止めない。",
-        "Poor in dogs. Chronic haemolytic anaemia continues while myelofibrosis/osteosclerosis and iron-related liver failure progress. Most affected dogs "
-        "die young, commonly between 1 and 5 years. Supportive care such as transfusion does not stop progression.",
+        "犬では予後が悪い。慢性の溶血性貧血が続き、骨髄線維症・骨硬化症や、鉄の沈着による肝不全が進む。寿命は短くなり、数年で亡くなる例が多いが、犬種で差がある。ウエスト・ハイランド・ホワイト・テリアでは、貧血に適応して長く生きる例もある。輸血などの支持療法は、進行を止めない。",
+        "Poor in dogs. Chronic haemolytic anaemia continues while myelofibrosis/osteosclerosis and iron-related liver failure progress. Lifespan is shortened, often to a few years, but it varies by breed; some West Highland White Terriers adapt to the anaemia and live longer. Supportive care such as transfusion does not stop progression.",
     ),
     S=(
         "若い犬で、粘膜が白い、疲れやすい、運動を嫌う、成長が遅い。脾臓・肝臓の腫れ、頻脈、心雑音、軽い黄疸がみられる。貧血はゆっくり進むため、重い数値の割に元気なことがある。",
@@ -216,9 +202,8 @@ _add(
         "hypoglycaemia and dehydration after recovery.",
     ),
     V=(
-        "室温をおよそ20〜24℃に保ち、夜間や冬の冷え込みを防ぐ。1日の明るい時間を一定にし、巣材と食べ物・水を切らさない。動かない個体は、死んだと決めつけず、体温と呼吸を確かめる。",
-        "Keep the room at about 20-24 °C and prevent night-time or winter chills. Keep day length constant and never let bedding, food or water run out. "
-        "Do not assume an immobile hamster is dead; check for warmth and breathing.",
+        "室温を一定に保ち、夜間や冬の冷え込みを防ぐ（5℃を下回ると冬眠に入りやすい）。1日の明るい時間を一定にし、巣材と食べ物・水を切らさない。動かない個体は、死んだと決めつけず、体温と呼吸を確かめる。",
+        "Keep the room temperature steady and prevent night-time or winter chills (hibernation is likely below 5 °C). Keep day length constant and never let bedding, food or water run out. Do not assume an immobile hamster is dead; check for warmth and breathing.",
     ),
     C=(
         "室温の低下、日照時間の短縮、食べ物や水の不足が引き金になり、体温と代謝が大きく下がる。飼育下では、備えのないまま低体温に陥るため危険である。",
@@ -247,9 +232,8 @@ _add(
         "outcome depends on maternal care, warmth and milk intake.",
     ),
     V=(
-        "出産前にケージを掃除し、巣材を十分に入れ、出産後7〜10日は巣に触らない。静かで暗めの場所に置き、オスを分ける。室温の低下を防ぎ、水と食事を切らさない。若すぎる、または高齢のメスの繁殖を避ける。",
-        "Clean the cage and provide ample nesting material before birth, then leave the nest undisturbed for 7-10 days. Keep the cage quiet and dim and "
-        "separate the male. Prevent chilling and never let food or water run out. Avoid breeding very young or old females.",
+        "出産前にケージを掃除し、巣材を十分に入れ、出産後は少なくとも7日、巣に触らない。静かで暗めの場所に置き、オスを分ける。室温の低下を防ぎ、水と食事を切らさない。若すぎる、または高齢のメスの繁殖を避ける。",
+        "Clean the cage and provide ample nesting material before birth, then leave the nest undisturbed for at least 7 days. Keep the cage quiet and dim and separate the male. Prevent chilling and never let food or water run out. Avoid breeding very young or old females.",
     ),
 )
 # ------------------------------------------------ shared small-animal names
@@ -412,9 +396,8 @@ _add(
     "Heatstroke",
     P=_HEAT_P,
     V=(
-        "室温をおよそ18〜22℃、湿度を低めに保つ。夏はエアコンを使い、停電や故障に備える。直射日光の当たる場所や閉めきった車内に置かない。大理石や金属の冷える板を置き、水を切らさない。",
-        "Keep the room at about 18-22 °C with low humidity. Use air conditioning in summer and plan for power failure. Never leave a chinchilla in direct sun "
-        "or a closed car. Provide a cool stone or metal plate and constant water.",
+        "室温をおよそ18〜26℃、湿度を低めに保つ。夏はエアコンを使い、停電や故障に備える。直射日光の当たる場所や閉めきった車内に置かない。大理石や金属の冷える板を置き、水を切らさない。",
+        "Keep the room at about 18-26 °C with low humidity. Use air conditioning in summer and plan for power failure. Never leave a chinchilla in direct sun or a closed car. Provide a cool stone or metal plate and constant water.",
     ),
 )
 _add(
