@@ -41,3 +41,12 @@ def test_top_page_shows_the_current_figure():
     assert set(re.findall(r"([\d,]+\+)疾患", html)) == {label}
     js = (ROOT / "static/js/app.js").read_text(encoding="utf-8")
     assert not re.search(r"\d,\d00\+ ?(疾患|diseases)", js), "app.js must not hard-code the count"
+
+
+def test_fallback_app_renders_the_top_page():
+    """app.py falls back to showdog_api, which renders the same index.html."""
+    from api.showdog_api import app
+
+    page = app.test_client().get("/")
+    assert page.status_code == 200
+    assert disease_count_label() in page.get_data(as_text=True)
