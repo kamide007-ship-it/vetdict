@@ -47,6 +47,378 @@
     "スタンダード・プードルでは遺伝が関わる。原因は分かっておらず、発症を防ぐ方法はない。発症した犬は繁殖に使わない。フケや脱毛に気づいたら皮膚生検で確かめ、保湿の手入れを早く始める。",
     "Inheritance plays a part in Standard Poodles, but the cause is unknown and onset cannot be prevented. Do not breed from affected dogs. Confirm scaling and hair loss by skin biopsy so that moisturising care starts early."
    ]
+  },
+  "Cancer/Neoplasia": {
+   "prevention": [
+    "犬の腫瘍を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent cancer/neoplasia in dogs is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Lymphoma": {
+   "prevention": [
+    "犬のリンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent lymphoma in dogs is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Mast Cell Tumor": {
+   "prevention": [
+    "犬の肥満細胞腫を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent mast cell tumor in dogs is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Melanoma": {
+   "prevention": [
+    "犬のメラノーマを確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。色のないものもあるため、治らないしこりは色にかかわらず調べる。",
+    "No sure way to prevent melanoma in dogs is known. See a vet early if you notice a dark lump, a colour change or bleeding. Some have no pigment, so have any persistent lump examined whatever its colour."
+   ]
+  },
+  "Squamous Cell Carcinoma": {
+   "prevention": [
+    "犬の扁平上皮がんを確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。白く毛の薄い皮膚は強い日差しを避ける。大型の黒い犬では爪の周りの腫れも調べる。",
+    "No sure way to prevent squamous cell carcinoma in dogs is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Keep pale, thinly haired skin out of strong sun. In large black dogs, also check swellings around the nails."
+   ]
+  },
+  "Transitional Cell Carcinoma": {
+   "prevention": [
+    "犬の移行上皮がんを確実に防ぐ方法は知られていない。血の混じる尿、いきみ、何度もする排尿などの変化に気づいたら早めに受診する。太らせず、除草剤や殺虫剤をまいた芝に入れない。スコティッシュ・テリアなど起こりやすい犬種は、定期的に尿を調べる。",
+    "No sure way to prevent transitional cell carcinoma in dogs is known. See a vet early if you notice blood in the urine, straining or frequent urination. Avoid excess weight and keep dogs off lawns treated with herbicides or insecticides. Have the urine of predisposed breeds such as Scottish Terriers checked regularly."
+   ]
+  },
+  "Insulinoma": {
+   "prevention": [
+    "犬のインスリノーマを確実に防ぐ方法は知られていない。ふらつき、後ろ足の弱さ、よだれ、けいれんなどの変化に気づいたら早めに受診する。低血糖の症状である。絶食を長くせず、疑う時は血糖値を測る。",
+    "No sure way to prevent insulinoma in dogs is known. See a vet early if you notice wobbliness, weak hind legs, drooling or seizures. These are signs of low blood sugar. Avoid long fasting and have blood glucose measured when it is suspected."
+   ]
+  },
+  "Nasal Tumor": {
+   "prevention": [
+    "犬の鼻腔腫瘍を確実に防ぐ方法は知られていない。片側の鼻水、鼻血、顔の変形などの変化に気づいたら早めに受診する。片側だけ続く鼻の症状は、早めに画像検査で調べる。",
+    "No sure way to prevent nasal tumor in dogs is known. See a vet early if you notice discharge from one nostril, nosebleeds or a change in face shape. One-sided nasal signs that persist need early imaging."
+   ]
+  },
+  "Brain Tumor": {
+   "prevention": [
+    "犬の脳腫瘍を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent brain tumor in dogs is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Hypertrophic Osteopathy": {
+   "prevention": [
+    "多くは胸や腹の腫瘍の結果として起こる。4本の足がそろって腫れて痛む時は、足だけでなく胸のX線を撮る。",
+    "It mostly results from a mass in the chest or abdomen. When all four limbs swell and hurt, radiograph the chest as well as the legs."
+   ]
+  },
+  "Pheochromocytoma": {
+   "prevention": [
+    "犬の褐色細胞腫を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent pheochromocytoma in dogs is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Histiocytic Sarcoma": {
+   "prevention": [
+    "犬の組織球肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent histiocytic sarcoma in dogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "犬の線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in dogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Anal Sac Adenocarcinoma": {
+   "prevention": [
+    "犬の肛門嚢腺癌を確実に防ぐ方法は知られていない。肛門の横の腫れ、便のしにくさ、水を多く飲むなどの変化に気づいたら早めに受診する。健診のたびに肛門の周りと肛門嚢を触って確かめる。",
+    "No sure way to prevent anal sac adenocarcinoma in dogs is known. See a vet early if you notice a swelling beside the anus, difficulty passing stool or increased drinking. Have the anal area and anal sacs checked by touch at every health visit."
+   ]
+  },
+  "Thyroid Carcinoma": {
+   "prevention": [
+    "犬の甲状腺がんを確実に防ぐ方法は知られていない。首の前のしこり、声の変化、体重の変化などの変化に気づいたら早めに受診する。首の前側を定期的に触り、しこりは小さいうちに調べる。",
+    "No sure way to prevent thyroid carcinoma in dogs is known. See a vet early if you notice a lump at the front of the neck, a changed voice or weight change. Feel the front of the neck regularly and have any lump examined while it is small."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "犬の肝細胞がんを確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in dogs is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Chemodectoma (Heart Base Tumor)": {
+   "prevention": [
+    "犬の化学受容器腫を確実に防ぐ方法は知られていない。疲れやすさ、失神、息の速さ、腹部の膨らみなどの変化に気づいたら早めに受診する。失神や腹水があれば、心エコーで調べる。",
+    "No sure way to prevent chemodectoma in dogs is known. See a vet early if you notice tiring easily, fainting, fast breathing or a swollen abdomen. Have an echocardiogram if there is fainting or abdominal fluid."
+   ]
+  },
+  "Nasal Adenocarcinoma": {
+   "prevention": [
+    "犬の鼻腔腺がんを確実に防ぐ方法は知られていない。片側の鼻水、鼻血、顔の変形などの変化に気づいたら早めに受診する。片側だけ続く鼻の症状は、早めに画像検査で調べる。",
+    "No sure way to prevent nasal adenocarcinoma in dogs is known. See a vet early if you notice discharge from one nostril, nosebleeds or a change in face shape. One-sided nasal signs that persist need early imaging."
+   ]
+  },
+  "Soft Tissue Sarcoma": {
+   "prevention": [
+    "犬の軟部組織肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent soft tissue sarcoma in dogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "犬の脂肪腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。適正な体重を保つ。脂肪腫と決めつけず、しこりは細い針の検査で確かめる。",
+    "No sure way to prevent lipoma in dogs is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. Keep a healthy weight. Do not assume a lump is a lipoma; confirm it with a fine-needle sample."
+   ]
+  },
+  "Plasmacytoma": {
+   "prevention": [
+    "犬の形質細胞腫を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent plasmacytoma in dogs is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
+   ]
+  },
+  "Anemia of Chronic Disease": {
+   "prevention": [
+    "元になる慢性の炎症、感染、腫瘍を見つけて治す。鉄剤だけでは良くならないため、自己判断で与えない。",
+    "Find and treat the underlying chronic inflammation, infection or cancer. Iron alone does not correct it, so do not give it without advice."
+   ]
+  },
+  "Glomerulonephritis": {
+   "prevention": [
+    "ダニと蚊を防ぎ、ライム病、エールリキア、フィラリアの感染を減らす。慢性の感染を治し、健診で尿の蛋白を測る。",
+    "Prevent ticks and mosquitoes to reduce Lyme disease, ehrlichiosis and heartworm. Treat chronic infection and check urine protein at health visits."
+   ]
+  },
+  "Oral Melanoma": {
+   "prevention": [
+    "犬の口腔メラノーマを確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。口の中を定期的に見る。歯の治療の時は、しこりも調べてもらう。",
+    "No sure way to prevent oral melanoma in dogs is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Look inside the mouth regularly, and have any lump checked at dental visits."
+   ]
+  },
+  "Epulis (Gingival Mass)": {
+   "prevention": [
+    "犬のエプリスを確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。口の中を定期的に見る。歯の治療の時は、しこりも調べてもらう。",
+    "No sure way to prevent epulis in dogs is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Look inside the mouth regularly, and have any lump checked at dental visits."
+   ]
+  },
+  "Cutaneous Histiocytoma": {
+   "prevention": [
+    "犬の皮膚組織球腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent cutaneous histiocytoma in dogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Peripheral Nerve Sheath Tumor": {
+   "prevention": [
+    "犬の末梢神経鞘腫瘍を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent peripheral nerve sheath tumor in dogs is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Cutaneous Vasculitis": {
+   "prevention": [
+    "薬やワクチンの後に出た皮膚の傷は記録し、同じ物を使う前に獣医師と相談する。ダニを防ぐ。耳の先と足先を寒さから守る。",
+    "Record skin lesions that follow a drug or vaccine and consult a vet before using it again. Prevent ticks and protect ear tips and feet from cold."
+   ]
+  },
+  "Eyelid Mass (Meibomian Gland Adenoma)": {
+   "prevention": [
+    "犬の眼瞼腫瘤を確実に防ぐ方法は知られていない。目の色の変化、しこり、目の突出、涙や目やになどの変化に気づいたら早めに受診する。目の色や形の変化は写真に残し、大きくなる前に受診する。",
+    "No sure way to prevent eyelid mass in dogs is known. See a vet early if you notice a change in eye colour, a lump, a bulging eye or discharge. Photograph any change in colour or shape and see a vet before it grows."
+   ]
+  },
+  "Optic Neuritis": {
+   "prevention": [
+    "ジステンパーのワクチンを打ち、ダニを防ぐ。多くは免疫が関わり、防ぐ方法は知られていない。急に見えなくなった時は、その日のうちに受診する。",
+    "Vaccinate against distemper and prevent ticks. Many cases are immune-mediated with no known prevention. Sudden blindness needs a vet the same day."
+   ]
+  },
+  "Hyphema": {
+   "prevention": [
+    "目と頭のけがを防ぐ。殺鼠剤を片づけ、ダニを防ぐ。高齢の犬や腎臓病の犬は血圧を測る。",
+    "Prevent eye and head injury, keep rodenticides out of reach and prevent ticks. Measure blood pressure in old dogs and those with kidney disease."
+   ]
+  },
+  "Thyroid Adenoma (Benign)": {
+   "prevention": [
+    "犬の甲状腺腺腫を確実に防ぐ方法は知られていない。首の前のしこり、声の変化、体重の変化などの変化に気づいたら早めに受診する。首の前側を定期的に触り、しこりは小さいうちに調べる。",
+    "No sure way to prevent thyroid adenoma in dogs is known. See a vet early if you notice a lump at the front of the neck, a changed voice or weight change. Feel the front of the neck regularly and have any lump examined while it is small."
+   ]
+  },
+  "Hepatic Lymphoma": {
+   "prevention": [
+    "犬の肝臓リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent hepatic lymphoma in dogs is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Anal Gland Carcinoma": {
+   "prevention": [
+    "犬の肛門腺癌を確実に防ぐ方法は知られていない。肛門の横の腫れ、便のしにくさ、水を多く飲むなどの変化に気づいたら早めに受診する。健診のたびに肛門の周りと肛門嚢を触って確かめる。",
+    "No sure way to prevent anal gland carcinoma in dogs is known. See a vet early if you notice a swelling beside the anus, difficulty passing stool or increased drinking. Have the anal area and anal sacs checked by touch at every health visit."
+   ]
+  },
+  "Chondrosarcoma": {
+   "prevention": [
+    "犬の軟骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。大型犬では避妊・去勢の時期と骨肉腫の関わりが報告されている。手術の時期を獣医師と相談し、太らせない。",
+    "No sure way to prevent chondrosarcoma in dogs is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. In large breeds the timing of neutering has been linked with osteosarcoma. Discuss the timing with your vet and avoid excess weight."
+   ]
+  },
+  "Pulmonary Adenocarcinoma": {
+   "prevention": [
+    "犬の肺腺癌を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary adenocarcinoma in dogs is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Leiomyosarcoma (Intestinal)": {
+   "prevention": [
+    "犬の平滑筋肉腫を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent leiomyosarcoma in dogs is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Multiple Myeloma": {
+   "prevention": [
+    "犬の多発性骨髄腫を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent multiple myeloma in dogs is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
+   ]
+  },
+  "Meningioma": {
+   "prevention": [
+    "犬の髄膜腫を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent meningioma in dogs is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Nasal Lymphoma": {
+   "prevention": [
+    "犬の鼻腔リンパ腫を確実に防ぐ方法は知られていない。片側の鼻水、鼻血、いびきのような呼吸などの変化に気づいたら早めに受診する。鼻炎の治療で良くならない時は、画像と組織の検査に進む。",
+    "No sure way to prevent nasal lymphoma in dogs is known. See a vet early if you notice discharge from one nostril, nosebleeds or snoring breaths. If treatment for rhinitis does not help, move on to imaging and a biopsy."
+   ]
+  },
+  "Cold Agglutinin Disease": {
+   "prevention": [
+    "寒さで症状が出るため、冬は室内で暖かく過ごさせる。耳の先、尾、足先の色を確かめる。防ぐ方法は知られていない。",
+    "Cold triggers the signs, so keep the dog warm indoors in winter and check the colour of ear tips, tail and feet. No way to prevent the disease itself is known."
+   ]
+  },
+  "Spirocerca lupi Infection": {
+   "prevention": [
+    "フンコロガシを食べて感染する。流行地では糞をすぐ片づけ、虫、トカゲ、鳥の生肉を食べさせない。予防薬の使い方を獣医師と相談する。",
+    "Dogs are infected by eating dung beetles. In endemic areas remove faeces promptly and prevent eating of beetles, lizards and raw poultry. Discuss preventive drugs with your vet."
+   ]
+  },
+  "Gastric Carcinoma": {
+   "prevention": [
+    "犬の胃癌を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent gastric carcinoma in dogs is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Intestinal Adenocarcinoma": {
+   "prevention": [
+    "犬の腸腺癌を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent intestinal adenocarcinoma in dogs is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Urinary Bladder Tumor (TCC)": {
+   "prevention": [
+    "犬の膀胱腫瘍を確実に防ぐ方法は知られていない。血の混じる尿、いきみ、何度もする排尿などの変化に気づいたら早めに受診する。太らせず、除草剤や殺虫剤をまいた芝に入れない。スコティッシュ・テリアなど起こりやすい犬種は、定期的に尿を調べる。",
+    "No sure way to prevent urinary bladder tumor in dogs is known. See a vet early if you notice blood in the urine, straining or frequent urination. Avoid excess weight and keep dogs off lawns treated with herbicides or insecticides. Have the urine of predisposed breeds such as Scottish Terriers checked regularly."
+   ]
+  },
+  "Pancreatic Adenocarcinoma": {
+   "prevention": [
+    "犬の膵腺癌を確実に防ぐ方法は知られていない。食欲の低下、吐き気、体重の減少、黄疸などの変化に気づいたら早めに受診する。症状は膵炎と似る。良くならない時は画像検査を受ける。",
+    "No sure way to prevent pancreatic adenocarcinoma in dogs is known. See a vet early if you notice poor appetite, vomiting, weight loss or jaundice. The signs resemble pancreatitis; have imaging if they do not improve."
+   ]
+  },
+  "Adrenal Gland Tumor": {
+   "prevention": [
+    "犬の副腎腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal gland tumor in dogs is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Acanthomatous Ameloblastoma": {
+   "prevention": [
+    "犬の棘細胞性エナメル上皮腫を確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。口の中を定期的に見る。歯の治療の時は、しこりも調べてもらう。",
+    "No sure way to prevent acanthomatous ameloblastoma in dogs is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Look inside the mouth regularly, and have any lump checked at dental visits."
+   ]
+  },
+  "Cutaneous Lymphoma (Epitheliotropic)": {
+   "prevention": [
+    "犬の皮膚リンパ腫を確実に防ぐ方法は知られていない。長引くかゆみ、赤い斑、皮膚のしこりなどの変化に気づいたら早めに受診する。皮膚炎の治療で良くならない時は、早めに皮膚の組織を調べる。",
+    "No sure way to prevent cutaneous lymphoma in dogs is known. See a vet early if you notice long-lasting itch, red patches or skin nodules. If treatment for dermatitis does not help, have a skin biopsy early."
+   ]
+  },
+  "Digital Squamous Cell Carcinoma": {
+   "prevention": [
+    "犬の指趾部扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。白く毛の薄い皮膚は強い日差しを避ける。大型の黒い犬では爪の周りの腫れも調べる。",
+    "No sure way to prevent digital squamous cell carcinoma in dogs is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Keep pale, thinly haired skin out of strong sun. In large black dogs, also check swellings around the nails."
+   ]
+  },
+  "Keratoacanthoma": {
+   "prevention": [
+    "犬の角化棘細胞腫を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。白く毛の薄い皮膚は強い日差しを避ける。大型の黒い犬では爪の周りの腫れも調べる。",
+    "No sure way to prevent keratoacanthoma in dogs is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Keep pale, thinly haired skin out of strong sun. In large black dogs, also check swellings around the nails."
+   ]
+  },
+  "Apocrine Gland Adenocarcinoma": {
+   "prevention": [
+    "犬のアポクリン腺癌を確実に防ぐ方法は知られていない。肛門の横の腫れ、便のしにくさ、水を多く飲むなどの変化に気づいたら早めに受診する。健診のたびに肛門の周りと肛門嚢を触って確かめる。",
+    "No sure way to prevent apocrine gland adenocarcinoma in dogs is known. See a vet early if you notice a swelling beside the anus, difficulty passing stool or increased drinking. Have the anal area and anal sacs checked by touch at every health visit."
+   ]
+  },
+  "Pulmonary Carcinoma": {
+   "prevention": [
+    "犬の肺癌を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary carcinoma in dogs is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Glomus Tumor": {
+   "prevention": [
+    "犬のグロムス腫瘍を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent glomus tumor in dogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Myxosarcoma": {
+   "prevention": [
+    "犬の粘液肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent myxosarcoma in dogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Liposarcoma": {
+   "prevention": [
+    "犬の脂肪肉腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。適正な体重を保つ。脂肪腫と決めつけず、しこりは細い針の検査で確かめる。",
+    "No sure way to prevent liposarcoma in dogs is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. Keep a healthy weight. Do not assume a lump is a lipoma; confirm it with a fine-needle sample."
+   ]
+  },
+  "Scottish Terrier Bladder Cancer Predisposition": {
+   "prevention": [
+    "除草剤をまいた芝を避け、太らせない。中年を過ぎたら、半年ごとの尿検査と膀胱の超音波を獣医師と相談する。",
+    "Avoid lawns treated with herbicides and prevent excess weight. From middle age, discuss six-monthly urine tests and bladder ultrasound with your vet."
+   ]
+  },
+  "Flat-Coated Retriever Histiocytic Sarcoma": {
+   "prevention": [
+    "犬のフラットコーテッド・レトリーバー組織球肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent flat-coated retriever histiocytic sarcoma in dogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Canine Hemangiopericytoma": {
+   "prevention": [
+    "犬血管周皮腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent hemangiopericytoma in dogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Canine Splenic Nodular Hyperplasia": {
+   "prevention": [
+    "高齢の犬に多い良性の変化で、防ぐ方法は知られていない。超音波では悪性と見分けにくいため、大きさを定期的に確かめる。",
+    "It is a benign change common in old dogs, and no prevention is known. Ultrasound cannot reliably tell it from cancer, so recheck its size."
+   ]
+  },
+  "Canine Necrotizing Sialometaplasia": {
+   "prevention": [
+    "唾液腺への血の流れが悪くなって起こるとされ、防ぐ方法は知られていない。あごの下の痛い腫れと吐き気が続く時は、組織を調べる。",
+    "It is thought to follow loss of blood supply to the salivary gland, and no prevention is known. Have the tissue sampled when a painful swelling under the jaw comes with persistent nausea."
+   ]
+  },
+  "Ventricular Septal Defect (VSD)": {
+   "pathophysiology": [
+    "胎子期に左右の心室を分ける壁が閉じきらず、穴が残る。左室の圧が高いため、血液は左から右へ流れ、肺を通って左心に戻る量が増える。穴が大きいほど左房と左室の負担が増し、やがて左心不全につながる。大動脈弁の下に穴があると、弁の尖が落ち込み逆流が起こる。小さな穴では流れが速く雑音は大きいが、無症状で過ごす犬も多い。肺の血管の抵抗が上がると流れが右から左へ逆転し、粘膜が青くなる。",
+    "The wall between the ventricles fails to close completely during fetal life. Because pressure is higher on the left, blood flows from left to right and more blood returns through the lungs to the left heart. Larger defects increase the load on the left atrium and ventricle and can lead to left-sided heart failure. A defect below the aortic valve can let a cusp prolapse and leak. Small defects produce a loud, high-velocity murmur but many such dogs have no signs. If pulmonary vascular resistance rises, flow can reverse and the membranes turn blue."
+   ]
   }
  },
  "horse": {
@@ -139,6 +511,276 @@
     "静脈注射の回数を必要最小限にし、同じ血管への反復を避ける。カテーテルは毛刈りと消毒の後に無菌操作で入れ、血栓のできにくい素材を選ぶ。刺入部の腫れ、熱、痛みを毎日確かめ、異常があればすぐ抜く。大腸炎の馬はとくに注意する。",
     "Keep intravenous injections to the minimum and avoid repeated use of one vein. Place catheters aseptically after clipping and scrubbing, and choose less thrombogenic material. Check the site daily for swelling, heat and pain and remove the catheter at once if they appear. Horses with colitis are at particular risk."
    ]
+  },
+  "Equine Sarcoid": {
+   "prevention": [
+    "ハエを防ぎ、傷を清潔に保つ。サルコイドのある馬と馬具やブラシを共有しない。むやみに触ると大きくなるため、処置は獣医師と決める。",
+    "Control flies and keep wounds clean. Do not share tack or brushes with affected horses. Interference can make sarcoids grow, so plan any treatment with a vet."
+   ]
+  },
+  "Keratoma": {
+   "prevention": [
+    "防ぐ方法は知られていない。定期的な装蹄で蹄を見てもらい、同じ場所の膿瘍を繰り返す時はX線で調べる。",
+    "No prevention is known. Have the feet checked at regular trimming, and take radiographs if abscesses recur in the same place."
+   ]
+  },
+  "Canker": {
+   "prevention": [
+    "馬房を乾かし、毎日蹄の裏を掃除する。定期的に削蹄し、蹄叉の腐りを早く治す。ぬかるみに長く立たせない。",
+    "Keep stalls dry, pick out the feet daily, trim regularly and treat thrush early. Do not leave horses standing in mud."
+   ]
+  },
+  "Melanoma": {
+   "prevention": [
+    "馬のメラノーマを確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。芦毛に多く、年齢とともに増える。尾の裏、肛門の周り、口の角を定期的に見る。",
+    "No sure way to prevent melanoma in horses is known. See a vet early if you notice a dark lump, a colour change or bleeding. It is common in grey horses and increases with age. Check under the tail, around the anus and at the corners of the mouth."
+   ]
+  },
+  "Nasal Polyps": {
+   "prevention": [
+    "防ぐ方法は知られていない。片側の鼻水、鼻の空気の通りにくさ、運動時の雑音があれば内視鏡で調べる。",
+    "No prevention is known. Have an endoscopic examination if there is discharge or poor airflow from one nostril or noise at exercise."
+   ]
+  },
+  "Papillomatosis": {
+   "prevention": [
+    "子馬どうしの接触とブラシや馬具の共有でうつる。発症した馬を分け、道具を消毒する。多くは数か月で自然に消える。",
+    "It spreads between young horses by contact and shared brushes or tack. Separate affected horses and disinfect equipment. Most warts disappear within months."
+   ]
+  },
+  "Proud Flesh": {
+   "prevention": [
+    "球節から下の傷は起こりやすい。早く洗浄と縫合を受け、動きを抑える。刺激の強い薬を塗らず、盛り上がる肉芽は早く処置する。",
+    "Wounds below the fetlock are most at risk. Have them cleaned and sutured early and limit movement. Do not apply irritant products, and have raised tissue treated early."
+   ]
+  },
+  "Vasculitis": {
+   "prevention": [
+    "腺疫など感染の後に起こることがある。感染馬を隔離する。ワクチンや薬の後にむくみや紫斑が出た馬は記録し、次の投与を獣医師と相談する。",
+    "It can follow infections such as strangles. Isolate infected horses. Record any swelling or bleeding spots after a vaccine or drug and discuss later doses with a vet."
+   ]
+  },
+  "Equine Lymphoma": {
+   "prevention": [
+    "馬リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent lymphoma in horses is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "馬の白血病を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent leukemia in horses is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
+   ]
+  },
+  "Squamous Cell Carcinoma (Non-Ocular)": {
+   "prevention": [
+    "馬の扁平上皮癌を確実に防ぐ方法は知られていない。目の色の変化、しこり、目の突出、涙や目やになどの変化に気づいたら早めに受診する。まぶたや目の周りの色が淡い馬は、紫外線を防ぐマスクを使う。",
+    "No sure way to prevent squamous cell carcinoma in horses is known. See a vet early if you notice a change in eye colour, a lump, a bulging eye or discharge. Use a UV-blocking mask on horses with pale skin around the eyes."
+   ]
+  },
+  "Equine Nodular Necrosis": {
+   "prevention": [
+    "原因は分かっておらず、虫刺されや鞍の圧迫との関わりが疑われている。虫を防ぎ、体に合う清潔な鞍とゼッケンを使う。",
+    "The cause is unknown; insect bites and saddle pressure are suspected. Control insects and use clean, well-fitting tack."
+   ]
+  },
+  "Hepatic Failure": {
+   "prevention": [
+    "牧草地からノボロギクなど肝臓に毒のある草を除く。カビた飼料を与えない。馬由来の血清製剤の後は、肝臓の値に気をつける。",
+    "Remove ragwort and other liver-toxic plants from pasture and hay. Do not feed mouldy feed. Watch liver values after products made from horse serum."
+   ]
+  },
+  "Cauda Equina Syndrome": {
+   "prevention": [
+    "尾の付け根や仙骨のけがを防ぐ。滑る床で転ばせない。ヘルペスウイルスの流行時は馬の移動を控え、発熱した馬を隔離する。",
+    "Prevent injury to the tail head and sacrum and avoid slippery floors. During herpesvirus outbreaks limit movement and isolate horses with fever."
+   ]
+  },
+  "Ocular Squamous Cell Carcinoma": {
+   "prevention": [
+    "馬の眼部扁平上皮癌を確実に防ぐ方法は知られていない。目の色の変化、しこり、目の突出、涙や目やになどの変化に気づいたら早めに受診する。まぶたや目の周りの色が淡い馬は、紫外線を防ぐマスクを使う。",
+    "No sure way to prevent ocular squamous cell carcinoma in horses is known. See a vet early if you notice a change in eye colour, a lump, a bulging eye or discharge. Use a UV-blocking mask on horses with pale skin around the eyes."
+   ]
+  },
+  "Squamous Cell Carcinoma (Cutaneous)": {
+   "prevention": [
+    "馬の扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。色の淡い目の周りや皮膚を、紫外線を防ぐマスクで守る。",
+    "No sure way to prevent squamous cell carcinoma in horses is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect pale skin and eyelids with a UV-blocking mask."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "馬の線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in horses is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Hemangiosarcoma": {
+   "prevention": [
+    "馬の血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、赤黒いしこりなどの変化に気づいたら早めに受診する。血管の腫瘍は急に出血する。倒れた後に回復しても、その日のうちに受診する。",
+    "No sure way to prevent hemangiosarcoma in horses is known. See a vet early if you notice sudden weakness, pale gums or a dark red lump. This vascular tumour can bleed suddenly. Even if the animal recovers after collapse, see a vet the same day."
+   ]
+  },
+  "Pedunculated Lipoma": {
+   "prevention": [
+    "馬の有茎脂肪腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。高齢の馬に多い。太らせず、高齢馬の疝痛は茎のある脂肪腫による絞扼も考えて早く診る。",
+    "No sure way to prevent pedunculated lipoma in horses is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. It is mostly seen in old horses. Avoid excess weight, and assess colic in an old horse early because a pedunculated lipoma can strangle the bowel."
+   ]
+  },
+  "Gastric Squamous Cell Carcinoma": {
+   "prevention": [
+    "馬の胃扁平上皮癌を確実に防ぐ方法は知られていない。便の減少、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent gastric squamous cell carcinoma in horses is known. See a vet early if you notice fewer droppings, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Ethmoid Carcinoma": {
+   "prevention": [
+    "馬の篩骨癌を確実に防ぐ方法は知られていない。片側の鼻水、鼻血、顔の変形などの変化に気づいたら早めに受診する。片側だけ続く鼻の症状は、早めに画像検査で調べる。",
+    "No sure way to prevent ethmoid carcinoma in horses is known. See a vet early if you notice discharge from one nostril, nosebleeds or a change in face shape. One-sided nasal signs that persist need early imaging."
+   ]
+  },
+  "Hemangioma": {
+   "prevention": [
+    "馬の血管腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent hemangioma in horses is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Intestinal Lymphoma": {
+   "prevention": [
+    "馬の腸管リンパ腫を確実に防ぐ方法は知られていない。続く体重の減少、下痢、食欲の低下などの変化に気づいたら早めに受診する。慢性の腸炎と似るため、超音波と組織の検査で区別する。",
+    "No sure way to prevent intestinal lymphoma in horses is known. See a vet early if you notice continuing weight loss, diarrhoea or a poor appetite. Chronic enteritis looks similar, so ultrasound and biopsy are needed to tell them apart."
+   ]
+  },
+  "Hemothorax": {
+   "prevention": [
+    "柵や突き出た金具を直し、胸の打撲と刺し傷を防ぐ。胸に針を刺す処置は超音波で確かめて行う。",
+    "Repair fences and protruding metal to prevent chest injury. Guide chest needle procedures with ultrasound."
+   ]
+  },
+  "Pedunculated Lipoma Strangulation": {
+   "prevention": [
+    "馬の腸間膜脂肪腫による絞扼を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。高齢の馬に多い。太らせず、高齢馬の疝痛は茎のある脂肪腫による絞扼も考えて早く診る。",
+    "No sure way to prevent pedunculated lipoma strangulation in horses is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. It is mostly seen in old horses. Avoid excess weight, and assess colic in an old horse early because a pedunculated lipoma can strangle the bowel."
+   ]
+  },
+  "Megaesophagus": {
+   "prevention": [
+    "食道の詰まりを繰り返すと広がることがある。歯を定期的に整え、乾いたペレットやビートパルプはふやかして与える。",
+    "Repeated choke can lead to dilation. Keep teeth in good order and soak dry pellets and beet pulp before feeding."
+   ]
+  },
+  "Cutaneous Squamous Cell Carcinoma": {
+   "prevention": [
+    "馬の皮膚扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。色の淡い目の周りや皮膚を、紫外線を防ぐマスクで守る。",
+    "No sure way to prevent cutaneous squamous cell carcinoma in horses is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect pale skin and eyelids with a UV-blocking mask."
+   ]
+  },
+  "Mast Cell Tumor": {
+   "prevention": [
+    "馬の肥満細胞腫を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent mast cell tumor in horses is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Periorbital Squamous Cell Carcinoma": {
+   "prevention": [
+    "馬の眼窩周囲扁平上皮癌を確実に防ぐ方法は知られていない。目の色の変化、しこり、目の突出、涙や目やになどの変化に気づいたら早めに受診する。まぶたや目の周りの色が淡い馬は、紫外線を防ぐマスクを使う。",
+    "No sure way to prevent periorbital squamous cell carcinoma in horses is known. See a vet early if you notice a change in eye colour, a lump, a bulging eye or discharge. Use a UV-blocking mask on horses with pale skin around the eyes."
+   ]
+  },
+  "Renal Cell Carcinoma": {
+   "prevention": [
+    "馬の腎細胞癌を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal cell carcinoma in horses is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "Bladder Neoplasia": {
+   "prevention": [
+    "馬の膀胱腫瘍を確実に防ぐ方法は知られていない。血の混じる尿、いきみ、何度もする排尿などの変化に気づいたら早めに受診する。抗菌薬で良くならない膀胱炎の症状は、超音波で調べる。",
+    "No sure way to prevent bladder neoplasia in horses is known. See a vet early if you notice blood in the urine, straining or frequent urination. When signs of cystitis do not respond to antibiotics, have an ultrasound examination."
+   ]
+  },
+  "Atrial Fibrillation": {
+   "pathophysiology": [
+    "心房の筋肉がばらばらに興奮し、心房のまとまった収縮が無くなる。房室結節に不規則に信号が届くため、心拍は不規則になる。馬は心房が大きく迷走神経の働きが強いため、心臓に病気が無くても起こりうる。安静時の血の流れは保たれることが多いが、強い運動では心房の収縮による充満が失われ、心拍出量が足りず能力が落ちる。僧帽弁や三尖弁の逆流で心房が広がった馬では続きやすい。",
+    "The atrial muscle is excited in a disorganised way and coordinated atrial contraction is lost. Impulses reach the atrioventricular node irregularly, so the heartbeat is irregular. Horses have large atria and high vagal tone, so it can occur without underlying heart disease. Output at rest is usually maintained, but at high-intensity exercise the loss of atrial filling limits cardiac output and performance falls. Atrial enlargement from mitral or tricuspid regurgitation favours persistence."
+   ]
+  },
+  "Ventricular Septal Defect": {
+   "pathophysiology": [
+    "胎子期に左右の心室を分ける壁が閉じきらず、穴が残る。左室の圧が高いため、血液は左から右へ流れ、肺を通って左心に戻る量が増える。穴が大きいほど左房と左室の負担が増し、やがて心不全や心房細動につながる。大動脈弁の下に穴があると、弁の尖が落ち込み逆流が起こる。小さな穴では流れが速く雑音は大きいが、能力は保たれることがある。",
+    "The wall between the ventricles fails to close completely during fetal life. Because pressure is higher on the left, blood flows from left to right and more blood returns through the lungs to the left heart. Larger defects increase the load on the left atrium and ventricle and can lead to heart failure or atrial fibrillation. A defect below the aortic valve can let a cusp prolapse and leak. Small defects produce a loud, high-velocity murmur but may allow normal performance."
+   ]
+  },
+  "Congenital Heart Defects": {
+   "pathophysiology": [
+    "胎子期の心臓の形づくりや、生まれた後の通り道の閉じ方の異常で起こる。左から右へ血が流れる型では、肺の血流が増えて左心に負担がかかる。右から左へ流れる型では、酸素の少ない血液が全身に回り、粘膜が青くなり、子馬は疲れやすい。ファロー四徴や三尖弁閉鎖など複雑な奇形では、早い時期に発育不良や心不全を示す。馬では心室中隔欠損が最も多い。",
+    "These arise from abnormal formation of the heart in the fetus or failure of fetal channels to close after birth. Left-to-right shunts increase lung blood flow and load the left heart. Right-to-left shunts send poorly oxygenated blood to the body, causing blue membranes and exercise intolerance in foals. Complex malformations such as tetralogy of Fallot or tricuspid atresia cause early poor growth or heart failure. Ventricular septal defect is the most common in horses."
+   ]
+  },
+  "Mitral Regurgitation": {
+   "pathophysiology": [
+    "収縮期に左室の血液が左房へ逆流する。弁の加齢性の肥厚、弁の逸脱、腱索の断裂、心内膜炎、左室の拡大が原因になる。左房と左室は増えた血液を受けて広がり、しばらくは拍出量を保つ。左房の圧が上がると肺の静脈の圧も上がり、肺水腫や肺高血圧に進む。広がった左房は心房細動の元になる。腱索が急に切れると、広がる前に急な肺水腫が起こる。",
+    "Blood flows back from the left ventricle to the left atrium during contraction. Causes include age-related valve thickening, prolapse, rupture of the chordae tendineae, endocarditis and left ventricular enlargement. The left atrium and ventricle enlarge to accommodate the extra volume and maintain output for a time. Rising left atrial pressure raises pulmonary venous pressure and can lead to pulmonary oedema or pulmonary hypertension. The enlarged atrium predisposes to atrial fibrillation. Sudden chordal rupture causes acute pulmonary oedema before enlargement can occur."
+   ]
+  },
+  "Tricuspid Regurgitation": {
+   "pathophysiology": [
+    "収縮期に右室の血液が右房へ逆流する。訓練を積んだ競走馬では、心臓が大きくなることに伴う軽い逆流が多く、能力に影響しないことが多い。心内膜炎、腱索の断裂、肺高血圧による右室の拡大では逆流が重くなる。右房の圧が上がると静脈がうっ血し、頸静脈の拍動、胸の下や肢のむくみ、腹水が出る。右房の拡大は心房細動の元になる。",
+    "Blood flows back from the right ventricle to the right atrium during contraction. In trained racehorses mild regurgitation accompanies training-related heart enlargement and often does not affect performance. Endocarditis, chordal rupture or right ventricular enlargement from pulmonary hypertension makes it more severe. Raised right atrial pressure causes venous congestion with jugular pulsation, ventral and limb oedema and abdominal fluid. Right atrial enlargement predisposes to atrial fibrillation."
+   ]
+  },
+  "Atrial Septal Defect": {
+   "pathophysiology": [
+    "左右の心房を分ける壁に穴が残り、血液が圧の高い左房から右房へ流れる。右房、右室、肺の血流が増え、右心が広がる。肺動脈の出口で相対的な狭窄の雑音が出る。小さな穴では無症状のことが多い。大きな穴や、ほかの奇形を伴う例では、右心不全や心房細動につながる。肺の血管の抵抗が上がると、流れが右から左へ逆転し、酸素が足りなくなる。",
+    "A gap remains in the wall between the atria and blood flows from the higher-pressure left atrium to the right. Flow through the right heart and lungs increases and the right heart enlarges, with a murmur of relative stenosis at the pulmonary outlet. Small defects are often silent. Large defects or those with other malformations can lead to right heart failure or atrial fibrillation. If pulmonary vascular resistance rises, flow can reverse and oxygenation falls."
+   ]
+  },
+  "Myocarditis": {
+   "pathophysiology": [
+    "ウイルスや細菌の感染、モネンシンなどの毒、免疫の反応で心筋に炎症が起こり、心筋細胞が壊れる。壊れた細胞から心筋トロポニンIが血液に出る。収縮する力が落ち、傷んだ部分は電気の流れが乱れて心室性の不整脈の元になる。炎症が引いた後に線維が残ると、運動時の不整脈や能力の低下が続く。広い範囲の障害では、心不全や突然死に至る。",
+    "Viral or bacterial infection, toxins such as monensin, or immune reactions inflame the heart muscle and destroy muscle cells. Damaged cells release cardiac troponin I into the blood. Contractile force falls, and the injured areas disturb electrical conduction and give rise to ventricular arrhythmias. Fibrosis left after the inflammation can cause lasting exercise arrhythmia and poor performance. Extensive damage leads to heart failure or sudden death."
+   ]
+  },
+  "Ventricular Tachycardia": {
+   "pathophysiology": [
+    "心室の中の異常な場所から速い興奮が続けて出る。電解質の異常（カリウムやマグネシウムの低下）、敗血症、大腸の病気、心筋炎、低酸素が引き金になる。心室が満ちる時間が短く、心房と心室の動きもずれるため、一回に出る血液が減る。心拍が速いほど血圧が下がり、脱力や失神が起こる。興奮の形がばらばらな型や、T波に重なる型は、心室細動と突然死の危険が高い。",
+    "Rapid impulses arise from an abnormal site within the ventricles. Triggers include electrolyte disturbance such as low potassium or magnesium, sepsis, large bowel disease, myocarditis and hypoxia. Filling time shortens and the atria and ventricles lose coordination, so stroke volume falls. The faster the rate, the lower the blood pressure, causing weakness or collapse. Polymorphic rhythms and beats falling on the T wave carry a high risk of ventricular fibrillation and sudden death."
+   ]
+  },
+  "Patent Ductus Arteriosus": {
+   "pathophysiology": [
+    "胎子期に大動脈と肺動脈をつなぐ動脈管が、生まれた後も閉じない。馬では生後数日まで開いていることがあり、それ自体は異常ではない。開いたままだと、血液が圧の高い大動脈から肺動脈へ一日中流れ、連続性の雑音が出る。肺から左心に戻る血液が増え、左房と左室が広がり、心不全に進む。肺動脈が広がって傷むと、まれに破れることがある。",
+    "The ductus arteriosus, which joins the aorta and pulmonary artery in the fetus, stays open after birth. In foals it can remain open for the first few days without being abnormal. If it persists, blood flows continuously from the high-pressure aorta into the pulmonary artery and causes a continuous murmur. More blood returns to the left heart, which enlarges and can fail. The dilated, damaged pulmonary artery can rarely rupture."
+   ]
+  },
+  "Mitral Valve Prolapse": {
+   "pathophysiology": [
+    "収縮期に僧帽弁の尖が左房の側へ落ち込む。腱索が伸びる、弁が厚く柔らかくなることが背景にある。弁の合わせがずれると、収縮期の中ほどから終わりに逆流が起こり、だんだん強くなる雑音が聞こえる。軽い逸脱では左房の負担は小さく、能力に影響しないことが多い。腱索が切れると逆流が急に重くなる。",
+    "A mitral valve cusp bulges into the left atrium during contraction, related to stretched chordae or a thickened, loose valve. When the cusps no longer meet, blood leaks in mid to late systole and a crescendo murmur is heard. Mild prolapse places little load on the left atrium and often does not affect performance. If a chorda ruptures, regurgitation suddenly becomes severe."
+   ]
+  },
+  "Cardiac Tamponade": {
+   "pathophysiology": [
+    "心膜腔に液や血液がたまり、心膜の中の圧が心房の圧を超えると、心臓が広がれなくなる。最初に圧の低い右心がつぶれ、静脈から戻る血液が減る。一回の拍出量が下がり、体は心拍を速めて補う。頸静脈が張り、心音が遠く、脈が弱くなり、腹の下がむくむ。たまる速さが大事で、急な出血では少ない量でもショックになる。",
+    "Fluid or blood collects in the pericardial sac, and when the pressure exceeds atrial pressure the heart cannot fill. The low-pressure right heart collapses first and venous return falls. Stroke volume drops and the heart rate rises to compensate. The jugular veins distend, heart sounds are muffled, the pulse is weak and ventral oedema develops. The rate of accumulation matters: rapid bleeding causes shock even with a small volume."
+   ]
+  },
+  "Mitral Valve Regurgitation": {
+   "pathophysiology": [
+    "収縮期に左室の血液が左房へ逆流する。弁の加齢性の肥厚、弁の逸脱、腱索の断裂、心内膜炎、左室の拡大が原因になる。左房と左室は増えた血液を受けて広がり、しばらくは拍出量を保つ。左房の圧が上がると肺の静脈の圧も上がり、肺水腫や肺高血圧に進む。広がった左房は心房細動の元になる。腱索が急に切れると、広がる前に急な肺水腫が起こる。",
+    "Blood flows back from the left ventricle to the left atrium during contraction. Causes include age-related valve thickening, prolapse, rupture of the chordae tendineae, endocarditis and left ventricular enlargement. The left atrium and ventricle enlarge to accommodate the extra volume and maintain output for a time. Rising left atrial pressure raises pulmonary venous pressure and can lead to pulmonary oedema or pulmonary hypertension. The enlarged atrium predisposes to atrial fibrillation. Sudden chordal rupture causes acute pulmonary oedema before enlargement can occur."
+   ]
+  },
+  "Tricuspid Valve Regurgitation": {
+   "pathophysiology": [
+    "収縮期に右室の血液が右房へ逆流する。訓練を積んだ競走馬では、心臓が大きくなることに伴う軽い逆流が多く、能力に影響しないことが多い。心内膜炎、腱索の断裂、肺高血圧による右室の拡大では逆流が重くなる。右房の圧が上がると静脈がうっ血し、頸静脈の拍動、胸の下や肢のむくみ、腹水が出る。右房の拡大は心房細動の元になる。",
+    "Blood flows back from the right ventricle to the right atrium during contraction. In trained racehorses mild regurgitation accompanies training-related heart enlargement and often does not affect performance. Endocarditis, chordal rupture or right ventricular enlargement from pulmonary hypertension makes it more severe. Raised right atrial pressure causes venous congestion with jugular pulsation, ventral and limb oedema and abdominal fluid. Right atrial enlargement predisposes to atrial fibrillation."
+   ]
+  },
+  "Sustained Ventricular Tachycardia": {
+   "pathophysiology": [
+    "30秒以上続く、または血の流れを保てない心室頻拍である。心室の中の異常な場所から速い興奮が続けて出る。電解質の異常（カリウムやマグネシウムの低下）、敗血症、大腸の病気、心筋炎、低酸素が引き金になる。心室が満ちる時間が短く、心房と心室の動きもずれるため、一回に出る血液が減る。心拍が速いほど血圧が下がり、脱力や失神が起こる。興奮の形がばらばらな型や、T波に重なる型は、心室細動と突然死の危険が高い。",
+    "This is ventricular tachycardia that lasts 30 seconds or longer or compromises circulation. Rapid impulses arise from an abnormal site within the ventricles. Triggers include electrolyte disturbance such as low potassium or magnesium, sepsis, large bowel disease, myocarditis and hypoxia. Filling time shortens and the atria and ventricles lose coordination, so stroke volume falls. The faster the rate, the lower the blood pressure, causing weakness or collapse. Polymorphic rhythms and beats falling on the T wave carry a high risk of ventricular fibrillation and sudden death."
+   ]
   }
  },
  "rabbit": {
@@ -191,6 +833,268 @@
     "成長した後はイネ科の牧草を主食にし、アルファルファを控える。カルシウムとビタミンDの補助食品を使わない。いつでも水を飲めるようにし、中年を過ぎたら腎臓の値とカルシウムを定期的に調べる。",
     "After growth, base the diet on grass hay and limit alfalfa. Do not use calcium or vitamin D supplements. Keep water freely available and check kidney values and calcium regularly from middle age."
    ]
+  },
+  "Thymoma": {
+   "prevention": [
+    "ウサギの胸腺腫を確実に防ぐ方法は知られていない。息の速さ、咳、食べ方の変化などの変化に気づいたら早めに受診する。胸のX線で早く見つけられる。興奮させずに受診する。",
+    "No sure way to prevent thymoma in rabbits is known. See a vet early if you notice fast breathing, cough or changed eating. A chest radiograph can find it early. Keep the animal calm on the way to the clinic."
+   ]
+  },
+  "Hind Limb Paresis / Paralysis": {
+   "prevention": [
+    "抱き上げる時は腰と後ろ足を必ず支える。急に暴れると腰の骨が折れるため、滑らない床と隠れ場所を用意する。新しい個体はエンセファリトゾーンの検査を相談する。",
+    "Always support the rump and hind legs when lifting. A sudden kick can fracture the spine, so provide non-slip flooring and hiding places. Discuss Encephalitozoon testing for new rabbits."
+   ]
+  },
+  "Lymphoma": {
+   "prevention": [
+    "ウサギのリンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent lymphoma in rabbits is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "ウサギの脂肪腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。適正な体重を保つ。脂肪腫と決めつけず、しこりは細い針の検査で確かめる。",
+    "No sure way to prevent lipoma in rabbits is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. Keep a healthy weight. Do not assume a lump is a lipoma; confirm it with a fine-needle sample."
+   ]
+  },
+  "Squamous Cell Carcinoma": {
+   "prevention": [
+    "ウサギの扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent squamous cell carcinoma in rabbits is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "ウサギの線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in rabbits is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Melanoma": {
+   "prevention": [
+    "ウサギのメラノーマを確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。色のないものもあるため、治らないしこりは色にかかわらず調べる。",
+    "No sure way to prevent melanoma in rabbits is known. See a vet early if you notice a dark lump, a colour change or bleeding. Some have no pigment, so have any persistent lump examined whatever its colour."
+   ]
+  },
+  "Basal Cell Tumour": {
+   "prevention": [
+    "ウサギの基底細胞腫を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent basal cell tumour in rabbits is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "ウサギの骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteosarcoma in rabbits is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Adrenal Disease": {
+   "prevention": [
+    "ウサギの副腎疾患を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal disease in rabbits is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ],
+   "description": [
+    "副腎の過形成または腫瘍によるホルモン過剰。フェレットほど多くはありませんが報告があります。",
+    "Excess hormone from hyperplasia or a tumour of the adrenal gland. It is reported in rabbits, but less often than in ferrets."
+   ]
+  },
+  "Chronic Weight Loss (Marasmus)": {
+   "prevention": [
+    "牧草を主食にし、週に1回体重を量る。歯の伸びすぎが原因に多いため、食べ方の変化があれば口の中を調べる。",
+    "Base the diet on hay and weigh once a week. Overgrown teeth are a common cause, so check the mouth when eating habits change."
+   ]
+  },
+  "Spinal Cord Compression": {
+   "prevention": [
+    "腰と後ろ足を支えて抱き、高い所から落とさない。運動の場所を広く取り、筋肉と骨を丈夫に保つ。",
+    "Support the rump and hind legs when lifting and prevent falls. Give plenty of room to exercise to keep muscle and bone strong."
+   ]
+  },
+  "Pancreatic Disease": {
+   "prevention": [
+    "防ぐ方法は十分に分かっていない。牧草を主食にし、糖分と脂肪の多いおやつを避け、太らせない。",
+    "Prevention is poorly understood. Base the diet on hay, avoid sugary or fatty treats and prevent obesity."
+   ]
+  },
+  "Thyroid Neoplasia": {
+   "prevention": [
+    "ウサギの甲状腺腫瘍を確実に防ぐ方法は知られていない。首の前のしこり、声の変化、体重の変化などの変化に気づいたら早めに受診する。首の前側を定期的に触り、しこりは小さいうちに調べる。",
+    "No sure way to prevent thyroid neoplasia in rabbits is known. See a vet early if you notice a lump at the front of the neck, a changed voice or weight change. Feel the front of the neck regularly and have any lump examined while it is small."
+   ]
+  },
+  "Leiomyosarcoma": {
+   "prevention": [
+    "ウサギの平滑筋肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent leiomyosarcoma in rabbits is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Cutaneous Horn": {
+   "prevention": [
+    "ウサギのパピローマウイルスは蚊やダニが運ぶ。屋外の虫を防ぎ、野生のウサギと接触させない。いぼが癌に変わることがあるため、大きくなる時は組織を調べる。",
+    "Rabbit papillomavirus is carried by mosquitoes and ticks. Control insects and prevent contact with wild rabbits. Warts can turn into cancer, so sample any that grow."
+   ]
+  },
+  "Chordoma": {
+   "prevention": [
+    "ウサギの脊索腫を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent chordoma in rabbits is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Elodontoma": {
+   "prevention": [
+    "ウサギのエロドントーマを確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。口の中を定期的に見る。歯の治療の時は、しこりも調べてもらう。",
+    "No sure way to prevent elodontoma in rabbits is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Look inside the mouth regularly, and have any lump checked at dental visits."
+   ]
+  },
+  "Rabbit Papillomatosis": {
+   "prevention": [
+    "ウサギのパピローマウイルスは蚊やダニが運ぶ。屋外の虫を防ぎ、野生のウサギと接触させない。いぼが癌に変わることがあるため、大きくなる時は組織を調べる。",
+    "Rabbit papillomavirus is carried by mosquitoes and ticks. Control insects and prevent contact with wild rabbits. Warts can turn into cancer, so sample any that grow."
+   ]
+  },
+  "Intestinal Adenocarcinoma": {
+   "prevention": [
+    "ウサギの腸腺癌を確実に防ぐ方法は知られていない。便の減少、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent intestinal adenocarcinoma in rabbits is known. See a vet early if you notice fewer droppings, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "ウサギの肝細胞癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in rabbits is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Bile Duct Carcinoma": {
+   "prevention": [
+    "ウサギの胆管癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent bile duct carcinoma in rabbits is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Pulmonary Neoplasia": {
+   "prevention": [
+    "ウサギの肺腫瘍を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary neoplasia in rabbits is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Mediastinal Lymphoma": {
+   "prevention": [
+    "ウサギの縦隔リンパ腫を確実に防ぐ方法は知られていない。息の速さ、咳、食べ方の変化などの変化に気づいたら早めに受診する。胸のX線で早く見つけられる。興奮させずに受診する。",
+    "No sure way to prevent mediastinal lymphoma in rabbits is known. See a vet early if you notice fast breathing, cough or changed eating. A chest radiograph can find it early. Keep the animal calm on the way to the clinic."
+   ]
+  },
+  "Cauda Equina Syndrome": {
+   "prevention": [
+    "腰と後ろ足を支えて抱き、滑る床を避ける。尻の汚れや尿漏れは早い徴候になるため、毎日確かめる。",
+    "Support the rump and hind legs when lifting and avoid slippery floors. Soiling of the rear and urine leakage can be early signs, so check daily."
+   ]
+  },
+  "Exophthalmos": {
+   "prevention": [
+    "歯の根の膿瘍が原因に多い。牧草で歯を減らし、年に1〜2回は口の中を調べる。両目が出る時は胸のしこりも考える。",
+    "Abscesses of the tooth roots are a common cause. Hay wears the teeth; have the mouth examined once or twice a year. If both eyes bulge, consider a mass in the chest."
+   ]
+  },
+  "Cardiac Lymphoma": {
+   "prevention": [
+    "ウサギの心臓リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent cardiac lymphoma in rabbits is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Muscle Wasting (Cachexia)": {
+   "prevention": [
+    "原因になる歯、腎臓、感染の病気を早く治す。週に1回体重を量り、背骨の触れ方の変化に気をつける。",
+    "Treat underlying dental, kidney and infectious disease early. Weigh weekly and notice if the spine becomes easier to feel."
+   ]
+  },
+  "Anemia": {
+   "prevention": [
+    "ノミとダニを防ぐ。雌では子宮の病気による出血が多いため、赤い尿は血尿かどうかを尿検査で確かめる。避妊手術は子宮からの出血を防ぐ。",
+    "Control fleas and mites. In females bleeding from uterine disease is common, so have red urine tested for blood. Spaying prevents bleeding from the uterus."
+   ]
+  },
+  "Hemangiosarcoma": {
+   "prevention": [
+    "ウサギの血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、赤黒いしこりなどの変化に気づいたら早めに受診する。血管の腫瘍は急に出血する。倒れた後に回復しても、その日のうちに受診する。",
+    "No sure way to prevent hemangiosarcoma in rabbits is known. See a vet early if you notice sudden weakness, pale gums or a dark red lump. This vascular tumour can bleed suddenly. Even if the animal recovers after collapse, see a vet the same day."
+   ]
+  },
+  "Trichoblastoma": {
+   "prevention": [
+    "ウサギの毛芽腫を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent trichoblastoma in rabbits is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Pheochromocytoma": {
+   "prevention": [
+    "ウサギの褐色細胞腫を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent pheochromocytoma in rabbits is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Adrenal Cortical Adenoma": {
+   "prevention": [
+    "ウサギの副腎皮質腺腫を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal cortical adenoma in rabbits is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Cecal Carcinoma": {
+   "prevention": [
+    "ウサギの盲腸癌を確実に防ぐ方法は知られていない。便の減少、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent cecal carcinoma in rabbits is known. See a vet early if you notice fewer droppings, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Intestinal Lymphoma": {
+   "prevention": [
+    "ウサギの腸リンパ腫を確実に防ぐ方法は知られていない。続く体重の減少、下痢、食欲の低下などの変化に気づいたら早めに受診する。慢性の腸炎と似るため、超音波と組織の検査で区別する。",
+    "No sure way to prevent intestinal lymphoma in rabbits is known. See a vet early if you notice continuing weight loss, diarrhoea or a poor appetite. Chronic enteritis looks similar, so ultrasound and biopsy are needed to tell them apart."
+   ]
+  },
+  "Hepatic Lymphoma": {
+   "prevention": [
+    "ウサギの肝リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent hepatic lymphoma in rabbits is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Ascites": {
+   "prevention": [
+    "腹水は肝臓、心臓、腫瘍などの病気の結果である。コクシジウムを防ぐためケージを清潔に保ち、腹が張る時は早く画像検査を受ける。",
+    "Abdominal fluid results from liver, heart or cancerous disease. Keep housing clean to limit coccidia, and have imaging early if the abdomen swells."
+   ]
+  },
+  "Chylothorax": {
+   "prevention": [
+    "防ぐ方法は知られていない。息が速い時は強く押さえず、静かに運んで受診する。心臓と胸のしこりを調べる。",
+    "No prevention is known. If breathing is fast, avoid firm restraint and travel quietly to the clinic. Have the heart and chest checked for disease."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "ウサギの白血病を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent leukemia in rabbits is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
+   ]
+  },
+  "Renal Carcinoma": {
+   "prevention": [
+    "ウサギの腎癌を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal carcinoma in rabbits is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "Bile Duct Adenoma": {
+   "prevention": [
+    "ウサギの胆管腺腫を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent bile duct adenoma in rabbits is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Mesothelioma": {
+   "prevention": [
+    "ウサギの中皮腫を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent mesothelioma in rabbits is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Adrenal Hyperplasia": {
+   "description": [
+    "副腎の肥大と機能亢進によりホルモン不均衡と関連する臨床徴候を引き起こします。",
+    "Enlargement and overactivity of the adrenal gland, causing a hormone imbalance and the signs that go with it."
+   ]
   }
  },
  "ferret": {
@@ -204,6 +1108,294 @@
    "prevention": [
     "ハンモックなど柔らかい寝床を用意し、乾いた布にこまめに替える。後肢の弱った個体や動けない個体は、体の向きを変えて肘と腰の皮膚を毎日見る。やせると骨が当たるため体重を保つ。",
     "Offer soft sleeping places such as hammocks and change the bedding often. For ferrets with weak hind legs or little movement, turn them and check elbows and hips daily. Maintain body weight, because bony points press harder in thin animals."
+   ]
+  },
+  "Lymphoma": {
+   "prevention": [
+    "フェレットのリンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。同じ家で複数が発症することがある。発症した個体がいる時は、同居の個体も健診を受ける。",
+    "No sure way to prevent lymphoma in ferrets is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Clusters in one household are reported. If one ferret is affected, have the others examined."
+   ]
+  },
+  "Adrenal Tumor (Adenoma / Adenocarcinoma)": {
+   "prevention": [
+    "フェレットの副腎腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。早い時期の避妊・去勢の手術との関わりが報告されている。手術の時期と、デスロレリンの埋め込み剤で代える方法を獣医師と相談する。長い時間の照明を避ける。",
+    "No sure way to prevent adrenal tumor in ferrets is known. See a vet early if you notice hair loss, increased drinking or weight change. Surgical neutering has been linked with this disease. Discuss with your vet the timing of surgery and the use of a deslorelin implant instead. Avoid long hours of artificial light."
+   ]
+  },
+  "Chordoma": {
+   "prevention": [
+    "フェレットの脊索腫を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent chordoma in ferrets is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Mast Cell Tumor (Cutaneous)": {
+   "prevention": [
+    "フェレットの肥満細胞腫を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent mast cell tumor in ferrets is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Skin Squamous Cell Carcinoma": {
+   "prevention": [
+    "フェレットの扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent skin squamous cell carcinoma in ferrets is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Sebaceous Gland Tumor": {
+   "prevention": [
+    "フェレットの皮脂腺腫瘍を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent sebaceous gland tumor in ferrets is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Basal Cell Tumor": {
+   "prevention": [
+    "フェレットの基底細胞腫を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent basal cell tumor in ferrets is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "フェレットの線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in ferrets is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Seizure Disorder (Epilepsy)": {
+   "prevention": [
+    "中年以降のけいれんは、インスリノーマによる低血糖が多い。絶食を長くせず、血糖値を測る。ジステンパーのワクチンを打ち、中毒になる物を片づける。",
+    "In middle-aged ferrets seizures are often due to low blood sugar from insulinoma. Avoid long fasting and measure glucose. Vaccinate against distemper and remove toxic items."
+   ]
+  },
+  "Hepatomegaly": {
+   "prevention": [
+    "長い絶食を避けて脂肪肝を防ぐ。食欲の低下が1日続いたら受診する。肝臓の腫れは腫瘍や感染の結果でもある。",
+    "Avoid long fasting, which leads to fatty liver, and see a vet if appetite is poor for a day. An enlarged liver can also result from cancer or infection."
+   ]
+  },
+  "Osteoma": {
+   "prevention": [
+    "フェレットの骨腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteoma in ferrets is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Insulinoma - Advanced": {
+   "prevention": [
+    "フェレットのインスリノーマ - 進行型を確実に防ぐ方法は知られていない。ふらつき、後ろ足の弱さ、よだれ、けいれんなどの変化に気づいたら早めに受診する。中年以降に多い。糖分の多いおやつを避け、3歳を過ぎたら定期的に血糖値を測る。食事で防げるかは確かめられていない。",
+    "No sure way to prevent insulinoma in ferrets is known. See a vet early if you notice wobbliness, weak hind legs, drooling or seizures. It is common from middle age. Avoid sugary treats and measure blood glucose regularly after three years of age. Whether diet prevents it is unproven."
+   ]
+  },
+  "Intestinal Lymphoma": {
+   "prevention": [
+    "フェレットの腸管リンパ腫を確実に防ぐ方法は知られていない。続く体重の減少、下痢、吐き気などの変化に気づいたら早めに受診する。慢性の腸炎と似るため、超音波と組織の検査で区別する。",
+    "No sure way to prevent intestinal lymphoma in ferrets is known. See a vet early if you notice continuing weight loss, diarrhoea or vomiting. Chronic enteritis looks similar, so ultrasound and biopsy are needed to tell them apart."
+   ]
+  },
+  "Multicentric Lymphoma": {
+   "prevention": [
+    "フェレットの多中心性リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。同じ家で複数が発症することがある。発症した個体がいる時は、同居の個体も健診を受ける。",
+    "No sure way to prevent multicentric lymphoma in ferrets is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Clusters in one household are reported. If one ferret is affected, have the others examined."
+   ]
+  },
+  "Mediastinal Lymphoma": {
+   "prevention": [
+    "フェレットの縦隔リンパ腫を確実に防ぐ方法は知られていない。息の速さ、咳、食べた物の吐き戻しなどの変化に気づいたら早めに受診する。胸のX線で早く見つけられる。興奮させずに受診する。",
+    "No sure way to prevent mediastinal lymphoma in ferrets is known. See a vet early if you notice fast breathing, cough or regurgitation. A chest radiograph can find it early. Keep the animal calm on the way to the clinic."
+   ]
+  },
+  "Cutaneous Lymphoma": {
+   "prevention": [
+    "フェレットの皮膚リンパ腫を確実に防ぐ方法は知られていない。長引くかゆみ、赤い斑、皮膚のしこりなどの変化に気づいたら早めに受診する。皮膚炎の治療で良くならない時は、早めに皮膚の組織を調べる。",
+    "No sure way to prevent cutaneous lymphoma in ferrets is known. See a vet early if you notice long-lasting itch, red patches or skin nodules. If treatment for dermatitis does not help, have a skin biopsy early."
+   ]
+  },
+  "Splenic Lymphoma": {
+   "prevention": [
+    "フェレットの脾臓リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。同じ家で複数が発症することがある。発症した個体がいる時は、同居の個体も健診を受ける。",
+    "No sure way to prevent splenic lymphoma in ferrets is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Clusters in one household are reported. If one ferret is affected, have the others examined."
+   ]
+  },
+  "Splenic Extramedullary Hematopoiesis": {
+   "prevention": [
+    "脾臓の腫れはフェレットに多く、大半は良性である。防ぐ方法は知られていない。健診で大きさを記録し、急に大きくなる時は針で調べる。",
+    "An enlarged spleen is common in ferrets and mostly benign. No prevention is known. Record its size at health visits and have it sampled if it grows quickly."
+   ]
+  },
+  "Colonic Polyps": {
+   "prevention": [
+    "フェレットの結腸ポリープを確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent colonic polyps in ferrets is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Biliary Cystadenoma": {
+   "prevention": [
+    "フェレットの胆管嚢胞腺腫を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent biliary cystadenoma in ferrets is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Adrenal Cortical Carcinoma": {
+   "prevention": [
+    "フェレットの副腎皮質癌を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。早い時期の避妊・去勢の手術との関わりが報告されている。手術の時期と、デスロレリンの埋め込み剤で代える方法を獣医師と相談する。長い時間の照明を避ける。",
+    "No sure way to prevent adrenal cortical carcinoma in ferrets is known. See a vet early if you notice hair loss, increased drinking or weight change. Surgical neutering has been linked with this disease. Discuss with your vet the timing of surgery and the use of a deslorelin implant instead. Avoid long hours of artificial light."
+   ]
+  },
+  "Islet Cell Carcinoma": {
+   "prevention": [
+    "フェレットの膵島細胞癌を確実に防ぐ方法は知られていない。ふらつき、後ろ足の弱さ、よだれ、けいれんなどの変化に気づいたら早めに受診する。中年以降に多い。糖分の多いおやつを避け、3歳を過ぎたら定期的に血糖値を測る。食事で防げるかは確かめられていない。",
+    "No sure way to prevent islet cell carcinoma in ferrets is known. See a vet early if you notice wobbliness, weak hind legs, drooling or seizures. It is common from middle age. Avoid sugary treats and measure blood glucose regularly after three years of age. Whether diet prevents it is unproven."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "フェレットの肝細胞癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in ferrets is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Renal Cell Carcinoma": {
+   "prevention": [
+    "フェレットの腎細胞癌を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal cell carcinoma in ferrets is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "Transitional Cell Carcinoma (Bladder)": {
+   "prevention": [
+    "フェレットの移行上皮癌を確実に防ぐ方法は知られていない。血の混じる尿、いきみ、何度もする排尿などの変化に気づいたら早めに受診する。抗菌薬で良くならない膀胱炎の症状は、超音波で調べる。",
+    "No sure way to prevent transitional cell carcinoma in ferrets is known. See a vet early if you notice blood in the urine, straining or frequent urination. When signs of cystitis do not respond to antibiotics, have an ultrasound examination."
+   ]
+  },
+  "Spinal Cord Compression": {
+   "prevention": [
+    "高い所からの落下と、ドアや家具に挟まれる事故を防ぐ。急な後ろ足の弱さは、低血糖との区別のため血糖値も測る。",
+    "Prevent falls and crushing by doors or furniture. For sudden hind-leg weakness, measure glucose as well to tell it from low blood sugar."
+   ]
+  },
+  "Osteoma (Skull)": {
+   "prevention": [
+    "フェレットの骨腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteoma in ferrets is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Jaw Osteoma": {
+   "prevention": [
+    "フェレットの顎骨腫を確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。口の中を定期的に見る。歯の治療の時は、しこりも調べてもらう。",
+    "No sure way to prevent jaw osteoma in ferrets is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Look inside the mouth regularly, and have any lump checked at dental visits."
+   ]
+  },
+  "Dermoid Cyst": {
+   "prevention": [
+    "フェレットの類皮嚢胞を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent dermoid cyst in ferrets is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Pancreatic Islet Cell Tumor": {
+   "prevention": [
+    "フェレットの膵島細胞腫瘍を確実に防ぐ方法は知られていない。ふらつき、後ろ足の弱さ、よだれ、けいれんなどの変化に気づいたら早めに受診する。中年以降に多い。糖分の多いおやつを避け、3歳を過ぎたら定期的に血糖値を測る。食事で防げるかは確かめられていない。",
+    "No sure way to prevent pancreatic islet cell tumor in ferrets is known. See a vet early if you notice wobbliness, weak hind legs, drooling or seizures. It is common from middle age. Avoid sugary treats and measure blood glucose regularly after three years of age. Whether diet prevents it is unproven."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "フェレットの骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteosarcoma in ferrets is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Ferret Adrenal Disease (FAD)": {
+   "prevention": [
+    "フェレット副腎疾患を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。早い時期の避妊・去勢の手術との関わりが報告されている。手術の時期と、デスロレリンの埋め込み剤で代える方法を獣医師と相談する。長い時間の照明を避ける。",
+    "No sure way to prevent adrenal disease in ferrets is known. See a vet early if you notice hair loss, increased drinking or weight change. Surgical neutering has been linked with this disease. Discuss with your vet the timing of surgery and the use of a deslorelin implant instead. Avoid long hours of artificial light."
+   ]
+  },
+  "Vaccine-Associated Fibrosarcoma": {
+   "prevention": [
+    "必要なワクチンだけを打ち、注射した場所を記録する。注射の後に残るしこりは、早めに組織を調べる。",
+    "Give only the vaccines the ferret needs and record the injection site. Have any lump that remains after an injection sampled early."
+   ]
+  },
+  "Gastric Helicobacter Ulceration": {
+   "prevention": [
+    "多くのフェレットが菌を持つため、ストレスが発症のきっかけになる。混み合いを避け、異物を飲み込ませず、消炎鎮痛薬は獣医師の指示なしに使わない。",
+    "Many ferrets carry the bacterium, and stress can trigger disease. Avoid crowding, prevent foreign-body ingestion and never give anti-inflammatory drugs without veterinary advice."
+   ]
+  },
+  "Pancreatic Adenocarcinoma": {
+   "prevention": [
+    "フェレットの膵腺癌を確実に防ぐ方法は知られていない。食欲の低下、吐き気、体重の減少、黄疸などの変化に気づいたら早めに受診する。症状は膵炎と似る。良くならない時は画像検査を受ける。",
+    "No sure way to prevent pancreatic adenocarcinoma in ferrets is known. See a vet early if you notice poor appetite, vomiting, weight loss or jaundice. The signs resemble pancreatitis; have imaging if they do not improve."
+   ]
+  },
+  "Gastric Adenocarcinoma": {
+   "prevention": [
+    "フェレットの胃腺癌を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent gastric adenocarcinoma in ferrets is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Peritonitis": {
+   "prevention": [
+    "ゴムやスポンジなど飲み込みやすい物を片づける。異物や胃潰瘍で腸に穴が開くことが原因になる。吐き気や黒い便があれば早く受診する。",
+    "Remove rubber, foam and other items that are easily swallowed. A bowel perforated by a foreign body or ulcer is a cause. See a vet early for vomiting or black stool."
+   ]
+  },
+  "Pulmonary Neoplasia": {
+   "prevention": [
+    "フェレットの肺腫瘍を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary neoplasia in ferrets is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Hepatocellular Adenoma": {
+   "prevention": [
+    "フェレットの肝細胞腺腫を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular adenoma in ferrets is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Adrenal Alopecia": {
+   "description": [
+    "副腎ホルモン過剰による左右対称の脱毛で、副腎疾患の代表的症状です。",
+    "Symmetrical hair loss caused by excess adrenal hormones; a typical sign of adrenal disease."
+   ]
+  },
+  "Adrenal Cyst": {
+   "description": [
+    "副腎の非腫瘍性嚢胞性腫大で、過剰なホルモン産生を引き起こします。",
+    "A non-neoplastic, cystic enlargement of the adrenal gland, which can be accompanied by excess hormone production."
+   ]
+  },
+  "Adrenal Disease - Left Gland": {
+   "description": [
+    "左副腎の副腎皮質疾患で、右側疾患より外科的副腎摘出が容易です。",
+    "Adrenocortical disease of the left gland. Surgical removal is easier than on the right side."
+   ]
+  },
+  "Adrenal Disease - Right Gland": {
+   "description": [
+    "右副腎疾患は大静脈に近いため外科的に困難です。内科的管理が好まれることが多いです。",
+    "Disease of the right adrenal gland. Surgery is difficult because the gland lies close to the vena cava, so medical management is often preferred."
+   ]
+  },
+  "Bilateral Adrenal Disease": {
+   "description": [
+    "両側の副腎に同時に影響する疾患で、内科的・外科的アプローチの組み合わせが必要です。",
+    "Disease of both adrenal glands at the same time. A combination of medical and surgical treatment is needed."
+   ]
+  },
+  "Adrenal Disease - GnRH Agonist Response": {
+   "description": [
+    "副腎疾患に対するデスロレリンインプラント療法への反応モニタリング。1-3ヶ月以内の発毛が期待されます。",
+    "Monitoring the response of adrenal disease to a deslorelin implant. Hair regrowth is expected within 1-3 months."
+   ]
+  },
+  "Prostatic Cysts (Adrenal-related)": {
+   "description": [
+    "副腎から出る性ホルモンの過剰により、雄の前立腺に嚢胞ができる病態。尿道を押して、排尿困難や尿道閉塞を起こすことがある。",
+    "Cysts in the prostatic tissue of male ferrets caused by excess sex hormones from the adrenal gland. They can press on the urethra and cause straining or urinary obstruction."
+   ]
+  },
+  "Vulvar Swelling (Adrenal-related)": {
+   "description": [
+    "副腎から出る性ホルモンの過剰により、避妊済みの雌の外陰部が腫れる病態。卵巣の取り残しとの区別が要る。",
+    "Swelling of the vulva in spayed female ferrets caused by excess sex hormones from the adrenal gland. It must be told apart from an ovarian remnant."
+   ]
+  },
+  "Prostatic Disease (Adrenal-related)": {
+   "description": [
+    "副腎から出る性ホルモンの過剰により、雄の前立腺が腫れる病態。排尿困難や尿道閉塞を起こすことがあり、尿が出ない時は救急となる。",
+    "Enlargement of the prostate in male ferrets caused by excess sex hormones from the adrenal gland. It can cause straining or urinary obstruction; a ferret that cannot pass urine is an emergency."
    ]
   }
  },
@@ -263,6 +1455,210 @@
     "確立した予防法はない。ハムスター用の配合飼料を主食にし、カルシウムやビタミンDの補助食品を足さない。太らせず、水を飲む量と尿の変化を見て腎臓病を早く見つける。",
     "No preventive measure is established. Feed a complete hamster diet without added calcium or vitamin D, avoid obesity and watch water intake and urine so that kidney disease is found early."
    ]
+  },
+  "Lymphoma": {
+   "prevention": [
+    "ハムスターのリンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。若い群れで続く時は、ハムスターポリオーマウイルスを疑う。新しい個体を隔離し、発症した群れで繁殖しない。",
+    "No sure way to prevent lymphoma in hamsters is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. When young animals in a group are affected, suspect hamster polyomavirus. Quarantine new arrivals and do not breed from an affected group."
+   ]
+  },
+  "Skin Tumor (General)": {
+   "prevention": [
+    "ハムスターの皮膚腫瘍を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent skin tumor in hamsters is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Adrenal Tumor": {
+   "prevention": [
+    "ハムスターの副腎腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal tumor in hamsters is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Intestinal Tumor": {
+   "prevention": [
+    "ハムスターの腸管腫瘍を確実に防ぐ方法は知られていない。便の減少、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent intestinal tumor in hamsters is known. See a vet early if you notice fewer droppings, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Scent Gland Tumor": {
+   "prevention": [
+    "ハムスターの臭腺腫瘍を確実に防ぐ方法は知られていない。臭腺の片側の腫れ、出血、かさぶたなどの変化に気づいたら早めに受診する。ふだんの臭腺の形を覚え、大きさや色が変わったら受診する。",
+    "No sure way to prevent scent gland tumor in hamsters is known. See a vet early if you notice one-sided swelling, bleeding or crusts at the scent gland. Know how the scent gland normally looks and see a vet if its size or colour changes."
+   ]
+  },
+  "Melanoma": {
+   "prevention": [
+    "ハムスターのメラノーマを確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。色のないものもあるため、治らないしこりは色にかかわらず調べる。",
+    "No sure way to prevent melanoma in hamsters is known. See a vet early if you notice a dark lump, a colour change or bleeding. Some have no pigment, so have any persistent lump examined whatever its colour."
+   ]
+  },
+  "Splenomegaly": {
+   "prevention": [
+    "脾臓の腫れは、感染、アミロイドの沈着、腫瘍の結果として起こる。ケージを清潔に保ち、混み合いを避ける。",
+    "An enlarged spleen results from infection, amyloid deposits or cancer. Keep the cage clean and avoid crowding."
+   ]
+  },
+  "Nasal Tumor": {
+   "prevention": [
+    "ハムスターの鼻腔腫瘍を確実に防ぐ方法は知られていない。片側の鼻水、鼻血、顔の変形などの変化に気づいたら早めに受診する。片側だけ続く鼻の症状は、早めに画像検査で調べる。",
+    "No sure way to prevent nasal tumor in hamsters is known. See a vet early if you notice discharge from one nostril, nosebleeds or a change in face shape. One-sided nasal signs that persist need early imaging."
+   ]
+  },
+  "Cheek Pouch Tumor": {
+   "prevention": [
+    "ハムスターの頬袋腫瘍を確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。口の中を定期的に見る。歯の治療の時は、しこりも調べてもらう。",
+    "No sure way to prevent cheek pouch tumor in hamsters is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Look inside the mouth regularly, and have any lump checked at dental visits."
+   ]
+  },
+  "Hepatic Tumor": {
+   "prevention": [
+    "ハムスターの肝臓腫瘍を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatic tumor in hamsters is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Squamous Cell Carcinoma": {
+   "prevention": [
+    "ハムスターの扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent squamous cell carcinoma in hamsters is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "ハムスターの線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in hamsters is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "ハムスターの骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteosarcoma in hamsters is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Pituitary Tumor": {
+   "prevention": [
+    "ハムスターの下垂体腫瘍を確実に防ぐ方法は知られていない。水を多く飲む、毛が抜ける、目が見えにくい、行動の変化などの変化に気づいたら早めに受診する。ホルモンの病気と脳の症状の両方から疑う。画像検査で確かめる。",
+    "No sure way to prevent pituitary tumor in hamsters is known. See a vet early if you notice increased drinking, hair loss, poor vision or changed behaviour. Suspect it from either hormonal or brain signs, and confirm by imaging."
+   ]
+  },
+  "Thyroid Carcinoma": {
+   "prevention": [
+    "ハムスターの甲状腺癌を確実に防ぐ方法は知られていない。首の前のしこり、声の変化、体重の変化などの変化に気づいたら早めに受診する。首の前側を定期的に触り、しこりは小さいうちに調べる。",
+    "No sure way to prevent thyroid carcinoma in hamsters is known. See a vet early if you notice a lump at the front of the neck, a changed voice or weight change. Feel the front of the neck regularly and have any lump examined while it is small."
+   ]
+  },
+  "Mast Cell Tumor": {
+   "prevention": [
+    "ハムスターの肥満細胞腫を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent mast cell tumor in hamsters is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Basal Cell Tumor": {
+   "prevention": [
+    "ハムスターの基底細胞腫を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent basal cell tumor in hamsters is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Harderian Gland Tumor": {
+   "prevention": [
+    "ハムスターのハーダー腺腫瘍を確実に防ぐ方法は知られていない。目の色の変化、しこり、目の突出、涙や目やになどの変化に気づいたら早めに受診する。目の色や形の変化は写真に残し、大きくなる前に受診する。",
+    "No sure way to prevent harderian gland tumor in hamsters is known. See a vet early if you notice a change in eye colour, a lump, a bulging eye or discharge. Photograph any change in colour or shape and see a vet before it grows."
+   ]
+  },
+  "Ear Canal Tumor": {
+   "prevention": [
+    "ハムスターの耳道腫瘍を確実に防ぐ方法は知られていない。片側だけの耳のにおい、耳だれ、出血などの変化に気づいたら早めに受診する。片側だけ治らない外耳炎は、奥のしこりを調べる。",
+    "No sure way to prevent ear canal tumor in hamsters is known. See a vet early if you notice smell, discharge or bleeding from one ear. If otitis persists in one ear, look for a growth deeper in the canal."
+   ]
+  },
+  "Flank Gland Tumor": {
+   "prevention": [
+    "ハムスターの側腹腺腫瘍を確実に防ぐ方法は知られていない。臭腺の片側の腫れ、出血、かさぶたなどの変化に気づいたら早めに受診する。ふだんの臭腺の形を覚え、大きさや色が変わったら受診する。",
+    "No sure way to prevent flank gland tumor in hamsters is known. See a vet early if you notice one-sided swelling, bleeding or crusts at the scent gland. Know how the scent gland normally looks and see a vet if its size or colour changes."
+   ]
+  },
+  "Pulmonary Neoplasia": {
+   "prevention": [
+    "ハムスターの肺腫瘍を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary neoplasia in hamsters is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Thyroid Tumor": {
+   "prevention": [
+    "ハムスターの甲状腺腫瘍を確実に防ぐ方法は知られていない。首の前のしこり、声の変化、体重の変化などの変化に気づいたら早めに受診する。首の前側を定期的に触り、しこりは小さいうちに調べる。",
+    "No sure way to prevent thyroid tumor in hamsters is known. See a vet early if you notice a lump at the front of the neck, a changed voice or weight change. Feel the front of the neck regularly and have any lump examined while it is small."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "ハムスターの肝細胞癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in hamsters is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Renal Carcinoma": {
+   "prevention": [
+    "ハムスターの腎癌を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal carcinoma in hamsters is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "T-Cell Lymphoma": {
+   "prevention": [
+    "ハムスターのT細胞リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。若い群れで続く時は、ハムスターポリオーマウイルスを疑う。新しい個体を隔離し、発症した群れで繁殖しない。",
+    "No sure way to prevent t-cell lymphoma in hamsters is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. When young animals in a group are affected, suspect hamster polyomavirus. Quarantine new arrivals and do not breed from an affected group."
+   ]
+  },
+  "Hemangiosarcoma": {
+   "prevention": [
+    "ハムスターの血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、赤黒いしこりなどの変化に気づいたら早めに受診する。血管の腫瘍は急に出血する。倒れた後に回復しても、その日のうちに受診する。",
+    "No sure way to prevent hemangiosarcoma in hamsters is known. See a vet early if you notice sudden weakness, pale gums or a dark red lump. This vascular tumour can bleed suddenly. Even if the animal recovers after collapse, see a vet the same day."
+   ]
+  },
+  "Plasmacytoma": {
+   "prevention": [
+    "ハムスターの形質細胞腫を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent plasmacytoma in hamsters is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
+   ]
+  },
+  "Anal Prolapse": {
+   "prevention": [
+    "下痢といきみが原因になる。生の野菜を急に増やさず、ケージを清潔に保つ。直腸や腸が出た時は、乾かさずにすぐ受診する。",
+    "Diarrhoea and straining are the causes. Do not increase fresh vegetables suddenly and keep the cage clean. If tissue protrudes, keep it moist and see a vet at once."
+   ]
+  },
+  "Pancreatic Tumor": {
+   "prevention": [
+    "ハムスターの膵臓腫瘍を確実に防ぐ方法は知られていない。食欲の低下、便の減少、体重の減少、黄疸などの変化に気づいたら早めに受診する。症状は膵炎と似る。良くならない時は画像検査を受ける。",
+    "No sure way to prevent pancreatic tumor in hamsters is known. See a vet early if you notice poor appetite, fewer droppings, weight loss or jaundice. The signs resemble pancreatitis; have imaging if they do not improve."
+   ]
+  },
+  "Cloacal Prolapse": {
+   "prevention": [
+    "下痢、便秘、出産でのいきみが原因になる。新鮮な水と適切な餌を保ち、下痢は早く治す。組織が出た時は、乾かさずにすぐ受診する。",
+    "Straining from diarrhoea, constipation or birth is the cause. Provide fresh water and suitable food, and treat diarrhoea early. If tissue protrudes, keep it moist and see a vet at once."
+   ]
+  },
+  "Adrenal Hyperplasia": {
+   "prevention": [
+    "ハムスターの副腎過形成を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal hyperplasia in hamsters is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Glomerulonephritis": {
+   "prevention": [
+    "高齢のハムスターに多く、確実に防ぐ方法は知られていない。蛋白質の多すぎる餌を避け、新鮮な水を切らさない。慢性の感染は早く治す。",
+    "It is common in old hamsters and no sure prevention is known. Avoid excess protein, keep fresh water available and treat chronic infection early."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "ハムスターの白血病を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent leukemia in hamsters is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
+   ]
+  },
+  "Atrial Thrombosis": {
+   "pathophysiology": [
+    "高齢のハムスターに多く、左心房に血の塊ができる。心臓のアミロイドの沈着や心筋の傷みで左心房が広がり、血がよどむ。血を固める働きが高まり、固まりを溶かす働きが下がる。塊が大きくなると左心室へ入る血液が減り、息の速さや皮膚の青さが出る。塊の一部が飛ぶと、ほかの臓器の血管が詰まる。雌で早く起こりやすく、性ホルモンとの関わりが報告されている。",
+    "It is common in old hamsters, with a clot forming in the left atrium. Amyloid deposits or damage to the heart muscle enlarge the atrium and blood stagnates. Clotting increases while the ability to dissolve clots falls. A growing clot reduces filling of the left ventricle and causes fast breathing and bluish skin. Fragments can lodge in vessels of other organs. It tends to occur earlier in females, and a link with sex hormones is reported."
+   ]
   }
  },
  "guinea_pig": {
@@ -313,6 +1709,168 @@
     "チモシーなどの牧草とモルモット用ペレットを与え、ビタミンCだけを補う。ビタミンDやカルシウムを含む総合ビタミン剤は使わない。成長後はアルファルファを控え、高齢になったら腎臓を調べる。",
     "Feed timothy or similar hay and guinea pig pellets, and supplement vitamin C alone, not multivitamins with vitamin D or calcium. Limit alfalfa after growth and check kidney function in old age."
    ]
+  },
+  "Sebaceous Cyst": {
+   "prevention": [
+    "モルモットの皮脂嚢胞を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent sebaceous cyst in guinea pigs is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Lymphoma": {
+   "prevention": [
+    "モルモットのリンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent lymphoma in guinea pigs is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Trichofolliculoma": {
+   "prevention": [
+    "モルモットの毛包腫を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent trichofolliculoma in guinea pigs is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "モルモットの脂肪腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。適正な体重を保つ。脂肪腫と決めつけず、しこりは細い針の検査で確かめる。",
+    "No sure way to prevent lipoma in guinea pigs is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. Keep a healthy weight. Do not assume a lump is a lipoma; confirm it with a fine-needle sample."
+   ]
+  },
+  "Skin Squamous Cell Carcinoma": {
+   "prevention": [
+    "モルモットの皮膚扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent skin squamous cell carcinoma in guinea pigs is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Pulmonary Adenoma": {
+   "prevention": [
+    "モルモットの肺腺腫を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary adenoma in guinea pigs is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "モルモットの白血病を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent leukemia in guinea pigs is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
+   ]
+  },
+  "Trichofolliculoma (Basal Cell Tumor)": {
+   "prevention": [
+    "モルモットの毛包腫を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent trichofolliculoma in guinea pigs is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "モルモットの線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in guinea pigs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Lung Adenocarcinoma": {
+   "prevention": [
+    "モルモットの肺腺癌を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent lung adenocarcinoma in guinea pigs is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "モルモットの骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteosarcoma in guinea pigs is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Pancreatic Islet Cell Tumor": {
+   "prevention": [
+    "モルモットの膵島細胞腫瘍を確実に防ぐ方法は知られていない。ふらつき、後ろ足の弱さ、よだれ、けいれんなどの変化に気づいたら早めに受診する。低血糖の症状である。絶食を長くせず、疑う時は血糖値を測る。",
+    "No sure way to prevent pancreatic islet cell tumor in guinea pigs is known. See a vet early if you notice wobbliness, weak hind legs, drooling or seizures. These are signs of low blood sugar. Avoid long fasting and have blood glucose measured when it is suspected."
+   ]
+  },
+  "Abdominal Mass (Neoplasia)": {
+   "prevention": [
+    "モルモットの腹腔内腫瘤を確実に防ぐ方法は知られていない。腹部の膨らみ、しこり、体重の減少などの変化に気づいたら早めに受診する。体重を定期的に量り、腹が張る時は画像検査を受ける。",
+    "No sure way to prevent abdominal mass in guinea pigs is known. See a vet early if you notice a swollen abdomen, a mass or weight loss. Weigh regularly and have imaging if the abdomen becomes enlarged."
+   ]
+  },
+  "Gastric Dilation Volvulus": {
+   "prevention": [
+    "牧草をいつでも食べられるようにし、急に餌を変えない。原因は十分に分かっていない。腹が急に張る時は、緊急で受診する。",
+    "Keep hay available at all times and avoid sudden diet changes. The cause is poorly understood. A suddenly swollen abdomen is an emergency."
+   ]
+  },
+  "Intestinal Adenocarcinoma": {
+   "prevention": [
+    "モルモットの腸腺癌を確実に防ぐ方法は知られていない。便の減少、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent intestinal adenocarcinoma in guinea pigs is known. See a vet early if you notice fewer droppings, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Peritonitis": {
+   "prevention": [
+    "腸や子宮、膀胱の病気から広がる。妊娠の異常といきみを早く診てもらう。注射や手術は清潔に行う。",
+    "It spreads from disease of the bowel, uterus or bladder. Have pregnancy problems and straining examined early, and keep injections and surgery sterile."
+   ]
+  },
+  "Lung Tumor": {
+   "prevention": [
+    "モルモットの肺腫瘍を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent lung tumor in guinea pigs is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Squamous Cell Carcinoma": {
+   "prevention": [
+    "モルモットの扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent squamous cell carcinoma in guinea pigs is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "モルモットの肝細胞癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in guinea pigs is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Renal Carcinoma": {
+   "prevention": [
+    "モルモットの腎癌を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal carcinoma in guinea pigs is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "Hemangiosarcoma": {
+   "prevention": [
+    "モルモットの血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、赤黒いしこりなどの変化に気づいたら早めに受診する。血管の腫瘍は急に出血する。倒れた後に回復しても、その日のうちに受診する。",
+    "No sure way to prevent hemangiosarcoma in guinea pigs is known. See a vet early if you notice sudden weakness, pale gums or a dark red lump. This vascular tumour can bleed suddenly. Even if the animal recovers after collapse, see a vet the same day."
+   ]
+  },
+  "Trichoepithelioma": {
+   "prevention": [
+    "モルモットの毛包上皮腫を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent trichoepithelioma in guinea pigs is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Melanoma": {
+   "prevention": [
+    "モルモットのメラノーマを確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。色のないものもあるため、治らないしこりは色にかかわらず調べる。",
+    "No sure way to prevent melanoma in guinea pigs is known. See a vet early if you notice a dark lump, a colour change or bleeding. Some have no pigment, so have any persistent lump examined whatever its colour."
+   ]
+  },
+  "Thyroid Tumor": {
+   "prevention": [
+    "モルモットの甲状腺腫瘍を確実に防ぐ方法は知られていない。首の前のしこり、声の変化、体重の変化などの変化に気づいたら早めに受診する。首の前側を定期的に触り、しこりは小さいうちに調べる。",
+    "No sure way to prevent thyroid tumor in guinea pigs is known. See a vet early if you notice a lump at the front of the neck, a changed voice or weight change. Feel the front of the neck regularly and have any lump examined while it is small."
+   ]
+  },
+  "Adrenal Tumor": {
+   "prevention": [
+    "モルモットの副腎腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal tumor in guinea pigs is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Ascites": {
+   "prevention": [
+    "腹水は心臓、肝臓、卵巣嚢腫、腫瘍などの結果である。体重を週に1回量り、腹が張る時は超音波で調べる。",
+    "Abdominal fluid results from disease of the heart or liver or from cancer, and ovarian cysts look similar. Weigh weekly and have an ultrasound if the abdomen swells."
+   ]
+  },
+  "Adrenal Disease": {
+   "description": [
+    "副腎の機能障害によるホルモンバランスの乱れです。",
+    "A hormone imbalance caused by a disorder of the adrenal gland."
+   ]
   }
  },
  "chinchilla": {
@@ -355,6 +1913,96 @@
     "胸部と腹部のX線で、大動脈の壁に沿う線状の石灰化を確かめる。血液検査でカルシウム、リン、腎臓の値を測り、腎臓病がないかを調べる。心エコーで弁と大動脈の根元、心臓の働きを見る。チンチラでの頻度と、危険を判断する数値の境目は確立していない。",
     "Look for linear calcification along the aortic wall on thoracic and abdominal radiographs. Measure calcium, phosphorus and kidney values to detect kidney disease, and use echocardiography to assess the valves, aortic root and heart function. Neither the frequency in chinchillas nor a numerical risk cut-off is established."
    ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "チンチラの脂肪腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。適正な体重を保つ。脂肪腫と決めつけず、しこりは細い針の検査で確かめる。",
+    "No sure way to prevent lipoma in chinchillas is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. Keep a healthy weight. Do not assume a lump is a lipoma; confirm it with a fine-needle sample."
+   ]
+  },
+  "Lymphoma": {
+   "prevention": [
+    "チンチラのリンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent lymphoma in chinchillas is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Squamous Cell Carcinoma": {
+   "prevention": [
+    "チンチラの扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent squamous cell carcinoma in chinchillas is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "チンチラの線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in chinchillas is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "チンチラの肝細胞癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in chinchillas is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Pulmonary Adenocarcinoma": {
+   "prevention": [
+    "チンチラの肺腺癌を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary adenocarcinoma in chinchillas is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Adrenal Tumor": {
+   "prevention": [
+    "チンチラの副腎腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal tumor in chinchillas is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Pulmonary Neoplasia": {
+   "prevention": [
+    "チンチラの肺腫瘍を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary neoplasia in chinchillas is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "チンチラの骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteosarcoma in chinchillas is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "チンチラの白血病を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent leukemia in chinchillas is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
+   ]
+  },
+  "Hemangiosarcoma": {
+   "prevention": [
+    "チンチラの血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、赤黒いしこりなどの変化に気づいたら早めに受診する。血管の腫瘍は急に出血する。倒れた後に回復しても、その日のうちに受診する。",
+    "No sure way to prevent hemangiosarcoma in chinchillas is known. See a vet early if you notice sudden weakness, pale gums or a dark red lump. This vascular tumour can bleed suddenly. Even if the animal recovers after collapse, see a vet the same day."
+   ]
+  },
+  "Renal Carcinoma": {
+   "prevention": [
+    "チンチラの腎癌を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal carcinoma in chinchillas is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "Glomerulonephritis": {
+   "prevention": [
+    "防ぐ方法は十分に分かっていない。慢性の感染を早く治し、新鮮な水と牧草を切らさない。水を多く飲む時は尿と血液を調べる。",
+    "Prevention is poorly understood. Treat chronic infection early and keep fresh water and hay available. Test urine and blood if drinking increases."
+   ]
+  },
+  "Melanoma": {
+   "prevention": [
+    "チンチラのメラノーマを確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。色のないものもあるため、治らないしこりは色にかかわらず調べる。",
+    "No sure way to prevent melanoma in chinchillas is known. See a vet early if you notice a dark lump, a colour change or bleeding. Some have no pigment, so have any persistent lump examined whatever its colour."
+   ]
+  },
+  "Adrenal Hyperplasia": {
+   "description": [
+    "副腎の肥大によるコルチゾール過剰とクッシング様症状です。",
+    "Excess cortisol from an enlarged adrenal gland, with signs like those of Cushing's syndrome."
+   ]
   }
  },
  "hedgehog": {
@@ -374,6 +2022,196 @@
    "prevention": [
     "柔らかく吸水性のある床材を乾いた状態に保つ。回し車は平らな面の物を使い、毎日洗う。糸くずやほつれた布は足に絡むため入れない。爪を切り、太らせない。",
     "Keep soft, absorbent bedding dry. Use a solid-surface wheel and wash it daily. Keep out loose threads and frayed fabric, which can wrap around toes. Trim nails and prevent obesity."
+   ]
+  },
+  "Cutaneous Squamous Cell Carcinoma": {
+   "prevention": [
+    "ハリネズミの皮膚扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent cutaneous squamous cell carcinoma in hedgehogs is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Oral Squamous Cell Carcinoma": {
+   "prevention": [
+    "ハリネズミの口腔扁平上皮癌を確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。口の中を定期的に見る。歯の治療の時は、しこりも調べてもらう。",
+    "No sure way to prevent oral squamous cell carcinoma in hedgehogs is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Look inside the mouth regularly, and have any lump checked at dental visits."
+   ]
+  },
+  "Lymphoma": {
+   "prevention": [
+    "ハリネズミのリンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent lymphoma in hedgehogs is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "ハリネズミの線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in hedgehogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Mast Cell Tumor": {
+   "prevention": [
+    "ハリネズミの肥満細胞腫を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent mast cell tumor in hedgehogs is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Hemangiosarcoma": {
+   "prevention": [
+    "ハリネズミの血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、赤黒いしこりなどの変化に気づいたら早めに受診する。血管の腫瘍は急に出血する。倒れた後に回復しても、その日のうちに受診する。",
+    "No sure way to prevent hemangiosarcoma in hedgehogs is known. See a vet early if you notice sudden weakness, pale gums or a dark red lump. This vascular tumour can bleed suddenly. Even if the animal recovers after collapse, see a vet the same day."
+   ]
+  },
+  "Sebaceous Gland Adenoma": {
+   "prevention": [
+    "ハリネズミの皮脂腺腫を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent sebaceous gland adenoma in hedgehogs is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Brain Tumor": {
+   "prevention": [
+    "ハリネズミの脳腫瘍を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent brain tumor in hedgehogs is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Intestinal Adenocarcinoma": {
+   "prevention": [
+    "ハリネズミの腸腺癌を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent intestinal adenocarcinoma in hedgehogs is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "ハリネズミの肝細胞癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in hedgehogs is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Adrenal Disease": {
+   "prevention": [
+    "ハリネズミの副腎疾患を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal disease in hedgehogs is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ],
+   "description": [
+    "副腎機能障害によるホルモン異常で、腫瘍性または過形成性のことがあります。",
+    "Abnormal hormone levels caused by a disorder of the adrenal gland, which may be a tumour or hyperplasia."
+   ]
+  },
+  "Squamous Cell Carcinoma (Oral) - Advanced": {
+   "prevention": [
+    "ハリネズミの扁平上皮癌を確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。口の中を定期的に見る。歯の治療の時は、しこりも調べてもらう。",
+    "No sure way to prevent squamous cell carcinoma in hedgehogs is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Look inside the mouth regularly, and have any lump checked at dental visits."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "ハリネズミの骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteosarcoma in hedgehogs is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Cutaneous Mast Cell Tumor": {
+   "prevention": [
+    "ハリネズミの皮膚肥満細胞腫を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent cutaneous mast cell tumor in hedgehogs is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Intestinal Leiomyosarcoma": {
+   "prevention": [
+    "ハリネズミの腸管平滑筋肉腫を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent intestinal leiomyosarcoma in hedgehogs is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Splenic Hemangiosarcoma": {
+   "prevention": [
+    "ハリネズミの脾臓血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、腹部の膨らみなどの変化に気づいたら早めに受診する。腹の中の出血は急に起こる。高齢では腹部の超音波検査を相談する。",
+    "No sure way to prevent splenic hemangiosarcoma in hedgehogs is known. See a vet early if you notice sudden weakness, pale gums or a swollen abdomen. Bleeding inside the abdomen can be sudden. Discuss abdominal ultrasound screening for older animals."
+   ]
+  },
+  "Hepatic Hemangiosarcoma": {
+   "prevention": [
+    "ハリネズミの肝臓血管肉腫を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatic hemangiosarcoma in hedgehogs is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Pituitary Adenoma": {
+   "prevention": [
+    "ハリネズミの下垂体腺腫を確実に防ぐ方法は知られていない。水を多く飲む、毛が抜ける、目が見えにくい、行動の変化などの変化に気づいたら早めに受診する。ホルモンの病気と脳の症状の両方から疑う。画像検査で確かめる。",
+    "No sure way to prevent pituitary adenoma in hedgehogs is known. See a vet early if you notice increased drinking, hair loss, poor vision or changed behaviour. Suspect it from either hormonal or brain signs, and confirm by imaging."
+   ]
+  },
+  "Hepatic Neoplasia (General)": {
+   "prevention": [
+    "ハリネズミの肝臓腫瘍を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatic neoplasia in hedgehogs is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Adrenal Cortical Tumor": {
+   "prevention": [
+    "ハリネズミの副腎皮質腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal cortical tumor in hedgehogs is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Histiocytic Sarcoma": {
+   "prevention": [
+    "ハリネズミの組織球性肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent histiocytic sarcoma in hedgehogs is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Adrenal Tumor": {
+   "prevention": [
+    "ハリネズミの副腎腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal tumor in hedgehogs is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Renal Carcinoma": {
+   "prevention": [
+    "ハリネズミの腎癌を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal carcinoma in hedgehogs is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "Lung Carcinoma": {
+   "prevention": [
+    "ハリネズミの肺癌を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent lung carcinoma in hedgehogs is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Oral Fibrosarcoma": {
+   "prevention": [
+    "ハリネズミの口腔線維肉腫を確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。口の中を定期的に見る。歯の治療の時は、しこりも調べてもらう。",
+    "No sure way to prevent oral fibrosarcoma in hedgehogs is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Look inside the mouth regularly, and have any lump checked at dental visits."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "ハリネズミの白血病を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent leukemia in hedgehogs is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
+   ]
+  },
+  "Squamous Cell Carcinoma (Skin)": {
+   "prevention": [
+    "ハリネズミの扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent squamous cell carcinoma in hedgehogs is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "ハリネズミの脂肪腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。適正な体重を保つ。脂肪腫と決めつけず、しこりは細い針の検査で確かめる。",
+    "No sure way to prevent lipoma in hedgehogs is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. Keep a healthy weight. Do not assume a lump is a lipoma; confirm it with a fine-needle sample."
+   ]
+  },
+  "Melanoma": {
+   "prevention": [
+    "ハリネズミのメラノーマを確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。色のないものもあるため、治らないしこりは色にかかわらず調べる。",
+    "No sure way to prevent melanoma in hedgehogs is known. See a vet early if you notice a dark lump, a colour change or bleeding. Some have no pigment, so have any persistent lump examined whatever its colour."
+   ]
+  },
+  "Gastric Dilation": {
+   "prevention": [
+    "一度に多く食べさせず、食事の時間を決める。急に餌を変えない。腹が張って息が苦しい時は、緊急で受診する。",
+    "Avoid large single meals, feed at set times and do not change food suddenly. A bloated abdomen with laboured breathing is an emergency."
+   ]
+  },
+  "Pulmonary Neoplasia": {
+   "prevention": [
+    "ハリネズミの肺腫瘍を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary neoplasia in hedgehogs is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
    ]
   }
  },
@@ -455,6 +2293,126 @@
     "止まり木は太さの違う天然の枝にし、同じ所に体重がかからないようにする。金網だけの床を避け、尿で濡れた枝と棚を洗う。爪が伸びすぎて引っかからないよう整える。",
     "Offer natural branches of different widths so that weight is not always on the same spot. Avoid bare wire floors, wash urine-soiled perches and shelves and keep the nails from overgrowing and catching."
    ]
+  },
+  "Lymphoma": {
+   "prevention": [
+    "フクロモモンガのリンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent lymphoma in sugar gliders is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Skin Tumor": {
+   "prevention": [
+    "フクロモモンガの皮膚腫瘍を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent skin tumor in sugar gliders is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Abdominal Neoplasia": {
+   "prevention": [
+    "フクロモモンガの腹腔内腫瘍を確実に防ぐ方法は知られていない。腹部の膨らみ、しこり、体重の減少などの変化に気づいたら早めに受診する。体重を定期的に量り、腹が張る時は画像検査を受ける。",
+    "No sure way to prevent abdominal neoplasia in sugar gliders is known. See a vet early if you notice a swollen abdomen, a mass or weight loss. Weigh regularly and have imaging if the abdomen becomes enlarged."
+   ]
+  },
+  "Cloacal Neoplasia": {
+   "prevention": [
+    "フクロモモンガのクロアカ腫瘍を確実に防ぐ方法は知られていない。臭腺の片側の腫れ、出血、かさぶたなどの変化に気づいたら早めに受診する。ふだんの臭腺の形を覚え、大きさや色が変わったら受診する。",
+    "No sure way to prevent cloacal neoplasia in sugar gliders is known. See a vet early if you notice one-sided swelling, bleeding or crusts at the scent gland. Know how the scent gland normally looks and see a vet if its size or colour changes."
+   ]
+  },
+  "Scent Gland Tumor": {
+   "prevention": [
+    "フクロモモンガの臭腺腫瘍を確実に防ぐ方法は知られていない。臭腺の片側の腫れ、出血、かさぶたなどの変化に気づいたら早めに受診する。ふだんの臭腺の形を覚え、大きさや色が変わったら受診する。",
+    "No sure way to prevent scent gland tumor in sugar gliders is known. See a vet early if you notice one-sided swelling, bleeding or crusts at the scent gland. Know how the scent gland normally looks and see a vet if its size or colour changes."
+   ]
+  },
+  "Hepatic Neoplasia": {
+   "prevention": [
+    "フクロモモンガの肝臓腫瘍を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatic neoplasia in sugar gliders is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Splenic Lymphoma": {
+   "prevention": [
+    "フクロモモンガの脾臓リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent splenic lymphoma in sugar gliders is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Renal Neoplasia": {
+   "prevention": [
+    "フクロモモンガの腎臓腫瘍を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal neoplasia in sugar gliders is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "フクロモモンガの線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in sugar gliders is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Squamous Cell Carcinoma": {
+   "prevention": [
+    "フクロモモンガの扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent squamous cell carcinoma in sugar gliders is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "フクロモモンガの骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteosarcoma in sugar gliders is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Chronic Wasting (Geriatric)": {
+   "prevention": [
+    "蛋白質とカルシウムの足りた食事を続け、週に1回体重を量る。高齢では歯、腎臓、腫瘍を調べる健診を増やす。仲間と暮らさせる。",
+    "Feed a diet adequate in protein and calcium and weigh weekly. In old age have more frequent checks for dental, kidney and cancerous disease. Keep them with companions."
+   ]
+  },
+  "Lipoma": {
+   "prevention": [
+    "フクロモモンガの脂肪腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。適正な体重を保つ。脂肪腫と決めつけず、しこりは細い針の検査で確かめる。",
+    "No sure way to prevent lipoma in sugar gliders is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. Keep a healthy weight. Do not assume a lump is a lipoma; confirm it with a fine-needle sample."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "フクロモモンガの肝細胞癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in sugar gliders is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Renal Carcinoma": {
+   "prevention": [
+    "フクロモモンガの腎癌を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal carcinoma in sugar gliders is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "Peritonitis": {
+   "prevention": [
+    "総排泄腔や尿道の傷、自分でかんだ手術の傷から広がる。手術の後は傷をかませない工夫をし、いきみや腹の張りは早く受診する。",
+    "It can spread from injury to the cloaca or urethra or from self-inflicted damage to a surgical wound. Prevent chewing after surgery and see a vet early for straining or a swollen abdomen."
+   ]
+  },
+  "Hemangiosarcoma": {
+   "prevention": [
+    "フクロモモンガの血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、赤黒いしこりなどの変化に気づいたら早めに受診する。血管の腫瘍は急に出血する。倒れた後に回復しても、その日のうちに受診する。",
+    "No sure way to prevent hemangiosarcoma in sugar gliders is known. See a vet early if you notice sudden weakness, pale gums or a dark red lump. This vascular tumour can bleed suddenly. Even if the animal recovers after collapse, see a vet the same day."
+   ]
+  },
+  "Adrenal Tumor": {
+   "prevention": [
+    "フクロモモンガの副腎腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal tumor in sugar gliders is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Melanoma": {
+   "prevention": [
+    "フクロモモンガのメラノーマを確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。色のないものもあるため、治らないしこりは色にかかわらず調べる。",
+    "No sure way to prevent melanoma in sugar gliders is known. See a vet early if you notice a dark lump, a colour change or bleeding. Some have no pigment, so have any persistent lump examined whatever its colour."
+   ]
+  },
+  "Intestinal Adenocarcinoma": {
+   "prevention": [
+    "フクロモモンガの腸腺癌を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent intestinal adenocarcinoma in sugar gliders is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
   }
  },
  "degu": {
@@ -492,6 +2450,78 @@
    "pathophysiology": [
     "血管の壁にカルシウムとリンの塩が沈み、硬くなる。人や実験動物では、高血糖と脂質の異常が血管の細胞を傷め、石灰化を進める。糖尿病になりやすいデグーでも、同じしくみが考えられている。",
     "Calcium and phosphate salts are deposited in vessel walls, which stiffen. In people and laboratory animals, high glucose and abnormal lipids injure vascular cells and promote calcification; the same is thought to happen in degus, which are prone to diabetes."
+   ]
+  },
+  "Skin Tumor": {
+   "prevention": [
+    "デグーの皮膚腫瘍を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent skin tumor in degus is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Abdominal Tumor": {
+   "prevention": [
+    "デグーの腹腔内腫瘍を確実に防ぐ方法は知られていない。腹部の膨らみ、しこり、体重の減少などの変化に気づいたら早めに受診する。体重を定期的に量り、腹が張る時は画像検査を受ける。",
+    "No sure way to prevent abdominal tumor in degus is known. See a vet early if you notice a swollen abdomen, a mass or weight loss. Weigh regularly and have imaging if the abdomen becomes enlarged."
+   ]
+  },
+  "Lymphoma": {
+   "prevention": [
+    "デグーのリンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。体を触って左右のリンパ節の大きさを比べる習慣が、早く気づく助けになる。",
+    "No sure way to prevent lymphoma in degus is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Feeling the lymph nodes regularly and comparing both sides helps you notice it early."
+   ]
+  },
+  "Fibrosarcoma": {
+   "prevention": [
+    "デグーの線維肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent fibrosarcoma in degus is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Squamous Cell Carcinoma": {
+   "prevention": [
+    "デグーの扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。毛が薄く色の淡い皮膚を強い日差しにさらさない。",
+    "No sure way to prevent squamous cell carcinoma in degus is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. Protect thinly haired, pale skin from strong sunlight."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "デグーの肝細胞癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in degus is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "デグーの骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteosarcoma in degus is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Renal Carcinoma": {
+   "prevention": [
+    "デグーの腎癌を確実に防ぐ方法は知られていない。血の混じる尿、体重の減少、腹部のしこりなどの変化に気づいたら早めに受診する。定期的な尿検査と腹部の触診が、早く見つける助けになる。",
+    "No sure way to prevent renal carcinoma in degus is known. See a vet early if you notice blood in the urine, weight loss or a mass in the abdomen. Routine urine tests and abdominal palpation help find it early."
+   ]
+  },
+  "Adrenal Tumor": {
+   "prevention": [
+    "デグーの副腎腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。まれな病気で、多くは超音波で見つかる。",
+    "No sure way to prevent adrenal tumor in degus is known. See a vet early if you notice hair loss, increased drinking or weight change. It is uncommon and mostly found by ultrasound."
+   ]
+  },
+  "Hemangiosarcoma": {
+   "prevention": [
+    "デグーの血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、赤黒いしこりなどの変化に気づいたら早めに受診する。血管の腫瘍は急に出血する。倒れた後に回復しても、その日のうちに受診する。",
+    "No sure way to prevent hemangiosarcoma in degus is known. See a vet early if you notice sudden weakness, pale gums or a dark red lump. This vascular tumour can bleed suddenly. Even if the animal recovers after collapse, see a vet the same day."
+   ]
+  },
+  "Melanoma": {
+   "prevention": [
+    "デグーのメラノーマを確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。色のないものもあるため、治らないしこりは色にかかわらず調べる。",
+    "No sure way to prevent melanoma in degus is known. See a vet early if you notice a dark lump, a colour change or bleeding. Some have no pigment, so have any persistent lump examined whatever its colour."
+   ]
+  },
+  "Leukemia": {
+   "prevention": [
+    "デグーの白血病を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。血液検査で偶然に見つかることが多い。高齢では定期的な血液検査が助けになる。",
+    "No sure way to prevent leukemia in degus is known. See a vet early if you notice lethargy, pale gums or weight loss. It is often first noticed on a blood test, so routine blood work helps in older animals."
    ]
   }
  },
@@ -554,6 +2584,10 @@
    "prevention": [
     "鳥の副腎腫瘍に、確立した予防法はない。鳥では報告が少なく、生前の診断は難しい。水を多く飲む、体重の減少、羽の質の低下に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
     "No established measure prevents adrenal tumor in birds. Few cases are reported in birds and diagnosis in life is difficult. Seek an early examination for increased drinking, weight loss or poor feather quality. Weekly weighing helps to detect change."
+   ],
+   "treatment": [
+    "鳥の副腎腫瘍はまれで、多くは死後に見つかる。副腎は腎臓、性腺、大きな血管に接しているため、手術で取り除くのは難しい。効果の確かめられた薬は無い。画像で広がりを調べ、鳥を専門とする獣医師と相談する。水分、栄養、痛みの管理で生活の質を保つ。",
+    "Adrenal tumours are rare in birds and are mostly found after death. The adrenal glands lie against the kidneys, gonads and large vessels, so surgical removal is difficult. No drug has proven benefit. Assess the extent by imaging and consult an avian specialist. Maintain quality of life with fluids, nutrition and pain control."
    ]
   },
   "Thyroid Tumor": {
@@ -687,6 +2721,76 @@
     "鳥の血液腫瘍性疾患に、確立した予防法はない。鶏のウイルス性の白血病に触れないよう、家禽と飼育場所を分ける。飼い鳥の多くは原因不明である。元気のなさ、粘膜の白さ、体重の減少に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
     "No established measure prevents hematological neoplasia in birds. Keep pet birds apart from poultry, which carry leukosis viruses; in most pet birds the cause is unknown. Seek an early examination for lethargy, pale membranes or weight loss. Weekly weighing helps to detect change."
    ]
+  },
+  "Metabolic Bone Disease (MBD / Rickets)": {
+   "treatment": [
+    "カルシウムとビタミンD3の不足を直すことが治療の中心。けいれんや筋肉の震えがある時は、心臓の動きを見ながらカルシウムをゆっくり注射する。落ち着いたら口からのカルシウムに変える。種子中心の食事をペレットへ変え、UVBの光を当てる。骨が折れやすいため、保定を短くし、止まり木を低くして床を柔らかくする。ビタミンDは入れすぎると腎臓に石灰がたまるため、血液のカルシウムとリンを測って続ける。ホルモンを抑える薬は使わない。\n[ECVN:Block] 【PR・自社製品｜標準治療ではありません — Equine & Canine Vet Nutrition (caninevet.jp)】\n• MSM+アミノコンプリート (MSM+必須アミノ酸(BCAA中心)): 組織修復・筋肉維持・肝腎栄養サポート。BCAA(分岐鎖アミノ酸)が筋蛋白合成を促進+MSMが結合組織の修復をサポート。術後回復、骨折治癒、CKD/肝疾患の筋肉量維持、競走馬・スポーツ犬の運動器サポートに\n※MSM+アミノコンプリート: 重度肝・腎不全は蛋白負荷に留意",
+    "Correcting the shortage of calcium and vitamin D3 is the basis of treatment. For seizures or muscle tremors, inject calcium slowly while monitoring the heart, then change to oral calcium. Move from a seed diet to pellets and provide UVB light. Bones break easily, so keep restraint brief, lower the perches and pad the floor. Excess vitamin D causes mineral deposits in the kidneys, so monitor blood calcium and phosphorus. Drugs that suppress hormones are not indicated.\n[ECVN:Block] [PR / Sponsored — not standard treatment — Equine & Canine Vet Nutrition (caninevet.jp)]\n• MSM + Amino Complete (high-dose MSM + essential amino acid blend): tissue repair, muscle maintenance, hepatic/renal nutrition\nNote — MSM + Amino Complete: caution: protein load in severe hepatic/renal failure"
+   ]
+  },
+  "Dehydration": {
+   "treatment": [
+    "失われた水分を補い、原因を治す。軽い時は口から、重い時は皮下、静脈、骨の中から温めた電解質液を入れる。体重、PCVと総蛋白を繰り返し測り、入れる量を決める。32℃前後に温めて安静にし、下痢、吐き戻し、腎臓病、暑さなどの原因を探す。ホルモンの薬は使わない。",
+    "Replace the lost fluid and treat the cause. Use the oral route when mild, and warmed electrolyte solution under the skin, into a vein or into bone when severe. Repeat body weight, PCV and total protein to guide the volume. Keep the bird quiet at about 32 °C and look for diarrhoea, regurgitation, kidney disease or overheating. Hormonal drugs are not indicated."
+   ]
+  },
+  "Hepatic Metabolic Disorder": {
+   "treatment": [
+    "肝臓に脂肪がたまる状態が多い。食べていない鳥には、体を温めて水分を補い、強制給餌で少しずつ栄養を入れる。落ち着いたら種子を減らしてペレットと野菜へ数週間かけて変え、体重を毎日量る。感染、鉛などの中毒、腫瘍が隠れていないかを血液検査と画像、必要なら組織の検査で確かめ、見つかった原因を治す。血が固まりにくいことがあるため、組織を採る前に確かめる。ホルモンの薬は、この病気の標準の治療ではない。\n[ECVN:Block] 【PR・自社製品｜標準治療ではありません — Equine & Canine Vet Nutrition (caninevet.jp)】\n• For Antioxidant (アスタキサンチン+メロンSOD+VitE+システイン（アスタアミノ処方）): 抗酸化・慢性疾患免疫サポート。アスタキサンチン(カロテノイド系)+SOD(スーパーオキシドジスムターゼ)が活性酸素種を消去。CKD・肝疾患・アトピー・ダニ媒介性感染症の酸化ストレス軽減、高齢動物の免疫機能維持に\n• MSM+アミノコンプリート (MSM+必須アミノ酸(BCAA中心)): 組織修復・筋肉維持・肝腎栄養サポート。BCAA(分岐鎖アミノ酸)が筋蛋白合成を促進+MSMが結合組織の修復をサポート。術後回復、骨折治癒、CKD/肝疾患の筋肉量維持、競走馬・スポーツ犬の運動器サポートに\n※MSM+アミノコンプリート: 重度肝・腎不全は蛋白負荷に留意",
+    "Fat accumulation in the liver is a frequent form. Keep birds that are not eating warm, correct dehydration and give small assisted feeds. Once stable, change over several weeks from seed to pellets and vegetables while weighing daily. Use blood tests, imaging and, if needed, biopsy to look for infection, poisoning such as lead, or cancer, and treat the cause found. Clotting may be impaired, so check it before taking a biopsy. Hormonal drugs are not a standard treatment for this condition.\n[ECVN:Block] [PR / Sponsored — not standard treatment — Equine & Canine Vet Nutrition (caninevet.jp)]\n• For Antioxidant (astaxanthin + melon SOD + VitE + cysteine (Asta-Amino formula)): antioxidant & immune support in chronic disease\n• MSM + Amino Complete (high-dose MSM + essential amino acid blend): tissue repair, muscle maintenance, hepatic/renal nutrition\nNote — MSM + Amino Complete: caution: protein load in severe hepatic/renal failure"
+   ]
+  },
+  "Neurological Metabolic Disease": {
+   "treatment": [
+    "けいれんやふらつきのある鳥では、最初に血糖、カルシウム、肝臓と腎臓の値を測る。低血糖ならブドウ糖、低カルシウムならカルシウムを、値を見ながら補う。発作が続く時は抗けいれん薬で止め、暗く静かな場所で酸素を与える。鉛と亜鉛の中毒を画像と血液で除外する。原因が分かったら、食事と元の病気を直す。",
+    "In birds with seizures or loss of balance, first measure glucose, calcium and liver and kidney values. Give glucose for low blood sugar or calcium for low calcium, guided by the results. Stop continuing seizures with an anticonvulsant and provide oxygen in a dark, quiet place. Rule out lead and zinc poisoning by imaging and blood tests. Then correct the diet and the underlying disease."
+   ]
+  },
+  "Endocrine Metabolic Disorder": {
+   "treatment": [
+    "どのホルモンの異常かを確かめてから治療を決める。鳥では糖尿病、ヨウ素不足の甲状腺腫、カルシウムの代謝の異常を先に調べる。ストレスだけでも血糖は上がるため、糖尿病は繰り返し測って決める。食事の偏りを直し、ヨウ素やカルシウムの不足だけを補う。哺乳類の薬の量をそのまま使わない。",
+    "Decide treatment only after identifying the hormone involved. In birds, look first for diabetes mellitus, goitre from iodine shortage and disorders of calcium metabolism. Stress alone raises blood glucose, so confirm diabetes with repeated measurements. Correct the diet and supplement iodine or calcium only when it is lacking. Do not apply mammalian drug doses directly."
+   ]
+  },
+  "Endocrine Autoimmune Disease": {
+   "treatment": [
+    "鳥では報告が少なく、決まった治療は無い。免疫が原因と示すには組織の検査が要る。足りないホルモンが検査で確かめられた時だけ補う。ステロイドは鳥で真菌症などの感染を招きやすいため、感染を除外するまで使わない。感染、栄養不足、腫瘍を先に調べる。\n[ECVN:Block] 【PR・自社製品｜標準治療ではありません — Equine & Canine Vet Nutrition (caninevet.jp)】\n• For Antioxidant (アスタキサンチン+メロンSOD+VitE+システイン（アスタアミノ処方）): 抗酸化・慢性疾患免疫サポート。アスタキサンチン(カロテノイド系)+SOD(スーパーオキシドジスムターゼ)が活性酸素種を消去。CKD・肝疾患・アトピー・ダニ媒介性感染症の酸化ストレス軽減、高齢動物の免疫機能維持に",
+    "Few cases are reported in birds and there is no established treatment. Tissue examination is needed to show an immune cause. Replace a hormone only when tests confirm that it is lacking. Corticosteroids predispose birds to infections such as aspergillosis, so withhold them until infection is ruled out. Look first for infection, malnutrition and cancer.\n[ECVN:Block] [PR / Sponsored — not standard treatment — Equine & Canine Vet Nutrition (caninevet.jp)]\n• For Antioxidant (astaxanthin + melon SOD + VitE + cysteine (Asta-Amino formula)): antioxidant & immune support in chronic disease"
+   ]
+  },
+  "Hematological Metabolic Disease": {
+   "treatment": [
+    "貧血や血液の異常の原因を探して治す。PCV、血液の塗抹、総蛋白を調べる。鉛と亜鉛の中毒ならキレート剤で金属を除き、出血があれば止める。栄養の不足は食事で直す。貧血が重い鳥は安静と酸素で支え、輸血を考える。",
+    "Find and treat the cause of the anaemia or blood abnormality. Check PCV, a blood smear and total protein. Remove lead or zinc with a chelating drug, stop any bleeding and correct dietary shortages. Support severely anaemic birds with rest and oxygen, and consider transfusion."
+   ]
+  },
+  "Reproductive Metabolic Disease": {
+   "treatment": [
+    "産卵によるカルシウム不足が多い。力が入らない鳥や卵が出ない鳥は、保温と水分の補給をし、カルシウムを補う。卵の位置を画像で確かめ、出ない時は獣医師が取り出す。産卵を続けさせないよう、日照を短くし、巣になる物を外す。繰り返す時は、排卵を抑えるホルモンの埋め込み剤を相談する。",
+    "Calcium shortage from egg laying is common. Warm birds that are weak or cannot pass an egg, correct dehydration and give calcium. Locate the egg by imaging and have a vet remove it if it does not pass. Shorten day length and remove nest-like items to stop laying. For repeated problems, discuss a hormonal implant that suppresses ovulation."
+   ]
+  },
+  "Adrenal Gland Disease": {
+   "treatment": [
+    "鳥の副腎の病気は報告が少なく、効果の確かめられた薬は無い。哺乳類で使うトリロスタンの量は、鳥では確かめられていない。鳥の主な副腎のホルモンはコルチコステロンで、コルチゾールだけの検査では判断できない。感染、鉛や亜鉛の中毒、腫瘍を先に調べ、見つかった原因を治す。水分と栄養を補い、ストレスを減らす。",
+    "Few cases of adrenal disease are reported in pet birds, and no drug has proven benefit. Trilostane doses used in mammals have not been validated in birds. Corticosterone is the main adrenal hormone in birds, so a cortisol test alone cannot decide the diagnosis. Look first for infection, lead or zinc poisoning and cancer, and treat the cause found. Support with fluids and nutrition and reduce stress."
+   ],
+   "description": [
+    "鳥における副腎皮質機能亢進症または低下症を含む副腎機能障害。",
+    "A disorder of adrenal function in birds, including over- and underactivity of the adrenal cortex."
+   ]
+  },
+  "Urogenital Bacterial Infection": {
+   "prevention": [
+    "飲み水と水入れ、床の敷紙を毎日替え、排泄口の周りの汚れを見つけたら早めに受診する。産卵の異常や卵づまり、総排泄腔脱は感染のきっかけになるため、放置しない。新しい鳥は別の部屋で様子を見てから一緒にする。",
+    "Change the drinking water, dishes and cage paper every day, and have soiling around the vent examined early. Do not leave abnormal laying, egg binding or a cloacal prolapse untreated, because they open the way to infection. Keep new birds in a separate room for observation before mixing them."
+   ]
+  },
+  "Urogenital Inflammatory Disease": {
+   "prevention": [
+    "炎症の原因は、感染、卵づまり、総排泄腔脱、尿酸の沈着などさまざまで、決まった予防法はない。きれいな水をいつでも飲めるようにし、偏りのない食事を与える。いきみ、排泄物の変化、排泄口の汚れや腫れに気づいたら早めに受診する。",
+    "Infection, egg binding, cloacal prolapse and urate deposits can all cause the inflammation, so there is no single way to prevent it. Keep clean water available at all times and feed a balanced diet. Have the bird examined early if it strains, if its droppings change, or if the vent is soiled or swollen."
+   ]
   }
  },
  "parakeet": {
@@ -700,6 +2804,10 @@
    "prevention": [
     "セキセイインコの羽が何度も抜ける時は、サーコウイルスやポリオーマウイルスの検査を受ける。導入した鳥はすぐ合わせない。頭の羽だけが抜ける時は、仲間につつかれていないかを見る。",
     "When a budgerigar loses feathers repeatedly, test for circovirus and polyomavirus, and do not mix newly acquired birds straight away. If only head feathers are missing, watch for pecking by a companion."
+   ],
+   "treatment": [
+    "インコの羽が抜ける原因を分けて治す。自分で届かない頭の羽も抜けていれば、毛引きではなくウイルス、ダニ、換羽の異常を疑う。PBFDとポリオーマのウイルスを検査し、皮膚と羽を顕微鏡で調べる。ダニには獣医師の選ぶ駆虫薬、細菌や真菌には検査に合う薬を使う。毛引きなら、遊び、水浴び、睡眠と食事を見直す。ホルモンの薬は、異常が検査で確かめられた時だけ考える。",
+    "In parakeets, treat according to the cause of feather loss. When feathers are also missing on the head, where the bird cannot reach, suspect a virus, mites or abnormal moult rather than plucking. Test for PBFD and polyomavirus and examine skin and feathers under the microscope. Use an antiparasitic chosen by the vet for mites, and drugs matched to test results for bacteria or fungi. For plucking, review enrichment, bathing, sleep and diet. Consider hormonal drugs only when tests confirm an abnormality."
    ]
   },
   "Dermatological Allergic Disease": {
@@ -857,6 +2965,82 @@
     "インコの全身性腫瘍に、確立した予防法はない。最初のしこりを小さいうちに調べることが、広がりを防ぐ助けになる。急な体重の減少、しこり、息の苦しさに気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
     "No established measure prevents systemic neoplasia in parakeets. Examining the first lump while it is small is the best chance of limiting spread. Seek an early examination for rapid weight loss, lumps or laboured breathing. Weekly weighing helps to detect change."
    ]
+  },
+  "Neurological Metabolic Disease": {
+   "treatment": [
+    "けいれんやふらつきのあるインコでは、最初に血糖、カルシウム、肝臓と腎臓の値を測る。低血糖ならブドウ糖、低カルシウムならカルシウムを、値を見ながら補う。発作が続く時は抗けいれん薬で止め、暗く静かな場所で酸素を与える。鉛と亜鉛の中毒を画像と血液で除外する。原因が分かったら、食事と元の病気を直す。",
+    "In budgerigars and parakeets with seizures or loss of balance, first measure glucose, calcium and liver and kidney values. Give glucose for low blood sugar or calcium for low calcium, guided by the results. Stop continuing seizures with an anticonvulsant and provide oxygen in a dark, quiet place. Rule out lead and zinc poisoning by imaging and blood tests. Then correct the diet and the underlying disease."
+   ]
+  },
+  "Endocrine Metabolic Disorder": {
+   "treatment": [
+    "どのホルモンの異常かを確かめてから治療を決める。インコでは糖尿病、ヨウ素不足の甲状腺腫、カルシウムの代謝の異常を先に調べる。ストレスだけでも血糖は上がるため、糖尿病は繰り返し測って決める。食事の偏りを直し、ヨウ素やカルシウムの不足だけを補う。哺乳類の薬の量をそのまま使わない。",
+    "Decide treatment only after identifying the hormone involved. In budgerigars and parakeets, look first for diabetes mellitus, goitre from iodine shortage and disorders of calcium metabolism. Stress alone raises blood glucose, so confirm diabetes with repeated measurements. Correct the diet and supplement iodine or calcium only when it is lacking. Do not apply mammalian drug doses directly."
+   ]
+  },
+  "Endocrine Autoimmune Disease": {
+   "treatment": [
+    "インコでは報告が少なく、決まった治療は無い。免疫が原因と示すには組織の検査が要る。足りないホルモンが検査で確かめられた時だけ補う。ステロイドはインコで真菌症などの感染を招きやすいため、感染を除外するまで使わない。感染、栄養不足、腫瘍を先に調べる。\n[ECVN:Block] 【PR・自社製品｜標準治療ではありません — Equine & Canine Vet Nutrition (caninevet.jp)】\n• For Antioxidant (アスタキサンチン+メロンSOD+VitE+システイン（アスタアミノ処方）): 抗酸化・慢性疾患免疫サポート。アスタキサンチン(カロテノイド系)+SOD(スーパーオキシドジスムターゼ)が活性酸素種を消去。CKD・肝疾患・アトピー・ダニ媒介性感染症の酸化ストレス軽減、高齢動物の免疫機能維持に",
+    "Few cases are reported in budgerigars and parakeets and there is no established treatment. Tissue examination is needed to show an immune cause. Replace a hormone only when tests confirm that it is lacking. Corticosteroids predispose budgerigars and parakeets to infections such as aspergillosis, so withhold them until infection is ruled out. Look first for infection, malnutrition and cancer.\n[ECVN:Block] [PR / Sponsored — not standard treatment — Equine & Canine Vet Nutrition (caninevet.jp)]\n• For Antioxidant (astaxanthin + melon SOD + VitE + cysteine (Asta-Amino formula)): antioxidant & immune support in chronic disease"
+   ]
+  },
+  "Hematological Metabolic Disease": {
+   "treatment": [
+    "貧血や血液の異常の原因を探して治す。PCV、血液の塗抹、総蛋白を調べる。鉛と亜鉛の中毒ならキレート剤で金属を除き、出血があれば止める。栄養の不足は食事で直す。貧血が重いインコは安静と酸素で支え、輸血を考える。",
+    "Find and treat the cause of the anaemia or blood abnormality. Check PCV, a blood smear and total protein. Remove lead or zinc with a chelating drug, stop any bleeding and correct dietary shortages. Support severely anaemic budgerigars and parakeets with rest and oxygen, and consider transfusion."
+   ]
+  },
+  "Reproductive Metabolic Disease": {
+   "treatment": [
+    "産卵によるカルシウム不足が多い。力が入らないインコや卵が出ないインコは、保温と水分の補給をし、カルシウムを補う。卵の位置を画像で確かめ、出ない時は獣医師が取り出す。産卵を続けさせないよう、日照を短くし、巣になる物を外す。繰り返す時は、排卵を抑えるホルモンの埋め込み剤を相談する。",
+    "Calcium shortage from egg laying is common. Warm budgerigars and parakeets that are weak or cannot pass an egg, correct dehydration and give calcium. Locate the egg by imaging and have a vet remove it if it does not pass. Shorten day length and remove nest-like items to stop laying. For repeated problems, discuss a hormonal implant that suppresses ovulation."
+   ]
+  },
+  "Adrenal Gland Disease": {
+   "treatment": [
+    "インコの副腎の病気は報告が少なく、効果の確かめられた薬は無い。哺乳類で使うトリロスタンの量は、鳥では確かめられていない。鳥の主な副腎のホルモンはコルチコステロンで、コルチゾールだけの検査では判断できない。感染、鉛や亜鉛の中毒、腫瘍を先に調べ、見つかった原因を治す。水分と栄養を補い、ストレスを減らす。",
+    "Few cases of adrenal disease are reported in parakeets, and no drug has proven benefit. Trilostane doses used in mammals have not been validated in birds. Corticosterone is the main adrenal hormone in birds, so a cortisol test alone cannot decide the diagnosis. Look first for infection, lead or zinc poisoning and cancer, and treat the cause found. Support with fluids and nutrition and reduce stress."
+   ],
+   "description": [
+    "副腎機能障害によるホルモン不均衡。",
+    "A hormone imbalance caused by a disorder of the adrenal gland."
+   ]
+  },
+  "Hepatic Metabolic Disorder": {
+   "treatment": [
+    "肝臓に脂肪がたまる状態が多い。食べていないインコには、体を温めて水分を補い、強制給餌で少しずつ栄養を入れる。落ち着いたら種子を減らしてペレットと野菜へ数週間かけて変え、体重を毎日量る。感染、鉛などの中毒、腫瘍が隠れていないかを血液検査と画像、必要なら組織の検査で確かめ、見つかった原因を治す。血が固まりにくいことがあるため、組織を採る前に確かめる。ホルモンの薬は、この病気の標準の治療ではない。\n[ECVN:Block] 【PR・自社製品｜標準治療ではありません — Equine & Canine Vet Nutrition (caninevet.jp)】\n• For Antioxidant (アスタキサンチン+メロンSOD+VitE+システイン（アスタアミノ処方）): 抗酸化・慢性疾患免疫サポート。アスタキサンチン(カロテノイド系)+SOD(スーパーオキシドジスムターゼ)が活性酸素種を消去。CKD・肝疾患・アトピー・ダニ媒介性感染症の酸化ストレス軽減、高齢動物の免疫機能維持に\n• MSM+アミノコンプリート (MSM+必須アミノ酸(BCAA中心)): 組織修復・筋肉維持・肝腎栄養サポート。BCAA(分岐鎖アミノ酸)が筋蛋白合成を促進+MSMが結合組織の修復をサポート。術後回復、骨折治癒、CKD/肝疾患の筋肉量維持、競走馬・スポーツ犬の運動器サポートに\n※MSM+アミノコンプリート: 重度肝・腎不全は蛋白負荷に留意",
+    "Fat accumulation in the liver is a frequent form. Keep parakeets that are not eating warm, correct dehydration and give small assisted feeds. Once stable, change over several weeks from seed to pellets and vegetables while weighing daily. Use blood tests, imaging and, if needed, biopsy to look for infection, poisoning such as lead, or cancer, and treat the cause found. Clotting may be impaired, so check it before taking a biopsy. Hormonal drugs are not a standard treatment for this condition.\n[ECVN:Block] [PR / Sponsored — not standard treatment — Equine & Canine Vet Nutrition (caninevet.jp)]\n• For Antioxidant (astaxanthin + melon SOD + VitE + cysteine (Asta-Amino formula)): antioxidant & immune support in chronic disease\n• MSM + Amino Complete (high-dose MSM + essential amino acid blend): tissue repair, muscle maintenance, hepatic/renal nutrition\nNote — MSM + Amino Complete: caution: protein load in severe hepatic/renal failure"
+   ]
+  },
+  "Endocrine Degenerative Disease": {
+   "treatment": [
+    "変性した組織を元に戻す治療は無い。足りないホルモンが検査で確かめられた時だけ補う。糖尿病やヨウ素不足など、治せる病気を先に調べる。適正な体重、ペレット中心の食事、水分の補給で体を支え、体重と飲水量を記録する。",
+    "No treatment restores degenerated tissue. Replace a hormone only when tests confirm that it is lacking. Look first for treatable disease such as diabetes or iodine shortage. Support the bird with a healthy weight, a pellet-based diet and fluids, and record body weight and water intake."
+   ]
+  },
+  "Metabolic Acidosis": {
+   "treatment": [
+    "酸がたまる原因を治すことが中心。脱水、ショック、腎臓病、中毒を調べ、温めた電解質液で血の流れを保つ。酸素を与え、32℃前後に保温する。重炭酸は、血液ガスを測れる時だけ少しずつ使う。急に入れるとカルシウムの低下やけいれんを招く。",
+    "Treating the cause of acid accumulation is the priority. Look for dehydration, shock, kidney disease and poisoning, and maintain circulation with warmed electrolyte solution. Give oxygen and keep the bird at about 32 °C. Use bicarbonate only in small steps and when blood gases can be measured, because rapid correction can lower calcium and cause seizures."
+   ]
+  },
+  "Metabolic Alkalosis": {
+   "treatment": [
+    "多くは吐き戻しやそ嚢の内容の喪失で酸と塩素を失って起こる。塩素を含む輸液（生理食塩水）で水分と塩素を補い、カリウムを測って足りなければ足す。吐き戻しの原因になる感染、異物、そ嚢の停滞を治す。産卵の時期は値が変わるため、時期も考えて読む。",
+    "It mostly follows loss of acid and chloride through regurgitation or crop contents. Replace water and chloride with a chloride-containing fluid such as normal saline, and measure potassium and supplement it if low. Treat the infection, foreign body or crop stasis behind the regurgitation. Values change during egg laying, so interpret them with that in mind."
+   ]
+  },
+  "Urogenital Bacterial Infection": {
+   "prevention": [
+    "飲み水と水入れ、床の敷紙を毎日替え、排泄口の周りの汚れを見つけたら早めに受診する。産卵の異常や卵づまり、総排泄腔脱は感染のきっかけになるため、放置しない。新しい鳥は別の部屋で様子を見てから一緒にする。",
+    "Change the drinking water, dishes and cage paper every day, and have soiling around the vent examined early. Do not leave abnormal laying, egg binding or a cloacal prolapse untreated, because they open the way to infection. Keep new birds in a separate room for observation before mixing them."
+   ]
+  },
+  "Urogenital Inflammatory Disease": {
+   "prevention": [
+    "炎症の原因は、感染、卵づまり、総排泄腔脱、尿酸の沈着などさまざまで、決まった予防法はない。きれいな水をいつでも飲めるようにし、偏りのない食事を与える。いきみ、排泄物の変化、排泄口の汚れや腫れに気づいたら早めに受診する。",
+    "Infection, egg binding, cloacal prolapse and urate deposits can all cause the inflammation, so there is no single way to prevent it. Keep clean water available at all times and feed a balanced diet. Have the bird examined early if it strains, if its droppings change, or if the vent is soiled or swollen."
+   ]
   }
  },
  "parrot": {
@@ -870,6 +3054,10 @@
    "prevention": [
     "オウム類の羽の異常では、嘴羽毛病のサーコウイルスを検査する。羽、羽の粉、便でうつるため、陽性の鳥を分ける。採食に時間のかかる玩具と規則正しい睡眠で、毛引きのきっかけを減らす。",
     "Test parrots with abnormal feathers for the circovirus of psittacine beak and feather disease. It spreads in feathers, dander and droppings, so separate positive birds. Foraging toys and regular sleep reduce triggers for plucking."
+   ],
+   "treatment": [
+    "オウムの羽が抜ける原因を分けて治す。自分で届かない頭の羽も抜けていれば、毛引きではなくウイルス、ダニ、換羽の異常を疑う。PBFDとポリオーマのウイルスを検査し、皮膚と羽を顕微鏡で調べる。ダニには獣医師の選ぶ駆虫薬、細菌や真菌には検査に合う薬を使う。毛引きなら、遊び、水浴び、睡眠と食事を見直す。ホルモンの薬は、異常が検査で確かめられた時だけ考える。",
+    "In parrots, treat according to the cause of feather loss. When feathers are also missing on the head, where the bird cannot reach, suspect a virus, mites or abnormal moult rather than plucking. Test for PBFD and polyomavirus and examine skin and feathers under the microscope. Use an antiparasitic chosen by the vet for mites, and drugs matched to test results for bacteria or fungi. For plucking, review enrichment, bathing, sleep and diet. Consider hormonal drugs only when tests confirm an abnormality."
    ]
   },
   "Iodine Deficiency (Thyroid Hyperplasia)": {
@@ -936,6 +3124,28 @@
    "prevention": [
     "オウム類の呼吸器腫瘍に、確立した予防法はない。たばこの煙と調理の煙を避け、換気する。真菌症との見分けが要る。声の変化、尾を振る呼吸、運動を嫌がる様子に気づいたら早めに受診する。体重を毎週量ると、変化を早く見つけられる。",
     "No established measure prevents respiratory neoplasia in parrots. Avoid tobacco and cooking fumes and ventilate. It must be told apart from fungal disease. Seek an early examination for a changed voice, tail bobbing or reluctance to exercise. Weekly weighing helps to detect change."
+   ]
+  },
+  "Adrenal Disease": {
+   "treatment": [
+    "オウムの副腎の病気は報告が少なく、効果の確かめられた薬は無い。哺乳類で使うトリロスタンの量は、鳥では確かめられていない。鳥の主な副腎のホルモンはコルチコステロンで、コルチゾールだけの検査では判断できない。感染、鉛や亜鉛の中毒、腫瘍を先に調べ、見つかった原因を治す。水分と栄養を補い、ストレスを減らす。",
+    "Few cases of adrenal disease are reported in parrots, and no drug has proven benefit. Trilostane doses used in mammals have not been validated in birds. Corticosterone is the main adrenal hormone in birds, so a cortisol test alone cannot decide the diagnosis. Look first for infection, lead or zinc poisoning and cancer, and treat the cause found. Support with fluids and nutrition and reduce stress."
+   ],
+   "description": [
+    "副腎機能障害によるホルモン異常。毛引きや多尿・多飲を呈することがある。",
+    "Abnormal hormone levels caused by a disorder of the adrenal gland. Feather plucking, polyuria and polydipsia may be seen."
+   ]
+  },
+  "Hormonal Feather Plucking": {
+   "treatment": [
+    "発情のきっかけを減らすことから始める。明るい時間を10時間以下に短くし、巣箱や暗い隙間、鏡を外し、背中や尾の付け根をなでない。高カロリーの餌を控え、採食に時間のかかる遊びを増やす。感染、ダニ、肝臓病、痛みを先に除外する。続く時は、デスロレリンなど性ホルモンを抑える埋め込み剤を獣医師と相談する。副腎や甲状腺の薬は、この病気には使わない。",
+    "Begin by reducing triggers of breeding behaviour. Shorten light to ten hours or less, remove nest boxes, dark cavities and mirrors, and do not stroke the back or tail base. Limit high-energy food and add foraging activities. Rule out infection, mites, liver disease and pain first. If it continues, discuss an implant that suppresses sex hormones, such as deslorelin. Adrenal and thyroid drugs are not used for this condition."
+   ]
+  },
+  "Hepatic Metabolic Disorder": {
+   "treatment": [
+    "肝臓に脂肪がたまる状態が多い。食べていないオウムには、体を温めて水分を補い、強制給餌で少しずつ栄養を入れる。落ち着いたら種子を減らしてペレットと野菜へ数週間かけて変え、体重を毎日量る。感染、鉛などの中毒、腫瘍が隠れていないかを血液検査と画像、必要なら組織の検査で確かめ、見つかった原因を治す。血が固まりにくいことがあるため、組織を採る前に確かめる。ホルモンの薬は、この病気の標準の治療ではない。\n[ECVN:Block] 【PR・自社製品｜標準治療ではありません — Equine & Canine Vet Nutrition (caninevet.jp)】\n• For Antioxidant (アスタキサンチン+メロンSOD+VitE+システイン（アスタアミノ処方）): 抗酸化・慢性疾患免疫サポート。アスタキサンチン(カロテノイド系)+SOD(スーパーオキシドジスムターゼ)が活性酸素種を消去。CKD・肝疾患・アトピー・ダニ媒介性感染症の酸化ストレス軽減、高齢動物の免疫機能維持に\n• MSM+アミノコンプリート (MSM+必須アミノ酸(BCAA中心)): 組織修復・筋肉維持・肝腎栄養サポート。BCAA(分岐鎖アミノ酸)が筋蛋白合成を促進+MSMが結合組織の修復をサポート。術後回復、骨折治癒、CKD/肝疾患の筋肉量維持、競走馬・スポーツ犬の運動器サポートに\n※MSM+アミノコンプリート: 重度肝・腎不全は蛋白負荷に留意",
+    "Fat accumulation in the liver is a frequent form. Keep parrots that are not eating warm, correct dehydration and give small assisted feeds. Once stable, change over several weeks from seed to pellets and vegetables while weighing daily. Use blood tests, imaging and, if needed, biopsy to look for infection, poisoning such as lead, or cancer, and treat the cause found. Clotting may be impaired, so check it before taking a biopsy. Hormonal drugs are not a standard treatment for this condition.\n[ECVN:Block] [PR / Sponsored — not standard treatment — Equine & Canine Vet Nutrition (caninevet.jp)]\n• For Antioxidant (astaxanthin + melon SOD + VitE + cysteine (Asta-Amino formula)): antioxidant & immune support in chronic disease\n• MSM + Amino Complete (high-dose MSM + essential amino acid blend): tissue repair, muscle maintenance, hepatic/renal nutrition\nNote — MSM + Amino Complete: caution: protein load in severe hepatic/renal failure"
    ]
   }
  },
@@ -1023,6 +3233,18 @@
     "爬虫類の泌尿生殖器腫瘍に、確立した予防法はない。成体になったら年に1度は健康診断を受け、体重を記録する。腹部の膨らみ、いきみ、尿酸の異常があれば画像検査を受ける。結石や痛風と似る。",
     "No established measure prevents urogenital neoplasia in reptiles. Have adults examined yearly and keep a record of weight. Arrange imaging for a swollen body, straining or abnormal urates. It resembles stones or gout."
    ]
+  },
+  "Hepatic Metabolic Disorder": {
+   "treatment": [
+    "肝臓に脂肪がたまる状態が多い。食べていない爬虫類には、体を温めて水分を補い、強制給餌で少しずつ栄養を入れる。落ち着いたら適した温度に保ち、種に合う食事を適量に直す。感染、鉛などの中毒、腫瘍が隠れていないかを血液検査と画像、必要なら組織の検査で確かめ、見つかった原因を治す。血が固まりにくいことがあるため、組織を採る前に確かめる。ホルモンの薬は、この病気の標準の治療ではない。",
+    "Fat accumulation in the liver is a frequent form. Keep reptiles that are not eating warm, correct dehydration and give small assisted feeds. Once stable, keep the animal within its preferred temperature range and correct the diet and portion size for the species. Use blood tests, imaging and, if needed, biopsy to look for infection, poisoning such as lead, or cancer, and treat the cause found. Clotting may be impaired, so check it before taking a biopsy. Hormonal drugs are not a standard treatment for this condition."
+   ]
+  },
+  "Renal Secondary Hyperparathyroidism": {
+   "treatment": [
+    "元の腎臓病と、高いリンの値を治療する。脱水を直し、適した温度と湿度を保つ。リンの少ない食事に変え、必要なら餌と一緒にリン吸着剤を使う。カルシウムは、血液の値が低いと確かめてから補う。リンが高いままカルシウムやビタミンDを足すと、血管や腎臓に石灰がたまる。UVBを当て、骨折と痛みを管理する。腎臓の傷みが進んだ例は回復しにくい。甲状腺の薬や手術は使わない。",
+    "Treat the underlying kidney disease and the high phosphorus. Correct dehydration and keep suitable temperature and humidity. Change to a low-phosphorus diet and, if needed, give a phosphate binder with food. Supplement calcium only after a low blood value is confirmed; adding calcium or vitamin D while phosphorus is high leads to mineral deposits in vessels and kidneys. Provide UVB and manage fractures and pain. Advanced kidney damage rarely recovers. Thyroid drugs and thyroid surgery are not indicated."
+   ]
   }
  },
  "tortoise": {
@@ -1066,6 +3288,24 @@
    "prevention": [
     "カメの呼吸器腫瘍に、確立した予防法はない。甲長と体重を月に1度記録し、足の付け根の膨らみを見る。口を開けた呼吸、泡、泳ぎの傾きがあれば画像検査を受ける。肺炎と似る。",
     "No established measure prevents respiratory neoplasia in tortoises. Record shell length and weight monthly and look for swelling at the limb openings. Arrange imaging for open-mouth breathing, bubbles or listing when swimming. It resembles pneumonia."
+   ]
+  },
+  "Hepatic Metabolic Disorder": {
+   "treatment": [
+    "肝臓に脂肪がたまる状態が多い。食べていないリクガメには、体を温めて水分を補い、強制給餌で少しずつ栄養を入れる。落ち着いたら適した温度に保ち、種に合う食事を適量に直す。感染、鉛などの中毒、腫瘍が隠れていないかを血液検査と画像、必要なら組織の検査で確かめ、見つかった原因を治す。血が固まりにくいことがあるため、組織を採る前に確かめる。ホルモンの薬は、この病気の標準の治療ではない。",
+    "Fat accumulation in the liver is a frequent form. Keep tortoises that are not eating warm, correct dehydration and give small assisted feeds. Once stable, keep the animal within its preferred temperature range and correct the diet and portion size for the species. Use blood tests, imaging and, if needed, biopsy to look for infection, poisoning such as lead, or cancer, and treat the cause found. Clotting may be impaired, so check it before taking a biopsy. Hormonal drugs are not a standard treatment for this condition."
+   ]
+  },
+  "Soft Shell (Metabolic Bone Disease in Chelonians)": {
+   "treatment": [
+    "カルシウム、ビタミンD3、UVBの不足を直すことが治療の中心。UVBの照明を新しくし、適した温度で日光浴をさせる。葉野菜を主にしてカルシウムを足し、リンの多い餌を控える。けいれんや強い脱力があれば、カルシウムを獣医師が注射する。甲羅が柔らかい間は、重い物を載せず、落とさない。腎臓病でも甲羅は柔らかくなるため、血液のカルシウム、リン、尿酸を測る。",
+    "Correcting the shortage of calcium, vitamin D3 and UVB is the basis of treatment. Renew the UVB lamp and allow basking at a suitable temperature. Base the diet on leafy greens with added calcium and limit high-phosphorus foods. A vet should inject calcium if there are tremors or marked weakness. While the shell is soft, avoid pressure and falls. Kidney disease also softens the shell, so measure calcium, phosphorus and uric acid."
+   ]
+  },
+  "Nutritional Secondary Hyperparathyroidism": {
+   "treatment": [
+    "食事のカルシウム不足とリンの過剰、UVBの不足が原因なので、これを直す。葉野菜を主にしてカルシウムを足し、果物、豆類、動物性の餌を控える。UVBの照明と適した温度を整える。脱水を直し、食べられなければ強制給餌をする。骨折や変形には固定と痛みの管理を行う。血液とX線で数か月ごとに回復を確かめる。甲状腺の薬や手術は使わない。",
+    "The cause is a diet low in calcium and high in phosphorus with too little UVB, so correct these. Base the diet on leafy greens with added calcium and limit fruit, legumes and animal protein. Provide UVB light and a suitable temperature. Correct dehydration and assist feeding if needed. Stabilise fractures or deformities and control pain. Check recovery with blood tests and radiographs every few months. Thyroid drugs and thyroid surgery are not indicated."
    ]
   }
  },
@@ -1122,6 +3362,12 @@
    "prevention": [
     "ヘビの骨肉腫に、確立した予防法はない。月に1度体重を量り、体の太さの変化を触って確かめる。背骨、あご、足の硬い腫れがあれば画像検査を受ける。骨の感染や代謝性骨疾患と似る。",
     "No established measure prevents osteosarcoma in snakes. Weigh monthly and feel along the body for a change in girth. Arrange imaging for a hard swelling of spine, jaw or limb. It resembles bone infection or metabolic bone disease."
+   ]
+  },
+  "Hepatic Metabolic Disorder": {
+   "treatment": [
+    "肝臓に脂肪がたまる状態が多い。食べていないヘビには、体を温めて水分を補い、強制給餌で少しずつ栄養を入れる。落ち着いたら適した温度に保ち、種に合う食事を適量に直す。感染、鉛などの中毒、腫瘍が隠れていないかを血液検査と画像、必要なら組織の検査で確かめ、見つかった原因を治す。血が固まりにくいことがあるため、組織を採る前に確かめる。ホルモンの薬は、この病気の標準の治療ではない。",
+    "Fat accumulation in the liver is a frequent form. Keep snakes that are not eating warm, correct dehydration and give small assisted feeds. Once stable, keep the animal within its preferred temperature range and correct the diet and portion size for the species. Use blood tests, imaging and, if needed, biopsy to look for infection, poisoning such as lead, or cancer, and treat the cause found. Clotting may be impaired, so check it before taking a biopsy. Hormonal drugs are not a standard treatment for this condition."
    ]
   }
  },
@@ -1210,6 +3456,470 @@
    "prevention": [
     "両生類の脂肪腫に、確立した予防法はない。触りすぎず、容器の外から体の形の左右差を見る。皮膚の下の柔らかいしこりがあれば画像検査を受ける。餌の量を体格に合わせ、太らせない。",
     "No established measure prevents lipoma in amphibians. Handle as little as possible and look for asymmetry of the body from outside the enclosure. Arrange imaging for a soft lump under the skin. Match food to body size and prevent obesity."
+   ]
+  }
+ },
+ "cat": {
+  "Gastrointestinal Lymphoma": {
+   "prevention": [
+    "猫の消化管リンパ腫を確実に防ぐ方法は知られていない。続く体重の減少、下痢、吐き気などの変化に気づいたら早めに受診する。慢性の腸炎と似るため、超音波と組織の検査で区別する。",
+    "No sure way to prevent gastrointestinal lymphoma in cats is known. See a vet early if you notice continuing weight loss, diarrhoea or vomiting. Chronic enteritis looks similar, so ultrasound and biopsy are needed to tell them apart."
+   ]
+  },
+  "Renal Lymphoma": {
+   "prevention": [
+    "猫の腎リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。猫白血病ウイルスの検査とワクチン、感染猫との分離が、ウイルスによるリンパ腫を減らす。家の中の喫煙も避ける。",
+    "No sure way to prevent renal lymphoma in cats is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Testing and vaccinating for feline leukaemia virus and separating infected cats reduce virus-related lymphoma. Avoid smoking indoors."
+   ]
+  },
+  "Hyperaldosteronism (Conn's Syndrome)": {
+   "prevention": [
+    "猫の高アルドステロン症を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。血圧とカリウムの値から見つかることが多い。高齢の猫で高血圧や首を下げる力の弱さがあれば、超音波で副腎を調べる。",
+    "No sure way to prevent hyperaldosteronism in cats is known. See a vet early if you notice hair loss, increased drinking or weight change. It is often found through blood pressure and potassium values. In an older cat with high blood pressure or a weak, drooping neck, have the adrenals examined by ultrasound."
+   ]
+  },
+  "Acromegaly (Hypersomatotropism)": {
+   "prevention": [
+    "防ぐ方法は知られていない。インスリンの量を増やしても血糖が下がらない糖尿病の猫では、IGF-1を測る。",
+    "No prevention is known. In a diabetic cat whose glucose stays high despite rising insulin doses, measure IGF-1."
+   ]
+  },
+  "Insulinoma": {
+   "prevention": [
+    "猫のインスリノーマを確実に防ぐ方法は知られていない。ふらつき、後ろ足の弱さ、よだれ、けいれんなどの変化に気づいたら早めに受診する。低血糖の症状である。絶食を長くせず、疑う時は血糖値を測る。",
+    "No sure way to prevent insulinoma in cats is known. See a vet early if you notice wobbliness, weak hind legs, drooling or seizures. These are signs of low blood sugar. Avoid long fasting and have blood glucose measured when it is suspected."
+   ]
+  },
+  "Solar Dermatitis / Squamous Cell Carcinoma in situ": {
+   "prevention": [
+    "猫の日光性皮膚炎を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。白い耳や鼻は日光で癌になりやすい。日差しの強い時間は窓辺と屋外を避ける。",
+    "No sure way to prevent solar dermatitis / squamous cell carcinoma in situ in cats is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. White ears and noses are prone to sun-induced cancer. Keep the cat away from sunny windows and the outdoors at peak hours."
+   ]
+  },
+  "Meningioma": {
+   "prevention": [
+    "猫の髄膜腫を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent meningioma in cats is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Spinal Cord Lymphoma": {
+   "prevention": [
+    "猫の脊髄リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。猫白血病ウイルスの検査とワクチン、感染猫との分離が、ウイルスによるリンパ腫を減らす。家の中の喫煙も避ける。",
+    "No sure way to prevent spinal cord lymphoma in cats is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Testing and vaccinating for feline leukaemia virus and separating infected cats reduce virus-related lymphoma. Avoid smoking indoors."
+   ]
+  },
+  "Osteosarcoma": {
+   "prevention": [
+    "猫の骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent osteosarcoma in cats is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Iris Melanoma": {
+   "prevention": [
+    "猫の虹彩黒色腫を確実に防ぐ方法は知られていない。目の色の変化、しこり、目の突出、涙や目やになどの変化に気づいたら早めに受診する。目の色や形の変化は写真に残し、大きくなる前に受診する。",
+    "No sure way to prevent iris melanoma in cats is known. See a vet early if you notice a change in eye colour, a lump, a bulging eye or discharge. Photograph any change in colour or shape and see a vet before it grows."
+   ]
+  },
+  "Alimentary Lymphoma": {
+   "prevention": [
+    "猫の消化器型リンパ腫を確実に防ぐ方法は知られていない。続く体重の減少、下痢、吐き気などの変化に気づいたら早めに受診する。慢性の腸炎と似るため、超音波と組織の検査で区別する。",
+    "No sure way to prevent alimentary lymphoma in cats is known. See a vet early if you notice continuing weight loss, diarrhoea or vomiting. Chronic enteritis looks similar, so ultrasound and biopsy are needed to tell them apart."
+   ]
+  },
+  "Mediastinal Lymphoma": {
+   "prevention": [
+    "猫の縦隔型リンパ腫を確実に防ぐ方法は知られていない。息の速さ、咳、食べた物の吐き戻しなどの変化に気づいたら早めに受診する。若い猫では猫白血病ウイルスとの関わりが強い。検査とワクチン、感染猫との分離を行う。",
+    "No sure way to prevent mediastinal lymphoma in cats is known. See a vet early if you notice fast breathing, cough or regurgitation. In young cats it is closely linked with feline leukaemia virus. Test, vaccinate and separate infected cats."
+   ]
+  },
+  "Multicentric Lymphoma": {
+   "prevention": [
+    "猫の多中心型リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。猫白血病ウイルスの検査とワクチン、感染猫との分離が、ウイルスによるリンパ腫を減らす。家の中の喫煙も避ける。",
+    "No sure way to prevent multicentric lymphoma in cats is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Testing and vaccinating for feline leukaemia virus and separating infected cats reduce virus-related lymphoma. Avoid smoking indoors."
+   ]
+  },
+  "Squamous Cell Carcinoma (Oral)": {
+   "prevention": [
+    "猫の口腔扁平上皮癌を確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。家の中でたばこを吸わない。猫の口の癌との関わりが報告されている。口の中を定期的に見る。",
+    "No sure way to prevent squamous cell carcinoma in cats is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Do not smoke indoors; household smoke has been linked with oral cancer in cats. Check the mouth regularly."
+   ]
+  },
+  "Squamous Cell Carcinoma (Cutaneous)": {
+   "prevention": [
+    "猫の皮膚扁平上皮癌を確実に防ぐ方法は知られていない。治らない傷、痂皮、赤くただれた所などの変化に気づいたら早めに受診する。白い耳や鼻は日光で癌になりやすい。日差しの強い時間は窓辺と屋外を避ける。",
+    "No sure way to prevent squamous cell carcinoma in cats is known. See a vet early if you notice a wound that does not heal, crusts or a raw red area. White ears and noses are prone to sun-induced cancer. Keep the cat away from sunny windows and the outdoors at peak hours."
+   ]
+  },
+  "Injection-Site Sarcoma (Fibrosarcoma)": {
+   "prevention": [
+    "必要なワクチンだけを打ち、足の先の方など切除できる場所に注射する。注射の後のしこりは、3か月続く・2cmを超える・1か月たっても大きくなる、のどれかなら組織を調べる。",
+    "Give only the vaccines the cat needs, and inject low on a limb where surgery is possible. Sample a post-injection lump if it lasts three months, exceeds 2 cm, or is still growing after one month."
+   ]
+  },
+  "Mast Cell Tumor (Cutaneous)": {
+   "prevention": [
+    "猫の肥満細胞腫を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent mast cell tumor in cats is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Mast Cell Tumor (Visceral/Splenic)": {
+   "prevention": [
+    "猫の肥満細胞腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、腹部の膨らみなどの変化に気づいたら早めに受診する。腹の中の出血は急に起こる。高齢では腹部の超音波検査を相談する。",
+    "No sure way to prevent mast cell tumor in cats is known. See a vet early if you notice sudden weakness, pale gums or a swollen abdomen. Bleeding inside the abdomen can be sudden. Discuss abdominal ultrasound screening for older animals."
+   ]
+  },
+  "Nasal Tumor (Adenocarcinoma/Lymphoma)": {
+   "prevention": [
+    "猫の鼻腔腫瘍を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。猫白血病ウイルスの検査とワクチン、感染猫との分離が、ウイルスによるリンパ腫を減らす。家の中の喫煙も避ける。",
+    "No sure way to prevent nasal tumor in cats is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Testing and vaccinating for feline leukaemia virus and separating infected cats reduce virus-related lymphoma. Avoid smoking indoors."
+   ]
+  },
+  "Hepatocellular Carcinoma": {
+   "prevention": [
+    "猫の肝細胞癌を確実に防ぐ方法は知られていない。食欲の低下、体重の減少、腹部の膨らみ、黄疸などの変化に気づいたら早めに受診する。症状が出る前に血液検査や超音波で見つかることがある。カビた餌を与えない。",
+    "No sure way to prevent hepatocellular carcinoma in cats is known. See a vet early if you notice poor appetite, weight loss, a swollen abdomen or jaundice. Blood tests or ultrasound may find it before signs appear. Never feed mouldy food."
+   ]
+  },
+  "Pulmonary Carcinoma": {
+   "prevention": [
+    "猫の肺癌を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent pulmonary carcinoma in cats is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Basal Cell Tumor": {
+   "prevention": [
+    "猫の基底細胞腫を確実に防ぐ方法は知られていない。皮膚のしこり、かさぶた、出血などの変化に気づいたら早めに受診する。毛づくろいや体重測定の時に、全身の皮膚を触って確かめる。",
+    "No sure way to prevent basal cell tumor in cats is known. See a vet early if you notice a skin lump, crusts or bleeding. Feel the whole skin during grooming or weighing."
+   ]
+  },
+  "Transitional Cell Carcinoma (Bladder)": {
+   "prevention": [
+    "猫の移行上皮癌を確実に防ぐ方法は知られていない。血の混じる尿、いきみ、何度もする排尿などの変化に気づいたら早めに受診する。抗菌薬で良くならない膀胱炎の症状は、超音波で調べる。",
+    "No sure way to prevent transitional cell carcinoma in cats is known. See a vet early if you notice blood in the urine, straining or frequent urination. When signs of cystitis do not respond to antibiotics, have an ultrasound examination."
+   ]
+  },
+  "Oral Mass / Epulis": {
+   "prevention": [
+    "猫の口腔腫瘤・エプリスを確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。家の中でたばこを吸わない。猫の口の癌との関わりが報告されている。口の中を定期的に見る。",
+    "No sure way to prevent oral mass / epulis in cats is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Do not smoke indoors; household smoke has been linked with oral cancer in cats. Check the mouth regularly."
+   ]
+  },
+  "Intestinal Adenocarcinoma": {
+   "prevention": [
+    "猫の腸管腺癌を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent intestinal adenocarcinoma in cats is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Hemangiosarcoma": {
+   "prevention": [
+    "猫の血管肉腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、赤黒いしこりなどの変化に気づいたら早めに受診する。血管の腫瘍は急に出血する。倒れた後に回復しても、その日のうちに受診する。",
+    "No sure way to prevent hemangiosarcoma in cats is known. See a vet early if you notice sudden weakness, pale gums or a dark red lump. This vascular tumour can bleed suddenly. Even if the animal recovers after collapse, see a vet the same day."
+   ]
+  },
+  "Thymoma": {
+   "prevention": [
+    "猫の胸腺腫を確実に防ぐ方法は知られていない。息の速さ、咳、食べた物の吐き戻しなどの変化に気づいたら早めに受診する。若い猫では猫白血病ウイルスとの関わりが強い。検査とワクチン、感染猫との分離を行う。",
+    "No sure way to prevent thymoma in cats is known. See a vet early if you notice fast breathing, cough or regurgitation. In young cats it is closely linked with feline leukaemia virus. Test, vaccinate and separate infected cats."
+   ]
+  },
+  "Ceruminous Gland Adenocarcinoma": {
+   "prevention": [
+    "猫の耳垢腺腺癌を確実に防ぐ方法は知られていない。片側だけの耳のにおい、耳だれ、出血などの変化に気づいたら早めに受診する。片側だけ治らない外耳炎は、奥のしこりを調べる。",
+    "No sure way to prevent ceruminous gland adenocarcinoma in cats is known. See a vet early if you notice smell, discharge or bleeding from one ear. If otitis persists in one ear, look for a growth deeper in the canal."
+   ]
+  },
+  "Pituitary Tumor": {
+   "prevention": [
+    "猫の下垂体腫瘍を確実に防ぐ方法は知られていない。水を多く飲む、毛が抜ける、目が見えにくい、行動の変化などの変化に気づいたら早めに受診する。ホルモンの病気と脳の症状の両方から疑う。画像検査で確かめる。",
+    "No sure way to prevent pituitary tumor in cats is known. See a vet early if you notice increased drinking, hair loss, poor vision or changed behaviour. Suspect it from either hormonal or brain signs, and confirm by imaging."
+   ]
+  },
+  "Feline Paraneoplastic Alopecia": {
+   "prevention": [
+    "猫傍腫瘍性脱毛症を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent paraneoplastic alopecia in cats is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Feline Splenomegaly": {
+   "prevention": [
+    "脾臓の腫れは、感染、免疫の病気、腫瘍の結果として起こる。ノミを防いでヘモプラズマの感染を減らし、健診で腹部を触ってもらう。",
+    "An enlarged spleen results from infection, immune disease or cancer. Flea control reduces haemoplasma infection; have the abdomen palpated at health visits."
+   ]
+  },
+  "Feline Cutaneous Lymphoma": {
+   "prevention": [
+    "猫皮膚型リンパ腫を確実に防ぐ方法は知られていない。長引くかゆみ、赤い斑、皮膚のしこりなどの変化に気づいたら早めに受診する。皮膚炎の治療で良くならない時は、早めに皮膚の組織を調べる。",
+    "No sure way to prevent cutaneous lymphoma in cats is known. See a vet early if you notice long-lasting itch, red patches or skin nodules. If treatment for dermatitis does not help, have a skin biopsy early."
+   ]
+  },
+  "Feline Fibrosarcoma (Non-Injection Site)": {
+   "prevention": [
+    "必要なワクチンだけを打ち、足の先の方など切除できる場所に注射する。注射の後のしこりは、3か月続く・2cmを超える・1か月たっても大きくなる、のどれかなら組織を調べる。",
+    "Give only the vaccines the cat needs, and inject low on a limb where surgery is possible. Sample a post-injection lump if it lasts three months, exceeds 2 cm, or is still growing after one month."
+   ]
+  },
+  "Feline Thyroid Carcinoma": {
+   "prevention": [
+    "猫甲状腺癌を確実に防ぐ方法は知られていない。首の前のしこり、声の変化、体重の変化などの変化に気づいたら早めに受診する。首の前側を定期的に触り、しこりは小さいうちに調べる。",
+    "No sure way to prevent thyroid carcinoma in cats is known. See a vet early if you notice a lump at the front of the neck, a changed voice or weight change. Feel the front of the neck regularly and have any lump examined while it is small."
+   ]
+  },
+  "Feline Adrenal Tumor": {
+   "prevention": [
+    "猫副腎腫瘍を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。血圧とカリウムの値から見つかることが多い。高齢の猫で高血圧や首を下げる力の弱さがあれば、超音波で副腎を調べる。",
+    "No sure way to prevent adrenal tumor in cats is known. See a vet early if you notice hair loss, increased drinking or weight change. It is often found through blood pressure and potassium values. In an older cat with high blood pressure or a weak, drooping neck, have the adrenals examined by ultrasound."
+   ]
+  },
+  "Feline Pancreatic Adenocarcinoma": {
+   "prevention": [
+    "猫膵腺癌を確実に防ぐ方法は知られていない。食欲の低下、吐き気、体重の減少、黄疸などの変化に気づいたら早めに受診する。症状は膵炎と似る。良くならない時は画像検査を受ける。",
+    "No sure way to prevent pancreatic adenocarcinoma in cats is known. See a vet early if you notice poor appetite, vomiting, weight loss or jaundice. The signs resemble pancreatitis; have imaging if they do not improve."
+   ]
+  },
+  "Feline Pheochromocytoma": {
+   "prevention": [
+    "猫褐色細胞腫を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。血圧とカリウムの値から見つかることが多い。高齢の猫で高血圧や首を下げる力の弱さがあれば、超音波で副腎を調べる。",
+    "No sure way to prevent pheochromocytoma in cats is known. See a vet early if you notice hair loss, increased drinking or weight change. It is often found through blood pressure and potassium values. In an older cat with high blood pressure or a weak, drooping neck, have the adrenals examined by ultrasound."
+   ]
+  },
+  "Feline Orbital Tumor": {
+   "prevention": [
+    "猫眼窩腫瘍を確実に防ぐ方法は知られていない。目の色の変化、しこり、目の突出、涙や目やになどの変化に気づいたら早めに受診する。目の色や形の変化は写真に残し、大きくなる前に受診する。",
+    "No sure way to prevent orbital tumor in cats is known. See a vet early if you notice a change in eye colour, a lump, a bulging eye or discharge. Photograph any change in colour or shape and see a vet before it grows."
+   ]
+  },
+  "Feline Ceruminous Gland Adenoma": {
+   "prevention": [
+    "猫耳垢腺腫を確実に防ぐ方法は知られていない。片側だけの耳のにおい、耳だれ、出血などの変化に気づいたら早めに受診する。片側だけ治らない外耳炎は、奥のしこりを調べる。",
+    "No sure way to prevent ceruminous gland adenoma in cats is known. See a vet early if you notice smell, discharge or bleeding from one ear. If otitis persists in one ear, look for a growth deeper in the canal."
+   ]
+  },
+  "Feline Colonic Neoplasia": {
+   "prevention": [
+    "猫結腸腫瘍を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent colonic neoplasia in cats is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Feline Eyelid Tumor": {
+   "prevention": [
+    "猫眼瞼腫瘍を確実に防ぐ方法は知られていない。目の色の変化、しこり、目の突出、涙や目やになどの変化に気づいたら早めに受診する。目の色や形の変化は写真に残し、大きくなる前に受診する。",
+    "No sure way to prevent eyelid tumor in cats is known. See a vet early if you notice a change in eye colour, a lump, a bulging eye or discharge. Photograph any change in colour or shape and see a vet before it grows."
+   ]
+  },
+  "Feline Hyphema": {
+   "prevention": [
+    "高血圧が目の出血の原因になる。高齢の猫、腎臓病や甲状腺機能亢進症の猫は血圧を定期的に測る。けがを防ぐため室内で飼う。",
+    "High blood pressure can cause bleeding in the eye. Measure it regularly in old cats and in those with kidney disease or hyperthyroidism. Indoor life prevents injury."
+   ]
+  },
+  "Feline Lipoma": {
+   "prevention": [
+    "猫脂肪腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。適正な体重を保つ。脂肪腫と決めつけず、しこりは細い針の検査で確かめる。",
+    "No sure way to prevent lipoma in cats is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. Keep a healthy weight. Do not assume a lump is a lipoma; confirm it with a fine-needle sample."
+   ]
+  },
+  "Feline Liposarcoma": {
+   "prevention": [
+    "猫脂肪肉腫を確実に防ぐ方法は知られていない。皮膚の下の柔らかいしこり、急な大きさの変化などの変化に気づいたら早めに受診する。適正な体重を保つ。脂肪腫と決めつけず、しこりは細い針の検査で確かめる。",
+    "No sure way to prevent liposarcoma in cats is known. See a vet early if you notice a soft lump under the skin or a sudden change in its size. Keep a healthy weight. Do not assume a lump is a lipoma; confirm it with a fine-needle sample."
+   ]
+  },
+  "Feline Melanoma": {
+   "prevention": [
+    "猫悪性黒色腫を確実に防ぐ方法は知られていない。黒いしこり、色の変化、出血などの変化に気づいたら早めに受診する。色のないものもあるため、治らないしこりは色にかかわらず調べる。",
+    "No sure way to prevent melanoma in cats is known. See a vet early if you notice a dark lump, a colour change or bleeding. Some have no pigment, so have any persistent lump examined whatever its colour."
+   ]
+  },
+  "Feline Squamous Cell Carcinoma (Nasal Planum)": {
+   "prevention": [
+    "猫扁平上皮癌を確実に防ぐ方法は知られていない。片側の鼻水、鼻血、顔の変形などの変化に気づいたら早めに受診する。片側だけ続く鼻の症状は、早めに画像検査で調べる。",
+    "No sure way to prevent squamous cell carcinoma in cats is known. See a vet early if you notice discharge from one nostril, nosebleeds or a change in face shape. One-sided nasal signs that persist need early imaging."
+   ]
+  },
+  "Feline Paraneoplastic Syndrome": {
+   "prevention": [
+    "猫傍腫瘍性症候群を確実に防ぐ方法は知られていない。しこり、体重の減少、食欲や元気の低下などの変化に気づいたら早めに受診する。年に1〜2回の健診で体重としこりを確かめる。",
+    "No sure way to prevent paraneoplastic syndrome in cats is known. See a vet early if you notice a lump, weight loss, or a poor appetite and low energy. Have weight and any lumps checked at one or two health visits a year."
+   ]
+  },
+  "Feline Multiple Myeloma": {
+   "prevention": [
+    "猫多発性骨髄腫を確実に防ぐ方法は知られていない。元気のなさ、粘膜の白さ、体重の減少などの変化に気づいたら早めに受診する。猫白血病ウイルスの検査とワクチン、感染猫との分離を行う。",
+    "No sure way to prevent multiple myeloma in cats is known. See a vet early if you notice lethargy, pale gums or weight loss. Test and vaccinate for feline leukaemia virus and separate infected cats."
+   ]
+  },
+  "Feline Histiocytic Sarcoma": {
+   "prevention": [
+    "猫組織球性肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent histiocytic sarcoma in cats is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Feline Leiomyosarcoma": {
+   "prevention": [
+    "猫平滑筋肉腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent leiomyosarcoma in cats is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Feline Gastrointestinal Stromal Tumor (GIST)": {
+   "prevention": [
+    "猫消化管間質腫瘍を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent gastrointestinal stromal tumor in cats is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Feline Choroid Plexus Tumor": {
+   "prevention": [
+    "猫脈絡叢腫瘍を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent choroid plexus tumor in cats is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Feline Chondrosarcoma": {
+   "prevention": [
+    "猫軟骨肉腫を確実に防ぐ方法は知られていない。続く足の痛み、硬い腫れ、軽い力での骨折などの変化に気づいたら早めに受診する。痛み止めで良くなっても戻る足の痛みは、早めにX線で調べる。",
+    "No sure way to prevent chondrosarcoma in cats is known. See a vet early if you notice persistent lameness, a hard swelling or a fracture after little force. If lameness returns after pain relief, have radiographs early."
+   ]
+  },
+  "Feline Hemangiopericytoma": {
+   "prevention": [
+    "猫血管周皮腫を確実に防ぐ方法は知られていない。皮膚の下のしこり、大きさの変化、足を引きずる様子などの変化に気づいたら早めに受診する。しこりは大きさと見つけた日を記録し、大きくなる時は早く組織を調べる。",
+    "No sure way to prevent hemangiopericytoma in cats is known. See a vet early if you notice a lump under the skin, a change in size or lameness. Record the size of a lump and the date you found it, and have it sampled early if it grows."
+   ]
+  },
+  "Feline Insulinoma-Related Hypoglycemia": {
+   "prevention": [
+    "猫インスリノーマ関連低血糖を確実に防ぐ方法は知られていない。ふらつき、後ろ足の弱さ、よだれ、けいれんなどの変化に気づいたら早めに受診する。低血糖の症状である。絶食を長くせず、疑う時は血糖値を測る。",
+    "No sure way to prevent insulinoma-related hypoglycemia in cats is known. See a vet early if you notice wobbliness, weak hind legs, drooling or seizures. These are signs of low blood sugar. Avoid long fasting and have blood glucose measured when it is suspected."
+   ]
+  },
+  "Feline Oral Squamous Cell Carcinoma (Sublingual)": {
+   "prevention": [
+    "猫口腔扁平上皮癌を確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。家の中でたばこを吸わない。猫の口の癌との関わりが報告されている。口の中を定期的に見る。",
+    "No sure way to prevent oral squamous cell carcinoma in cats is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Do not smoke indoors; household smoke has been linked with oral cancer in cats. Check the mouth regularly."
+   ]
+  },
+  "Nasal Lymphoma": {
+   "prevention": [
+    "猫の鼻腔リンパ腫を確実に防ぐ方法は知られていない。片側の鼻水、鼻血、いびきのような呼吸などの変化に気づいたら早めに受診する。鼻炎の治療で良くならない時は、画像と組織の検査に進む。",
+    "No sure way to prevent nasal lymphoma in cats is known. See a vet early if you notice discharge from one nostril, nosebleeds or snoring breaths. If treatment for rhinitis does not help, move on to imaging and a biopsy."
+   ]
+  },
+  "Large Granular Lymphocyte Lymphoma": {
+   "prevention": [
+    "猫の大顆粒リンパ球リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。猫白血病ウイルスの検査とワクチン、感染猫との分離が、ウイルスによるリンパ腫を減らす。家の中の喫煙も避ける。",
+    "No sure way to prevent large granular lymphocyte lymphoma in cats is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Testing and vaccinating for feline leukaemia virus and separating infected cats reduce virus-related lymphoma. Avoid smoking indoors."
+   ]
+  },
+  "Oral Melanoma": {
+   "prevention": [
+    "猫の口腔メラノーマを確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。家の中でたばこを吸わない。猫の口の癌との関わりが報告されている。口の中を定期的に見る。",
+    "No sure way to prevent oral melanoma in cats is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Do not smoke indoors; household smoke has been linked with oral cancer in cats. Check the mouth regularly."
+   ]
+  },
+  "Apocrine Gland Adenocarcinoma": {
+   "prevention": [
+    "猫のアポクリン腺癌を確実に防ぐ方法は知られていない。肛門の横の腫れ、便のしにくさ、水を多く飲むなどの変化に気づいたら早めに受診する。健診のたびに肛門の周りと肛門嚢を触って確かめる。",
+    "No sure way to prevent apocrine gland adenocarcinoma in cats is known. See a vet early if you notice a swelling beside the anus, difficulty passing stool or increased drinking. Have the anal area and anal sacs checked by touch at every health visit."
+   ]
+  },
+  "Bronchogenic Carcinoma": {
+   "prevention": [
+    "猫の気管支原発性癌を確実に防ぐ方法は知られていない。咳、息の速さ、疲れやすさなどの変化に気づいたら早めに受診する。たばこの煙とほこりを避ける。効果は十分に確かめられていないが、気道の負担は減る。",
+    "No sure way to prevent bronchogenic carcinoma in cats is known. See a vet early if you notice cough, fast breathing or tiring easily. Avoid tobacco smoke and dust. Protection against cancer is unproven, but it reduces irritation of the airways."
+   ]
+  },
+  "Thymic Lymphoma": {
+   "prevention": [
+    "猫の胸腺リンパ腫を確実に防ぐ方法は知られていない。息の速さ、咳、食べた物の吐き戻しなどの変化に気づいたら早めに受診する。若い猫では猫白血病ウイルスとの関わりが強い。検査とワクチン、感染猫との分離を行う。",
+    "No sure way to prevent thymic lymphoma in cats is known. See a vet early if you notice fast breathing, cough or regurgitation. In young cats it is closely linked with feline leukaemia virus. Test, vaccinate and separate infected cats."
+   ]
+  },
+  "Thymic Carcinoma": {
+   "prevention": [
+    "猫の胸腺癌を確実に防ぐ方法は知られていない。息の速さ、咳、食べた物の吐き戻しなどの変化に気づいたら早めに受診する。若い猫では猫白血病ウイルスとの関わりが強い。検査とワクチン、感染猫との分離を行う。",
+    "No sure way to prevent thymic carcinoma in cats is known. See a vet early if you notice fast breathing, cough or regurgitation. In young cats it is closely linked with feline leukaemia virus. Test, vaccinate and separate infected cats."
+   ]
+  },
+  "Hepatic Lymphoma": {
+   "prevention": [
+    "猫の肝臓リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。猫白血病ウイルスの検査とワクチン、感染猫との分離が、ウイルスによるリンパ腫を減らす。家の中の喫煙も避ける。",
+    "No sure way to prevent hepatic lymphoma in cats is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Testing and vaccinating for feline leukaemia virus and separating infected cats reduce virus-related lymphoma. Avoid smoking indoors."
+   ]
+  },
+  "Splenic Mast Cell Tumor": {
+   "prevention": [
+    "猫の脾臓肥満細胞腫を確実に防ぐ方法は知られていない。急な元気のなさ、粘膜の白さ、腹部の膨らみなどの変化に気づいたら早めに受診する。腹の中の出血は急に起こる。高齢では腹部の超音波検査を相談する。",
+    "No sure way to prevent splenic mast cell tumor in cats is known. See a vet early if you notice sudden weakness, pale gums or a swollen abdomen. Bleeding inside the abdomen can be sudden. Discuss abdominal ultrasound screening for older animals."
+   ]
+  },
+  "Intestinal Mast Cell Tumor": {
+   "prevention": [
+    "猫の腸管肥満細胞腫を確実に防ぐ方法は知られていない。吐き気、体重の減少、黒い便、食欲の低下などの変化に気づいたら早めに受診する。治療をしても続く胃腸の症状は、画像検査や内視鏡で調べる。",
+    "No sure way to prevent intestinal mast cell tumor in cats is known. See a vet early if you notice vomiting, weight loss, black stool or a poor appetite. When digestive signs continue despite treatment, investigate with imaging or endoscopy."
+   ]
+  },
+  "Meningioma (Convexity Type)": {
+   "prevention": [
+    "猫の髄膜腫を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent meningioma in cats is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Meningioma (Skull Base Type)": {
+   "prevention": [
+    "猫の髄膜腫を確実に防ぐ方法は知られていない。けいれん、ふらつき、足の麻痺、性格の変化などの変化に気づいたら早めに受診する。年をとってから初めて起きたけいれんや麻痺は、早めに画像検査を受ける。",
+    "No sure way to prevent meningioma in cats is known. See a vet early if you notice seizures, loss of balance, weakness of the legs or a change in temperament. A first seizure or new weakness in an older animal deserves early imaging."
+   ]
+  },
+  "Feline Iris Melanosis": {
+   "prevention": [
+    "防ぐ方法は知られていない。虹彩の色の範囲を写真に残し、広がる、盛り上がる、瞳の形が変わる時は眼科で調べる。",
+    "No prevention is known. Photograph the pigmented area, and have the eye examined if it spreads, thickens or changes the shape of the pupil."
+   ]
+  },
+  "Feline Vaccine-Associated Sarcoma (Non-Injection Site)": {
+   "prevention": [
+    "必要なワクチンだけを打ち、足の先の方など切除できる場所に注射する。注射の後のしこりは、3か月続く・2cmを超える・1か月たっても大きくなる、のどれかなら組織を調べる。",
+    "Give only the vaccines the cat needs, and inject low on a limb where surgery is possible. Sample a post-injection lump if it lasts three months, exceeds 2 cm, or is still growing after one month."
+   ]
+  },
+  "Feline Oral Eosinophilic Granuloma": {
+   "prevention": [
+    "猫口腔好酸球性肉芽腫を確実に防ぐ方法は知られていない。口のにおい、よだれ、食べこぼし、歯のぐらつきなどの変化に気づいたら早めに受診する。家の中でたばこを吸わない。猫の口の癌との関わりが報告されている。口の中を定期的に見る。",
+    "No sure way to prevent oral eosinophilic granuloma in cats is known. See a vet early if you notice bad breath, drooling, dropping food or loose teeth. Do not smoke indoors; household smoke has been linked with oral cancer in cats. Check the mouth regularly."
+   ]
+  },
+  "Feline Retroperitoneal Lymphoma": {
+   "prevention": [
+    "猫後腹膜リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。猫白血病ウイルスの検査とワクチン、感染猫との分離が、ウイルスによるリンパ腫を減らす。家の中の喫煙も避ける。",
+    "No sure way to prevent retroperitoneal lymphoma in cats is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Testing and vaccinating for feline leukaemia virus and separating infected cats reduce virus-related lymphoma. Avoid smoking indoors."
+   ]
+  },
+  "Feline Splenic Lymphoma": {
+   "prevention": [
+    "猫脾臓リンパ腫を確実に防ぐ方法は知られていない。リンパ節の腫れ、体重の減少、食欲の低下などの変化に気づいたら早めに受診する。猫白血病ウイルスの検査とワクチン、感染猫との分離が、ウイルスによるリンパ腫を減らす。家の中の喫煙も避ける。",
+    "No sure way to prevent splenic lymphoma in cats is known. See a vet early if you notice swollen lymph nodes, weight loss or a poor appetite. Testing and vaccinating for feline leukaemia virus and separating infected cats reduce virus-related lymphoma. Avoid smoking indoors."
+   ]
+  },
+  "Feline Primary Hyperaldosteronism (Conn's Syndrome)": {
+   "prevention": [
+    "猫原発性高アルドステロン症を確実に防ぐ方法は知られていない。毛が抜ける、水を多く飲む、体重の変化などの変化に気づいたら早めに受診する。血圧とカリウムの値から見つかることが多い。高齢の猫で高血圧や首を下げる力の弱さがあれば、超音波で副腎を調べる。",
+    "No sure way to prevent primary hyperaldosteronism in cats is known. See a vet early if you notice hair loss, increased drinking or weight change. It is often found through blood pressure and potassium values. In an older cat with high blood pressure or a weak, drooping neck, have the adrenals examined by ultrasound."
+   ]
+  },
+  "Cardiovascular Neoplasia (Cat)": {
+   "prevention": [
+    "猫の心血管系腫瘍を確実に防ぐ方法は知られていない。疲れやすさ、失神、息の速さ、腹部の膨らみなどの変化に気づいたら早めに受診する。失神や腹水があれば、心エコーで調べる。",
+    "No sure way to prevent cardiovascular neoplasia in cats is known. See a vet early if you notice tiring easily, fainting, fast breathing or a swollen abdomen. Have an echocardiogram if there is fainting or abdominal fluid."
+   ]
+  },
+  "Cardiovascular Infectious Disease (Cat)": {
+   "prevention": [
+    "歯周病と皮膚の傷を放置しない。ノミを防いでバルトネラの感染を減らす。血管の留置針は清潔に扱い、長く入れたままにしない。",
+    "Do not leave dental disease or skin wounds untreated. Flea control reduces Bartonella infection. Handle intravenous catheters cleanly and do not leave them in longer than needed."
+   ]
+  },
+  "Cardiovascular Viral Disease (Cat)": {
+   "prevention": [
+    "基本のワクチンを予定どおりに打ち、猫白血病と猫免疫不全のウイルスを検査する。感染猫と分けて飼い、室内で暮らさせる。",
+    "Keep core vaccines up to date and test for feline leukaemia and immunodeficiency viruses. House infected cats separately and keep cats indoors."
    ]
   }
  }

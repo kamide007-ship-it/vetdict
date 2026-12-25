@@ -47,3 +47,49 @@ def test_bird_goitre_iodine_dose_and_drugs(species):
                 assert not OLD_LUGOL.search(text), (name, lang)
             if re.search(r"Goit|Iodine", name):
                 assert not re.search(r"メチマゾール|methimazole", text, re.IGNORECASE), (name, lang)
+
+
+NOT_REPRODUCTIVE = re.compile(r"Osteosarcoma|Lymphoma|Melanoma|Hemangiosarcoma|Fibrosarcoma|Acromegaly|Thymoma")
+
+
+@pytest.mark.parametrize("species", ["cat", "rabbit", "ferret", "hedgehog", "hamster", "horse", "guinea_pig", "dog"])
+def test_neutering_is_not_advised_against_unrelated_tumours(species):
+    assert not [
+        get_text(d, "name", "en")
+        for d in load_species(species)
+        if NOT_REPRODUCTIVE.search(get_text(d, "name", "en")) and "早期避妊" in get_text(d, "prevention", "ja")
+    ]
+
+
+@pytest.mark.parametrize("species", ["bird", "parakeet", "parrot"])
+def test_birds_do_not_get_dog_and_cat_endocrine_drugs(species):
+    """Trilostane may be named only to say that no dose is established in birds."""
+    dose = re.compile(
+        r"(トリロスタン|trilostane|メチマゾール|methimazole|DOCP)[^。.]{0,40}\d+(\.\d+)? ?-?\d* ?mg", re.I
+    )
+    for disease in load_species(species):
+        for lang in ("ja", "en"):
+            assert not dose.search(get_text(disease, "treatment", lang)), (get_text(disease, "name", "en"), lang)
+
+
+@pytest.mark.parametrize("species", ["horse", "hamster"])
+def test_heart_defects_are_not_explained_as_cardiomyopathy(species):
+    assert not [
+        get_text(d, "name", "en")
+        for d in load_species(species)
+        if "HCMでは心筋肥厚" in get_text(d, "pathophysiology", "ja")
+        and not re.search(r"cardiomyopathy", get_text(d, "name", "en"), re.I)
+    ]
+
+
+def test_adrenal_disease_is_not_called_a_renal_condition():
+    for species in ("rabbit", "ferret", "hedgehog", "guinea_pig", "chinchilla", "bird", "parakeet", "parrot"):
+        for disease in load_species(species):
+            if "Adrenal" in get_text(disease, "name", "en"):
+                assert "renal condition affecting kidney" not in get_text(disease, "description", "en")
+
+
+def test_dog_atrial_fibrillation_diltiazem_dose_agrees_in_both_languages():
+    (entry,) = [d for d in load_species("dog") if get_text(d, "name", "en") == "Atrial Fibrillation"]
+    assert "0.5-1.5 mg/kg PO q8h" in get_text(entry, "treatment", "ja")
+    assert "0.5-1.5 mg/kg PO q8h" in get_text(entry, "treatment", "en")
