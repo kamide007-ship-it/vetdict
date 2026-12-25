@@ -89,8 +89,8 @@ _p(
         "Cases due to tartar and periodontal disease improve with dental treatment. Self-trauma from pawing at the mouth during insulinoma hypoglycaemia, or uraemic ulcers, follow the course of the underlying disease. Oral squamous cell carcinoma has a poor prognosis.",
     ),
     hedgehog=(
-        "歯周病による例は、歯石の除去や抜歯で良くなる。ハリネズミでは口の扁平上皮癌が多く、初めは口内炎に見える。治療しても腫れや出血が続く時は組織の検査が要り、癌であれば予後は悪い。",
-        "Periodontal cases improve with scaling or extraction. Oral squamous cell carcinoma is common in hedgehogs and first looks like stomatitis. Swelling or bleeding that persists despite treatment calls for tissue sampling; if it is carcinoma the prognosis is poor.",
+        "歯周病による例は、歯石の除去や抜歯で良くなる。ハリネズミの口のしこりは、歯肉の増殖や慢性の炎症が多いが、扁平上皮癌のこともあり、見た目では区別しにくい。治療しても腫れや出血が続く時は組織の検査が要り、癌であれば予後は悪い。",
+        "Periodontal cases improve with scaling or extraction. Oral masses in hedgehogs are often gingival hyperplasia or chronic inflammation, but some are squamous cell carcinoma and look alike. Swelling or bleeding that persists despite treatment calls for tissue sampling; if it is carcinoma the prognosis is poor.",
     ),
     sugar_glider=(
         "甘い餌に偏った食事と歯石が背景にある例は、食事の見直しと歯科処置で改善する。顎の骨まで感染が及んだ例は、治療が長く予後は慎重。食べられない時間が続くと、低血糖で急に弱る。",
@@ -158,8 +158,8 @@ _p(
         "Lymphoma, insulinoma, adrenal disease or cardiomyopathy is often behind it. Hind-limb weakness due to insulinoma hypoglycaemia improves with treatment. In advanced lymphoma, recovery of muscle is unlikely.",
     ),
     hedgehog=(
-        "ふらつき症候群（脱髄性の神経の病気）による例は進行性で、治す方法がなく、多くは発症から1〜2年以内に亡くなる。椎間板の病気、腫瘍、低体温による冬眠様の状態は見通しが違うため、区別が大切。",
-        "In wobbly hedgehog syndrome, a demyelinating disease, wasting is progressive, there is no cure and most die within one to two years of onset. Disc disease, tumours and torpor from cold have a different outlook, so they must be told apart.",
+        "ふらつき症候群（脱髄性の神経の病気）による例は進行性で、治す方法がない。34頭の調査では、発症から安楽死までの中央値は約50日で、治療による延命は確かめられていない。椎間板の病気、腫瘍、低体温による冬眠様の状態は見通しが違うため、区別が大切。",
+        "In wobbly hedgehog syndrome, a demyelinating disease, wasting is progressive and there is no cure. In a series of 34 hedgehogs the median time from onset to euthanasia was about 50 days, and no treatment was shown to prolong survival. Disc disease, tumours and torpor from cold have a different outlook, so they must be told apart.",
     ),
     degu=(
         "歯の不正咬合と糖尿病が二つの大きな原因。歯が原因なら、処置で食べられる間は体重を保てる。糖尿病が原因なら、糖の多い餌をやめて初めて減少が止まる。両方ある例の予後は慎重。",

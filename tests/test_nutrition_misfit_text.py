@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts" / "template_elimination"))
 
 from clinical_fields_generator import resolve_true_category  # noqa: E402
-from fix_misapplied_nutrition import FIELDS, has_template  # noqa: E402
+from fix_misapplied_nutrition import EN_GENERIC_PREFIXES, FIELDS, has_template  # noqa: E402
 from nutrition_misfit_prognosis import PROGNOSIS  # noqa: E402
 from nutrition_misfit_texts import TARGETS, TEXTS, lookup  # noqa: E402
 
@@ -36,6 +36,18 @@ def test_stored_reviewed_fields_carry_no_nutrition_template():
             seen += 1
             bad += _hits(entry.get, species, texts, True)
     assert seen >= 99
+    assert not bad
+
+
+def test_english_follows_the_reviewed_japanese():
+    """No English boilerplate may stay next to a Japanese text that was rewritten."""
+    bad = []
+    for entry in DATA:
+        texts = lookup(str(entry.get("name") or ""), str(entry.get("species", "")).lower().replace(" ", "_"))
+        for field, key in FIELDS.items():
+            follows = key in texts and entry.get(f"{field}_ja") == texts[key][0]
+            if follows and str(entry.get(field) or "").startswith(EN_GENERIC_PREFIXES):
+                bad.append((entry["species"], entry["name"], field))
     assert not bad
 
 

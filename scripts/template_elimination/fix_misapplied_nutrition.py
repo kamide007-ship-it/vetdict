@@ -45,6 +45,16 @@ SIGNATURES = (
     "deficiency, excess or imbalance of essential nutrients",
 )
 EN_PREVENTION_SIGNATURE = "species-specific nutritional requirements"
+# English boilerplate that stayed behind when only the Japanese text was fixed.
+EN_GENERIC_PREFIXES = (
+    "Prevention of nutritional diseases requires",
+    "The pathophysiology of nutritional diseases",
+    "Prevention includes appropriate husbandry (proper diet",
+    "Maintain appropriate husbandry, balanced nutrition",
+    "Prevention of metabolic and endocrine diseases involves",
+    "Prevention of feather follicle cyst (chronic) includes appropriate",
+    "Clinical signs of ",
+)
 CAUSE_FILLER = "適切な診断と治療管理が重要である"
 
 
@@ -71,6 +81,9 @@ def fix_entry(entry: dict) -> list[str]:
         en_bad = has_template(field, entry.get(field))
         if field == "causes" and en_bad and CAUSE_FILLER in str(entry.get("causes_ja") or ""):
             ja_bad = True
+        # The Japanese is ours: the English must say the same thing, not boilerplate.
+        if (ja_bad or entry.get(f"{field}_ja") == ja) and str(entry.get(field) or "").startswith(EN_GENERIC_PREFIXES):
+            en_bad = True
         for name, bad, text in ((f"{field}_ja", ja_bad, ja), (field, en_bad, en)):
             if bad and entry.get(name) != text:
                 entry[name] = text
