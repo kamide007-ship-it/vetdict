@@ -20,6 +20,7 @@ from flask_cors import CORS
 from werkzeug.exceptions import NotFound as WerkzeugNotFound
 
 from api.debug_config import is_debug_mode_enabled
+from api.disease_count import disease_count_label
 
 # ---------------------------------------------------------------------------
 # Logging
@@ -38,6 +39,8 @@ BUILD = "2026-03-07"
 # ---------------------------------------------------------------------------
 app = Flask(__name__, static_folder=None, template_folder=str(Path(__file__).resolve().parent.parent / "templates"))
 app.config["DEBUG"] = is_debug_mode_enabled()
+# templates/index.html is shared with vetdict_api and calls this helper.
+app.jinja_env.globals["disease_count_label"] = disease_count_label
 app.config["MAX_CONTENT_LENGTH"] = 16 * 1024 * 1024  # 16 MB
 _secret = os.getenv("SECRET_KEY") or os.getenv("FLASK_SECRET_KEY")
 if not _secret:
