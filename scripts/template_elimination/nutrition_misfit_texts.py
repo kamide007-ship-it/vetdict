@@ -10,6 +10,9 @@ draft texts for review by a veterinarian.
 
 from __future__ import annotations
 
+import json
+from pathlib import Path
+
 from nutrition_misfit_prognosis import PROGNOSIS  # noqa: I001
 
 Pair = tuple[str, str]
@@ -1259,9 +1262,42 @@ STORED_ALIASES = {
 }
 
 
+# Second batch: texts checked against veterinary sources, kept as data.
+# "revise" replaces texts above; "add" covers entries that still had the template.
+_BATCH2 = json.loads((Path(__file__).with_name("nutrition_texts_batch2.json")).read_text(encoding="utf-8"))
+SUPERSEDED: dict[str, str] = {}  # old stored text -> its replacement
+for _key, _fields in _BATCH2["revise"].items():
+    for _field, _pair in _fields.items():
+        if _field in TEXTS[_key]:
+            SUPERSEDED.update(zip(TEXTS[_key][_field], _pair, strict=True))
+        TEXTS[_key][_field] = (_pair[0], _pair[1])
+ADDED: dict[tuple[str, str], dict[str, Pair]] = {
+    (item["name"], species): {k: (v[0], v[1]) for k, v in item["texts"].items()}
+    for item in _BATCH2["add"]
+    for species in item["species"]
+}
+# Prognoses written for one species; keyed by the full stored name.
+SPECIES_PROGNOSIS: dict[tuple[str, str], Pair] = {
+    (item["name"], item["species"]): (item["P"][0], item["P"][1]) for item in _BATCH2["species_prognosis"]
+}
+# Corrections from the independent check against sources; these win over everything above.
+FINAL: dict[tuple[str, str], dict[str, Pair]] = {
+    (item["name"], item["species"]): {k: (v[0], v[1]) for k, v in item["texts"].items()} for item in _BATCH2["final"]
+}
+
+
 def lookup(name: str, species: str) -> dict[str, Pair]:
-    """Texts for a disease: species-specific, then class-specific, then general."""
+    """Texts for a disease; the second batch fills fields the first left open."""
     base = STORED_ALIASES.get((species, name), name).split("(")[0].strip()
+    texts = {**ADDED.get((base, species), {}), **_first_batch(base, species)}
+    own = SPECIES_PROGNOSIS.get((name, species))
+    if own:
+        texts["P"] = own
+    return {**texts, **FINAL.get((name, species), {})}
+
+
+def _first_batch(base: str, species: str) -> dict[str, Pair]:
+    """First-batch texts: species-specific, then class-specific, then general."""
     if species not in TARGETS.get(base, ()):
         return {}
     for key in (f"{base}|{species}", f"{base}|{SPECIES_CLASS.get(species, '-')}", base):

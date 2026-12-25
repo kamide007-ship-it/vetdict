@@ -1536,7 +1536,7 @@ DISEASES: List[Dict[str, Any]] = [
         "pathophysiology": "The pathological process involves tissue injury, inflammatory response, and progressive functional impairment. Without intervention, compensatory mechanisms may be overwhelmed, leading to clinical deterioration.",
         "pathophysiology_ja": "甲状腺機能低下症はオウムにおける代謝・内分泌疾患である。基礎病態はホルモンのフィードバックループ、酵素活性、または基質代謝の調節障害を伴う。循環ホルモン、電解質、代謝中間体のバランス異常が複数の臓器系にわたる細胞機能に影響を及ぼす。代償機構が一時的に恒常性を維持するが、最終的に代償不全に陥り、進行性の臨床的悪化と多臓器への影響を引き起こす。",
         "treatment": "Appropriate treatment based on specific diagnosis, supportive care, dietary optimization, environmental management, and regular follow-up monitoring.",
-        "treatment_ja": "鳥類の真の甲状腺機能低下症は稀。甲状腺腫（ヨウ素欠乏性、セキセイインコに多い）が圧倒的に多く、経口ヨウ素補給（Lugol液 1滴/30 mL水、2週間）で改善する。真の機能低下症診断時はレボチロキシン 0.02 mg/kg q12-24hを試用（鳥種別データ限定）。支持療法（鳥類）: 保温28-30℃（重症は30-32℃）、皮下/骨内輸液 50-100 mL/kg/日 （温乳酸リンゲルまたはノルモソルR）、強制給餌（Emeraid Omnivore/Carnivoreなど 20-30 mL/kg q4-6h）、酸素分圧40%以下を維持しつつ呼吸補助。",
+        "treatment_ja": "鳥類の真の甲状腺機能低下症は稀。甲状腺腫（ヨウ素欠乏性、セキセイインコに多い）が圧倒的に多く、経口ヨウ素補給（Lugol液を飲水250 mLに1滴、食事を切り替えて症状が消えるまで）で改善する。真の機能低下症診断時はレボチロキシン 0.02 mg/kg q12-24hを試用（鳥種別データ限定）。支持療法（鳥類）: 保温28-30℃（重症は30-32℃）、皮下/骨内輸液 50-100 mL/kg/日 （温乳酸リンゲルまたはノルモソルR）、強制給餌（Emeraid Omnivore/Carnivoreなど 20-30 mL/kg q4-6h）、酸素分圧40%以下を維持しつつ呼吸補助。",
         "prevention": "Prevention includes appropriate husbandry, balanced nutrition, regular veterinary examinations, stress reduction, and prompt treatment of early signs of illness.",
         "prevention_ja": "甲状腺機能低下症の予防には適切な食事設計、血液検査を含む定期的な健康モニタリング、健康体重の維持、過剰なおやつや不適切な食事の回避、無症候性変化の早期発見時の迅速な介入が含まれる。",
         "prognosis": "Generally good to fair with appropriate treatment and follow-up care. Prognosis improves with early diagnosis and owner compliance.",
