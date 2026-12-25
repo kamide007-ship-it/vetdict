@@ -1,0 +1,115 @@
+{
+  "name": "VetDict — 週次診断精度ダイジェスト (feedback-export → Claude → メール)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            { "field": "cronExpression", "expression": "37 8 * * 1" }
+          ]
+        }
+      },
+      "id": "sched-weekly",
+      "name": "毎週月曜 08:37",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [0, 0]
+    },
+    {
+      "parameters": {
+        "url": "https://vetdict.info/api/n8n/feedback-export?days=7&limit=1000",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": { "timeout": 30000 }
+      },
+      "id": "http-export",
+      "name": "VetDict feedback-export",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [220, 0],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_ME",
+          "name": "VetDict shared secret — Header名: X-VetDict-Token / 値: RenderのN8N_SHARED_SECRETと同じ"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// feedback-export の集計を Claude 向けの分析プロンプトに変換する。\nconst d = $json;\nconst s = d.summary || {};\nconst missed = (s.top_missed || []).map((m) =>\n  `- [${m.species}] ${m.diagnosis_ja || m.diagnosis} (確定${m.count}件, 平均ランク: ${m.avg_rank == null ? '候補外' : m.avg_rank}, 症状例: ${(m.example_symptoms || []).join(', ')})`\n).join('\\n');\n\nconst prompt = [\n  'あなたは獣医臨床意思決定支援ツール VetDict の診断精度アナリストです。',\n  '以下は過去7日間に獣医師が「この疾患で確定した」と記録した症例フィードバックの集計です。',\n  '',\n  `総フィードバック件数: ${d.total}`,\n  `確定診断がランク1だった割合 (rank1_rate): ${s.rank1_rate == null ? 'データ不足' : s.rank1_rate}`,\n  `種別件数: ${JSON.stringify(s.by_species || {})}`,\n  '',\n  '取りこぼし（確定診断が候補の上位3位に入らなかった症例）:',\n  missed || '(なし)',\n  '',\n  '次の形式で日本語の週次ダイジェストを作成してください:',\n  '1) 今週のサマリー（精度の状態を2-3文で）',\n  '2) 取りこぼし上位それぞれについて: 考えられる原因の仮説（症状エイリアスの欠落 / 症状セットの不足 / 有病率tierの不整合 など、VetDictの改善手順の語彙で）と、具体的な改善候補',\n  '3) 今週レビューすべき改善候補トップ3（優先順位つき）',\n  '重要: 全ての提案は獣医師によるレビューを前提とした「候補」であり、データが少ない場合はその旨を明記すること。件数1-2件の項目から一般化しないこと。',\n].join('\\n');\n\nreturn [{\n  json: {\n    claude_request: {\n      model: 'claude-opus-5-6',\n      max_tokens: 8000,\n      output_config: { effort: 'high' },\n      fallbacks: 'default',\n      messages: [{ role: 'user', content: prompt }],\n    },\n  },\n}];"
+      },
+      "id": "code-prompt",
+      "name": "Build analysis prompt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [440, 0]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.anthropic.com/v1/messages",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "anthropic-version", "value": "2023-06-01" },
+            { "name": "anthropic-beta", "value": "server-side-fallback-2026-07-01" }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.claude_request) }}",
+        "options": { "timeout": 300000 }
+      },
+      "id": "http-claude-digest",
+      "name": "Claude Messages API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [660, 0],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "REPLACE_ME",
+          "name": "Anthropic API key — Header名: x-api-key / 値: platform.claude.com で発行したAPIキー"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "const r = $json;\nconst text = r.stop_reason === 'refusal'\n  ? 'AIが回答を控えました。今週は手動でエクスポートを確認してください。'\n  : (r.content || []).filter((b) => b.type === 'text').map((b) => b.text).join('\\n').trim();\nreturn [{ json: { digest: text } }];"
+      },
+      "id": "code-format",
+      "name": "Format digest",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [880, 0]
+    },
+    {
+      "parameters": {
+        "fromEmail": "REPLACE_ME@example.com",
+        "toEmail": "REPLACE_ME@example.com",
+        "subject": "VetDict 週次診断精度ダイジェスト",
+        "emailFormat": "text",
+        "text": "={{ $json.digest }}",
+        "options": {}
+      },
+      "id": "email-send",
+      "name": "Send Email (SMTP)",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 2.1,
+      "position": [1100, 0],
+      "credentials": {
+        "smtp": { "id": "REPLACE_ME", "name": "SMTP (お使いのメールプロバイダ)" }
+      }
+    }
+  ],
+  "connections": {
+    "毎週月曜 08:37": { "main": [[{ "node": "VetDict feedback-export", "type": "main", "index": 0 }]] },
+    "VetDict feedback-export": { "main": [[{ "node": "Build analysis prompt", "type": "main", "index": 0 }]] },
+    "Build analysis prompt": { "main": [[{ "node": "Claude Messages API", "type": "main", "index": 0 }]] },
+    "Claude Messages API": { "main": [[{ "node": "Format digest", "type": "main", "index": 0 }]] },
+    "Format digest": { "main": [[{ "node": "Send Email (SMTP)", "type": "main", "index": 0 }]] }
+  },
+  "settings": { "executionOrder": "v1" },
+  "meta": { "templateCredsSetupCompleted": false }
+}

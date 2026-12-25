@@ -3549,6 +3549,11 @@ function renderResults(data){
   html+=`</div>`;
 
   if(tests.length){html+=`<div style="margin-top:16px"><strong style="font-size:.86rem">${t("dtRecTestList")}</strong><ul class="test-list">${tests.map(x=>{let label;if(typeof x==="string"){label=humanizeTestId(x);}else{label=currentLang==="ja"?(x.name_ja||x.name_en||x.name||x.id):(x.name_en||x.name||x.name_ja||x.id);}const priority=x.priority?` <span style="color:var(--gray-500);font-size:.75rem">[${escapeHtml(x.priority)}]</span>`:"";return`<li>\u{1F52C} ${escapeHtml(label)}${priority}</li>`;}).join("")}</ul></div>`;}
+  /* n8n×AI: 結果セット全体へのセカンドオピニオン（サーバー構成時のみ表示） */
+  if(diseases.length){
+    html+=_aiSecondOpinionBlock("checker",currentSpecies||"dog",[...selectedSymptoms],
+      diseases.slice(0,5).map(d=>({name:d.name||"",name_ja:d.name_ja||"",confidence:(d.match_percent!=null?d.match_percent:(d.confidence_percent!=null?d.confidence_percent:null))})));
+  }
   html+=`<div id="commonDiseasesArea"></div><div id="breedEcologyArea"></div>`;
   area.innerHTML="";
   area.appendChild(createResultsDisclaimer());
@@ -3570,6 +3575,11 @@ function renderResults(data){
     /* Cache-rendered related-drug chips carry no per-node listeners — delegate. */
     const tChip=e.target.closest(".treatment-drug-chip");
     if(tChip){e.preventDefault();navigateToDrug(tChip.dataset.drug,{landDose:true});return;}
+    /* n8n×AI: second-opinion button + case-feedback chip (第84弾). */
+    const soBtn=e.target.closest(".ai-so-btn");
+    if(soBtn){e.preventDefault();runAiSecondOpinion(soBtn);return;}
+    const fbBtn=e.target.closest(".case-fb-btn");
+    if(fbBtn){e.preventDefault();handleCaseFeedback(fbBtn);return;}
     /* Treatment-drug set → interaction checker (polypharmacy pivot). */
     const ixSet=e.target.closest(".treatment-drugs-ix-check");
     if(ixSet){e.preventDefault();runInteractionCheckWithDrugs(ixSet.dataset.drugs||"");return;}
@@ -3649,6 +3659,7 @@ function renderResults(data){
     trackEvent("checker_candidate_jump",{rank:+b.dataset.idx+1});
   });
   area.appendChild(contentDiv);
+  revealAiSecondOpinion(contentDiv);
   _renderCheckerCandJump(contentDiv);
   area.appendChild(createFeedbackWidget());
   area.appendChild(createShareWidget(diseases));
@@ -4511,6 +4522,100 @@ function _chatCalcLink(nameEn,nameJa,sp){
   const label=currentLang==="ja"?hit.labels.ja:hit.labels.en;
   return `<div class="chat-disease-nav"><a href="#drugs" class="calc-nav-link" data-calctab="${escapeHtml(hit.tab)}" style="color:#b45309;font-weight:700">${label} →</a></div>`;
 }
+/* ===== n8n×AI連携（第84弾）: AIセカンドオピニオン + 症例フィードバックループ =====
+   n8n ワークフロー（→ Claude API）への橋渡し。セカンドオピニオンはサーバーが
+   N8N_SECOND_OPINION_URL を構成した時だけ /api/n8n/status が有効を返し、
+   ボタンが現れる（未構成デプロイでは一切UIを出さない dead-UI ゼロ設計）。
+   フィードバック（この疾患で確定した）はローカルSQLiteで完結するため常時表示し、
+   確定診断がランク外だった症例 = 診断エンジンの改善対象として蓄積される。 */
+let _n8nStatusP=null;
+function ensureN8nStatus(){
+  if(_n8nStatusP)return _n8nStatusP;
+  _n8nStatusP=fetchWithTimeout("/api/n8n/status",{},8000)
+    .then(r=>r.ok?r.json():{enabled:false,features:{}})
+    .catch(()=>{_n8nStatusP=null;return{enabled:false,features:{}};});
+  return _n8nStatusP;
+}
+function _aiSecondOpinionBlock(source,species,ids,cands){
+  const idStr=(ids||[]).filter(Boolean).slice(0,40).join(",");
+  const candJson=JSON.stringify((cands||[]).slice(0,5));
+  const label=currentLang==="ja"?"🤖 AIセカンドオピニオンを求める（β）":"🤖 Ask AI second opinion (beta)";
+  return `<div class="ai-so-wrap ai-so-hidden" data-source="${escapeHtml(source)}" data-species="${escapeHtml(species||"")}" data-ids="${escapeHtml(idStr)}" data-cands="${escapeHtml(candJson)}"><button type="button" class="ai-so-btn">${label}</button><div class="ai-so-out" aria-live="polite"></div></div>`;
+}
+function revealAiSecondOpinion(root){
+  if(!root)return;
+  ensureN8nStatus().then(st=>{
+    if(st&&st.features&&st.features.second_opinion){
+      root.querySelectorAll(".ai-so-wrap.ai-so-hidden").forEach(el=>el.classList.remove("ai-so-hidden"));
+    }
+  });
+}
+function runAiSecondOpinion(btn){
+  const wrap=btn.closest(".ai-so-wrap");
+  if(!wrap||btn.disabled)return;
+  const out=wrap.querySelector(".ai-so-out");
+  let cands=[];
+  try{cands=JSON.parse(wrap.dataset.cands||"[]");}catch(e){cands=[];}
+  const payload={
+    species:wrap.dataset.species||currentSpecies||"dog",
+    lang:currentLang,
+    source:wrap.dataset.source||"checker",
+    symptoms:(wrap.dataset.ids||"").split(",").filter(Boolean),
+    candidates:cands
+  };
+  const origLabel=btn.textContent;
+  btn.disabled=true;
+  btn.textContent=currentLang==="ja"?"🤖 AIが検討中…（最大60秒ほどかかります）":"🤖 AI is reviewing… (may take up to 60s)";
+  trackEvent("ai_second_opinion",{species:payload.species,source:payload.source,symptom_count:payload.symptoms.length});
+  fetchWithTimeout("/api/n8n/second-opinion",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)},120000)
+    .then(r=>r.json().then(j=>({ok:r.ok,j})))
+    .then(({ok,j})=>{
+      if(!ok||!j.opinion)throw new Error((currentLang==="ja"?j.message_ja:j.message_en)||j.error||"error");
+      const disclaimer=currentLang==="ja"?(j.disclaimer_ja||""):(j.disclaimer_en||"");
+      if(out)out.innerHTML=`<div class="ai-opinion-box" role="note"><div class="ai-opinion-head">🤖 ${currentLang==="ja"?"AIセカンドオピニオン":"AI second opinion"}</div><div class="ai-opinion-body">${escapeHtml(j.opinion)}</div>${disclaimer?`<div class="ai-opinion-disclaimer">⚠️ ${escapeHtml(disclaimer)}</div>`:""}</div>`;
+      btn.remove();
+    })
+    .catch(err=>{
+      btn.disabled=false;btn.textContent=origLabel;
+      const msg=String(err&&err.message||"")||(currentLang==="ja"?"エラーが発生しました":"An error occurred");
+      if(typeof showToast==="function")showToast(msg,"error");
+      if(out)out.innerHTML=`<div class="ai-opinion-error">${escapeHtml(msg)}</div>`;
+    });
+}
+function _caseFeedbackChip(source,species,ids,nameEn,nameJa,rank){
+  if(!(nameEn||nameJa))return"";
+  const idStr=(ids||[]).filter(Boolean).slice(0,40).join(",");
+  const label=currentLang==="ja"?"✓ この疾患で確定した":"✓ Confirmed diagnosis";
+  return `<div class="case-fb-wrap"><button type="button" class="case-fb-btn" data-source="${escapeHtml(source)}" data-species="${escapeHtml(species||"")}" data-ids="${escapeHtml(idStr)}" data-name="${escapeHtml(nameEn||"")}" data-nameja="${escapeHtml(nameJa||"")}" data-rank="${rank||""}">${label}</button></div>`;
+}
+function handleCaseFeedback(btn){
+  if(btn.disabled)return;
+  btn.disabled=true;
+  const payload={
+    species:btn.dataset.species||currentSpecies||"dog",
+    symptoms:(btn.dataset.ids||"").split(",").filter(Boolean),
+    diagnosis:btn.dataset.name||btn.dataset.nameja||"",
+    diagnosis_ja:btn.dataset.nameja||"",
+    rank:btn.dataset.rank?parseInt(btn.dataset.rank,10):null,
+    outcome:"confirmed",
+    source:btn.dataset.source||"checker",
+    lang:currentLang
+  };
+  trackEvent("case_feedback",{species:payload.species,source:payload.source,rank:payload.rank||0});
+  fetchWithTimeout("/api/n8n/case-feedback",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(payload)},15000)
+    .then(r=>r.ok?r.json():Promise.reject(new Error("http")))
+    .then(()=>{
+      const done=document.createElement("span");
+      done.className="case-fb-done";
+      done.textContent=currentLang==="ja"?"✓ 記録しました（精度改善に活用されます）":"✓ Recorded — used to improve accuracy";
+      btn.replaceWith(done);
+    })
+    .catch(()=>{
+      btn.disabled=false;
+      if(typeof showToast==="function")showToast(currentLang==="ja"?"記録に失敗しました。もう一度お試しください":"Could not record feedback","error");
+    });
+}
+
 /* Reverse of DISEASE_EMERGENCY_MAP: each emergency protocol links back to the
    full disease-DB entry (pathophysiology, complete treatment, related drugs,
    and from there the 鑑別チェック / anesthesia pivots). Names are exact served
@@ -4683,6 +4788,7 @@ function renderDiseaseCard(d,data){
       ${renderAnesthesiaConsiderations(d)}
       ${renderEmergencyCrossLink(d)}
       ${renderCalculatorCrossLink(d)}
+      ${_caseFeedbackChip("checker",currentSpecies||"dog",[...selectedSymptoms],nameEn,d.name_ja||"",((data.suspected_diseases||[]).indexOf(d)+1)||null)}
       <div class="detail-page-link"><button type="button" class="disease-db-nav-link" data-name="${escapeHtml(nameEn)}" style="font-size:.82rem;color:var(--navy);font-weight:600;background:none;border:none;padding:0;cursor:pointer;text-decoration:none">${currentLang==="ja"?"🔍 疾患データベースで開く":"🔍 Open in disease database"} →</button> <a href="/diseases/${encodeURIComponent(currentSpecies)}/${encodeURIComponent(nameEn.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,''))}" target="_blank" rel="noopener noreferrer" style="font-size:.82rem;color:var(--green);font-weight:600;text-decoration:none;margin-left:12px">${currentLang==="ja"?"📖 詳細ページを見る":"📖 View full disease page"} →</a></div>
       ${d.content_origin?`<div class="missing-note">${currentLang==="ja"?"データソース":"Content source"}: ${escapeHtml(contentOriginLabel(d.content_origin))}</div>`:""}${renderCitationMap(d)}${renderReferenceLinks(d)}${renderDataReviewNote(d)}
     </div>
@@ -5939,6 +6045,7 @@ function renderChatResult(container,data){
       }).join("");
       listDiv.insertBefore(jump,listDiv.firstChild);
     }
+    const _symIds=(symptoms||[]).map(s=>s&&s.id).filter(Boolean);
     candidates.slice(0,5).forEach((c,i)=>{
       const card=document.createElement("div");
       card.className="chat-disease-card";
@@ -5962,6 +6069,7 @@ function renderChatResult(container,data){
         <div class="chat-disease-nav"><button type="button" class="chat-disease-open" data-name="${escapeHtml(c.name_en||c.name_ja||c.disease_id||"")}" data-species="${escapeHtml(chatSpecies||currentSpecies||"dog")}">\u{1F50D} ${currentLang==="ja"?"\u75be\u60a3DB\u3067\u8a73\u7d30\u3092\u958b\u304f":"Open in disease DB"} \u2192</button><button type="button" class="chat-disease-open chat-disease-treat" data-section="treatment" data-name="${escapeHtml(c.name_en||c.name_ja||c.disease_id||"")}" data-species="${escapeHtml(chatSpecies||currentSpecies||"dog")}">\u{1F48A} ${currentLang==="ja"?"治療を見る":"Treatment"}</button></div>
         ${_chatEmergencyLink(c.name_en,c.name_ja,chatSpecies||currentSpecies||"dog")}
         ${_chatCalcLink(c.name_en,c.name_ja,chatSpecies||currentSpecies||"dog")}
+        ${_caseFeedbackChip("chat",chatSpecies||currentSpecies||"dog",_symIds,c.name_en,c.name_ja,i+1)}
       `;
       listDiv.appendChild(card);
     });
@@ -5982,6 +6090,10 @@ function renderChatResult(container,data){
       refineDiv.appendChild(refineBtn);
       wrapper.appendChild(refineDiv);
     }
+    /* n8n×AI: 結果セット全体へのセカンドオピニオン（サーバー構成時のみ可視化） */
+    wrapper.insertAdjacentHTML("beforeend",_aiSecondOpinionBlock("chat",chatSpecies||currentSpecies||"dog",_symIds,
+      candidates.slice(0,5).map(c=>({name:c.name_en||"",name_ja:c.name_ja||"",confidence:(c.confidence_percent!=null?c.confidence_percent:(c.similarity_score!=null?Math.round(c.similarity_score*100):null))}))));
+    revealAiSecondOpinion(wrapper);
   } else if(symptoms.length>0){
     const noMatch=document.createElement("div");
     noMatch.className="chat-no-match";
@@ -6619,10 +6731,15 @@ function guidedRenderFinalResults(data){
         <div class="chat-disease-nav"><button type="button" class="chat-disease-open" data-name="${escapeHtml(d.name||d.name_ja||"")}" data-species="${escapeHtml(guidedState.species||currentSpecies||"dog")}">\u{1F50D} ${currentLang==="ja"?"疾患DBで詳細を開く":"Open in disease DB"} →</button><button type="button" class="chat-disease-open chat-disease-treat" data-section="treatment" data-name="${escapeHtml(d.name||d.name_ja||"")}" data-species="${escapeHtml(guidedState.species||currentSpecies||"dog")}">\u{1F48A} ${currentLang==="ja"?"治療を見る":"Treatment"}</button></div>
         ${_chatEmergencyLink(d.name,d.name_ja,guidedState.species||currentSpecies||"dog")}
         ${_chatCalcLink(d.name,d.name_ja,guidedState.species||currentSpecies||"dog")}
+        ${_caseFeedbackChip("guided",guidedState.species||currentSpecies||"dog",guidedState.selectedSymptoms||[],d.name,d.name_ja,i+1)}
       </div>`;
     });
     html+='</div>';
+    /* n8n×AI: 問診最終結果にもセカンドオピニオン（サーバー構成時のみ可視化） */
+    html+=_aiSecondOpinionBlock("guided",guidedState.species||currentSpecies||"dog",guidedState.selectedSymptoms||[],
+      diseases.slice(0,5).map(d=>({name:d.name||"",name_ja:d.name_ja||"",confidence:(d.match_percent!=null?d.match_percent:null)})));
     guidedAddMsg(html,"bot chat-result");
+    revealAiSecondOpinion(document.getElementById("guidedMessages"));
   } else {
     guidedAddMsg(currentLang==="ja"?"該当する疾患が見つかりませんでした。":"No matching diseases found.","bot");
   }
@@ -8734,6 +8851,11 @@ function _attachChatNavHandlers(container){
       _runCheckerWithSymptoms(refineBtn.dataset.species||currentSpecies||"dog",ids,"checker_from_chat");
       return;
     }
+    /* n8n×AI: second-opinion button + case-feedback chip (第84弾). */
+    const soBtn=e.target.closest(".ai-so-btn");
+    if(soBtn){e.preventDefault();runAiSecondOpinion(soBtn);return;}
+    const fbBtn=e.target.closest(".case-fb-btn");
+    if(fbBtn){e.preventDefault();handleCaseFeedback(fbBtn);return;}
     /* Low-info warning pivot: switch the chat panel to guided mode so the
        structured interview collects the missing symptoms (works from the
        landing chat too, where the chat view must be opened first). */

@@ -288,6 +288,14 @@ try:
 except ImportError:
     logger.warning("Emergency protocols module not available")
 
+# n8n integration blueprint (AI second opinion bridge + case-feedback loop)
+try:
+    from api.n8n_api import n8n_bp
+
+    app.register_blueprint(n8n_bp)
+except ImportError:
+    logger.warning("n8n integration module not available")
+
 # Analytics blueprint (usage statistics)
 try:
     from api.analytics import analytics_bp, init_analytics

@@ -1,5 +1,5 @@
 // VetDict Service Worker — offline support & caching
-const CACHE_NAME = 'vetdict-v199';
+const CACHE_NAME = 'vetdict-v200';
 const STATIC_ASSETS = [
   '/',
   '/static/favicon.svg',
