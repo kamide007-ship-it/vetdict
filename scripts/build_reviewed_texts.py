@@ -27,6 +27,8 @@ from nutrition_misfit_texts import FINAL, lookup  # noqa: E402
 from api.species.reviewed_texts import get_text, key_of, load_species  # noqa: E402
 
 OUT = ROOT / "api" / "data" / "reviewed_texts.json"
+# species -> disease -> field -> [ja, en]: replaces the text the page shows, whatever it is.
+BATCH3 = ROOT / "scripts" / "template_elimination" / "misfit_texts_batch3.json"
 SHARED = 3  # the same wording on this many diseases is boilerplate
 # Boilerplate or another disease's text that the count above misses.
 MARKERS = re.compile(
@@ -104,6 +106,9 @@ def main() -> int:
             out.setdefault(species, {}).setdefault(name, {})[field] = want
         else:
             kept += 1
+    for species, diseases in json.loads(BATCH3.read_text(encoding="utf-8")).items():
+        for name, fields in diseases.items():
+            out.setdefault(species, {}).setdefault(name, {}).update(fields)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1, sort_keys=True) + "\n", encoding="utf-8")
     total = sum(len(f) for d in out.values() for f in d.values())
     print(f"{total} fields listed, {kept} fields keep their own module text")
