@@ -402,6 +402,25 @@ NAME_CATEGORY_PATTERNS: list[tuple[re.Pattern, str]] = [
         ),
         "autoimmune",
     ),
+    # Look-alikes that contain "栄養 / 欠乏 / deficiency / カルシウム" but are not
+    # nutritional diseases. They must win over the nutritional pattern below.
+    (
+        re.compile(
+            r"肥大性骨異栄養症|Hypertrophic Osteodystrophy",
+            re.IGNORECASE,
+        ),
+        "musculoskeletal",
+    ),
+    (re.compile(r"高カルシウム尿|Hypercalciuria", re.IGNORECASE), "renal_urinary"),
+    (
+        re.compile(
+            r"大動脈弓|Aortic Arch|血管輪|Vascular Ring|"
+            r"(?:キナーゼ|酵素|因子)[^ ]*欠[損乏]症|(?:Kinase|Enzyme) Deficiency",
+            re.IGNORECASE,
+        ),
+        "genetic_congenital",
+    ),
+    (re.compile(r"温度勾配|Thermal Gradient", re.IGNORECASE), "generic"),
     # Nutritional
     (
         re.compile(
@@ -529,6 +548,14 @@ def resolve_category_from_name(name_ja: str, name_en: str) -> Optional[str]:
     return None
 
 
+# Nutritional diseases whose names do not contain the words of the main pattern.
+NUTRITIONAL_NAME = re.compile(
+    r"肥満|obesity|飢餓|starvation|壊血病|scurvy|ビタミン|vitamin|ミネラル|mineral|"
+    r"栄養|nutrition|欠乏|deficien|過剰症|hypervitaminosis|甲状腺腫|goit|脂肪織炎|steatitis",
+    re.IGNORECASE,
+)
+
+
 def resolve_true_category(name_ja: str, name_en: str, tagged_category: str) -> str:
     """Resolve the canonical category from disease name (priority) + tagged category (fallback).
 
@@ -551,7 +578,10 @@ def resolve_true_category(name_ja: str, name_en: str, tagged_category: str) -> s
         "infection": "bacterial_infection",
         "oncology": "neoplasia",
         "tumor": "neoplasia",
-        "nutritional": "nutritional",
+        # A stored "nutritional" tag alone is not trusted: it had put the nutrition
+        # text on vascular rings, heat stroke, rhinitis, etc. Real nutritional
+        # diseases are recognised by name above.
+        "nutritional": "nutritional" if NUTRITIONAL_NAME.search(name) else "generic",
         "trauma": "trauma",
         "parasite": "parasitic",
         "toxic": "toxicity",
