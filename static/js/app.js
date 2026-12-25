@@ -1830,7 +1830,7 @@ function setDefaultStats(){
     diseases:6525,
     species:21,
     drugs:685,
-    symptoms:108,
+    symptoms:110,
     protocols:188
   };
   renderSpeciesGrid();

@@ -4035,6 +4035,61 @@ SYMPTOM_ALIASES = {
     "ダニがたくさん": "visible_mites",
     "ダニが沢山": "visible_mites",
     "ダニがいっぱい": "visible_mites",
+    # 2026-12 第85弾（チャット精度第59回）
+    # 閉鎖性子宮蓄膿症の文脈フラグ: 分泌物の無い閉鎖型こそ重症化するのに、
+    # 「未避妊+発情後」という決定的な疫学情報が一切使われていなかった
+    "避妊していない": "intact_female_estrus",
+    "避妊手術をしていない": "intact_female_estrus",
+    "避妊手術はしていない": "intact_female_estrus",
+    "未避妊": "intact_female_estrus",
+    "発情のあと": "intact_female_estrus",
+    "発情の後": "intact_female_estrus",
+    "発情後に": "intact_female_estrus",
+    "発情が終わっ": "intact_female_estrus",
+    # ネギ類中毒の「〜の入った」形（「ネギの入ったスープを飲んで」が抽出ゼロだった）
+    "ネギの入った": "onion_ingestion",
+    "ねぎの入った": "onion_ingestion",
+    "玉ねぎの入った": "onion_ingestion",
+    "タマネギの入った": "onion_ingestion",
+    "ニラの入った": "onion_ingestion",
+    "ニンニクの入った": "onion_ingestion",
+    # 発熱の持続形（「熱が下がらず」— FIPの古典的主訴が fever を落としていた）
+    "熱が下がら": "fever",
+    "熱がさがら": "fever",
+    # 鳴声増加の頻度形（高齢猫の甲状腺機能亢進症 — Carney 2016 AAFP）
+    "よく鳴い": "vocalization_changes",
+    "よく鳴くようにな": "vocalization_changes",
+    # 肉球・趾間の刺入異物（トゲ）— 部位特異IDの paw_redness に解決
+    # （非保有種は既存チェーンで foot_sores/itching へ安全フォールバック）
+    "トゲが刺さ": "paw_redness",
+    "とげが刺さ": "paw_redness",
+    "棘が刺さ": "paw_redness",
+    # 少量頻尿の語順・ず形（「何回もトイレに行くのに少ししか出ず」）
+    "何回もトイレに": "frequent_urination",
+    "少ししか出ず": "straining_to_urinate",
+    # 外耳炎の連用形・性状バリアント（「耳を掻いて頭を振り茶色いカス」）
+    "耳を掻い": "ear_scratching",
+    "頭を振り": "head_shaking",
+    "耳から茶色いカス": "ear_discharge",
+    "耳から茶色いかす": "ear_discharge",
+    # 誤飲の文脈フラグ（onion/chocolate と同型のゲート設計 — 「おもちゃの破片を
+    # 飲み込んでしまい」が急性胃腸炎に誤誘導されていた）
+    "飲み込んでしま": "foreign_body_ingestion",
+    "誤飲し": "foreign_body_ingestion",
+    "誤飲を": "foreign_body_ingestion",
+    "おもちゃを飲み": "foreign_body_ingestion",
+    "おもちゃを食べ": "foreign_body_ingestion",
+    "異物を飲み": "foreign_body_ingestion",
+    "石を飲み": "foreign_body_ingestion",
+    "ボールを飲み": "foreign_body_ingestion",
+    "靴下を食べ": "foreign_body_ingestion",
+    "ひもを飲み": "foreign_body_ingestion",
+    # フェレットECE等の緑色粘液便（「緑色の粘液のような下痢」）
+    "緑色の粘液": "diarrhea_green",
+    # 猫SCC: 「かさぶたになって治らない」（既存は「できて治らない」形のみ）
+    "かさぶたになって治ら": "non_healing_wound",
+    # 両生類の浮遊障害（「水に浮いてしまいます」— 浮いてしま形が不一致だった）
+    "水に浮い": "buoyancy_problems",
 }
 
 # --- 縮約形「〜てる/〜でる」と完全形「〜ている/〜でいる」の相互補完 ---
