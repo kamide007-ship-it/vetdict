@@ -2754,7 +2754,7 @@ function _renderExtractedLabs(labs,sourceText){
     container.innerHTML=`<div style="padding:14px;background:#fef3c7;border-left:3px solid #f59e0b;border-radius:6px;color:#78350f;font-size:.86rem">${isJa?"検査値を検出できませんでした。テキストの一部を直接入力してください。":"No lab values detected. Try entering values directly."}</div>`;
     return;
   }
-  let html=`<div style="padding:10px;background:rgba(34,168,79,.06);border-left:3px solid var(--green);border-radius:6px;margin-bottom:10px;font-size:.84rem"><strong style="color:var(--green)">${keys.length}${isJa?"件の検査値を検出":" lab values detected"}</strong> — ${isJa?"確認して取り込みボタンをクリック":"review and click Apply"}</div>`;
+  let html=`<div style="padding:10px;background:rgba(18,129,60,.06);border-left:3px solid var(--green);border-radius:6px;margin-bottom:10px;font-size:.84rem"><strong style="color:var(--green)">${keys.length}${isJa?"件の検査値を検出":" lab values detected"}</strong> — ${isJa?"確認して取り込みボタンをクリック":"review and click Apply"}</div>`;
   html+=`<div style="max-height:280px;overflow-y:auto;border:1px solid var(--gray-200);border-radius:6px">`;
   html+=`<table style="width:100%;border-collapse:collapse;font-size:.84rem"><thead><tr style="background:var(--gray-100)"><th style="padding:6px 8px;text-align:left;border-bottom:1px solid var(--gray-200)">${isJa?"検査":"Lab"}</th><th style="padding:6px 8px;text-align:right;border-bottom:1px solid var(--gray-200)">${isJa?"値":"Value"}</th><th style="padding:6px 8px;text-align:left;border-bottom:1px solid var(--gray-200)">${isJa?"単位":"Unit"}</th><th style="padding:6px 8px;text-align:center;border-bottom:1px solid var(--gray-200)"><input type="checkbox" id="labImportAll" checked aria-label="${isJa?"全選択":"Select all"}"></th></tr></thead><tbody>`;
   for(const[k,v]of Object.entries(labs)){
@@ -3578,7 +3578,7 @@ function renderResults(data){
   html+=`<div class="results-cards-area">`;
   // Render Phase 1 (Common/Very Common)
   if(phase1.length>0){
-    html+=`<div class="dx-group" style="margin-bottom:16px"><div style="font-size:.86rem;font-weight:700;color:var(--green);padding:8px 12px;background:rgba(34,168,79,.08);border-left:4px solid var(--green);border-radius:var(--radius);margin-bottom:10px">🎯 ${currentLang==="ja"?"最初に検討すべき疾患（よくある疾患）":"Primary Differential (Common diseases)"}</div>`;
+    html+=`<div class="dx-group" style="margin-bottom:16px"><div style="font-size:.86rem;font-weight:700;color:var(--green);padding:8px 12px;background:rgba(18,129,60,.08);border-left:4px solid var(--green);border-radius:var(--radius);margin-bottom:10px">🎯 ${currentLang==="ja"?"最初に検討すべき疾患（よくある疾患）":"Primary Differential (Common diseases)"}</div>`;
     html+=renderDxCards(phase1,data,DX_CAP_COMMON);
     html+=`</div>`;
   }
@@ -3672,7 +3672,7 @@ function renderResults(data){
     if(mode==="default"){
       let groupHtml="";
       if(phase1.length>0){
-        groupHtml+=`<div class="dx-group" style="margin-bottom:16px"><div style="font-size:.86rem;font-weight:700;color:var(--green);padding:8px 12px;background:rgba(34,168,79,.08);border-left:4px solid var(--green);border-radius:var(--radius);margin-bottom:10px">🎯 ${currentLang==="ja"?"最初に検討すべき疾患（よくある疾患）":"Primary Differential (Common diseases)"}</div>`;
+        groupHtml+=`<div class="dx-group" style="margin-bottom:16px"><div style="font-size:.86rem;font-weight:700;color:var(--green);padding:8px 12px;background:rgba(18,129,60,.08);border-left:4px solid var(--green);border-radius:var(--radius);margin-bottom:10px">🎯 ${currentLang==="ja"?"最初に検討すべき疾患（よくある疾患）":"Primary Differential (Common diseases)"}</div>`;
         groupHtml+=renderDxCards(phase1,data,DX_CAP_COMMON);
         groupHtml+=`</div>`;
       }
@@ -4009,7 +4009,7 @@ function _renderHelpGuideContent(){
       tips:"💡 All processing happens in your browser (no personal data sent externally)",
     },
   ];
-  const intro=`<div style="padding:10px 14px;background:rgba(34,168,79,.06);border-left:3px solid var(--green);border-radius:6px;margin-bottom:14px;font-size:.82rem;color:var(--gray-700)">${isJa?"VetDict の主要機能と使い方を6セクションで解説します。各機能は独立して動作するため、必要な部分だけ参照できます。":"6 sections covering all VetDict features. Each feature works independently — reference only what you need."}</div>`;
+  const intro=`<div style="padding:10px 14px;background:rgba(18,129,60,.06);border-left:3px solid var(--green);border-radius:6px;margin-bottom:14px;font-size:.82rem;color:var(--gray-700)">${isJa?"VetDict の主要機能と使い方を6セクションで解説します。各機能は独立して動作するため、必要な部分だけ参照できます。":"6 sections covering all VetDict features. Each feature works independently — reference only what you need."}</div>`;
   const sectionsHtml=sections.map(s=>{
     const stepsHtml=s.steps.map((step,i)=>`<li style="margin-bottom:4px">${escapeHtml(step)}</li>`).join("");
     const tipsHtml=s.tips?`<div style="margin-top:8px;padding:6px 10px;background:rgba(26,48,104,.05);border-radius:5px;font-size:.74rem;color:var(--gray-600)">${escapeHtml(s.tips)}</div>`:"";

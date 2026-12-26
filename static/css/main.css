@@ -1,8 +1,8 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 :root{
   --navy:#1a3068;--navy-dark:#0f1d42;--navy-light:#2a4a8f;
-  --green:#22a84f;--green-dark:#1a8a3e;--green-light:#e8f8ee;
-  --white:#fff;--bg:#f5f6fa;
+  --green:#12813c;--green-dark:#0d6830;--green-light:#e8f8ee;
+  --white:#fff;--bg:#fff;--surface:#f5f5f7;--ink:#1d1d1f;--line:#d8dbe3;
   --gray-50:#f8f9fc;--gray-100:#eef0f5;--gray-200:#dde1ea;--gray-300:#c5cbd8;
   /* gray-500 darkened from #596380 for WCAG AA contrast on light bg (~5.0:1 vs --bg) */
   --gray-500:#4f566e;--gray-600:#42485d;--gray-700:#2f3447;--gray-900:#1a1d2e;
@@ -104,7 +104,7 @@ a:hover{text-decoration:underline}
 .search-action-item:hover,.search-action-item.active{background:#fef3c7;border-left-color:#d97706}
 .search-result-species{font-size:.75rem;color:var(--gray-500);font-weight:600;margin-left:8px;padding-left:8px;white-space:nowrap}
 
-.search-filter-btn.filter-active{background:rgba(34,168,79,.25);color:var(--green)}
+.search-filter-btn.filter-active{background:rgba(18,129,60,.25);color:var(--green)}
 .search-filter-btn.filter-active svg{stroke:var(--green)}
 
 /* Species Filter Panel */
@@ -131,13 +131,13 @@ a:hover{text-decoration:underline}
 
 /* --- Hero --- */
 .hero{background:linear-gradient(135deg,var(--navy) 0%,var(--navy-dark) 60%,#0d1a38 100%);color:var(--white);text-align:center;padding:56px 20px 48px;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;top:-50%;right:-20%;width:600px;height:600px;background:radial-gradient(circle,rgba(34,168,79,.15) 0%,transparent 70%);pointer-events:none;animation:float-orb 20s ease-in-out infinite}
-.hero::after{content:'';position:absolute;bottom:-40%;left:-15%;width:500px;height:500px;background:radial-gradient(circle,rgba(34,168,79,.1) 0%,transparent 70%);pointer-events:none;animation:float-orb 25s ease-in-out infinite reverse}
+.hero::before{content:'';position:absolute;top:-50%;right:-20%;width:600px;height:600px;background:radial-gradient(circle,rgba(18,129,60,.15) 0%,transparent 70%);pointer-events:none;animation:float-orb 20s ease-in-out infinite}
+.hero::after{content:'';position:absolute;bottom:-40%;left:-15%;width:500px;height:500px;background:radial-gradient(circle,rgba(18,129,60,.1) 0%,transparent 70%);pointer-events:none;animation:float-orb 25s ease-in-out infinite reverse}
 @keyframes float-orb{0%,100%{transform:translate(0,0)}50%{transform:translate(30px,-20px)}}
 
 /* Hero Header */
 .hero-header{margin-bottom:24px;position:relative;z-index:1}
-.hero-badge{display:inline-block;background:rgba(34,168,79,.2);border:1px solid rgba(34,168,79,.4);color:var(--green-light);padding:5px 18px;border-radius:20px;font-size:.75rem;font-weight:600;letter-spacing:.5px;margin-bottom:20px}
+.hero-badge{display:inline-block;background:rgba(18,129,60,.2);border:1px solid rgba(18,129,60,.4);color:var(--green-light);padding:5px 18px;border-radius:20px;font-size:.75rem;font-weight:600;letter-spacing:.5px;margin-bottom:20px}
 .hero-title{font-size:3rem;font-weight:800;margin-bottom:6px;letter-spacing:-1px;line-height:1.1}
 .hero-vet{color:var(--white)}
 .hero-dict{color:var(--green)}
@@ -149,9 +149,9 @@ a:hover{text-decoration:underline}
 
 /* Hero Button */
 .hero-btn{display:inline-block;padding:14px 36px;border-radius:30px;font-size:.95rem;font-weight:700;text-decoration:none;transition:all var(--transition-normal);position:relative;overflow:hidden}
-.hero-btn.primary{background:var(--green);color:var(--white);box-shadow:0 4px 16px rgba(34,168,79,.35)}
-.hero-btn.primary:hover{background:var(--green-dark);transform:translateY(-3px);box-shadow:0 8px 24px rgba(34,168,79,.5);text-decoration:none}
-.hero-btn.primary:active{transform:translateY(0);box-shadow:0 2px 8px rgba(34,168,79,.3)}
+.hero-btn.primary{background:var(--green);color:var(--white);box-shadow:0 4px 16px rgba(18,129,60,.35)}
+.hero-btn.primary:hover{background:var(--green-dark);transform:translateY(-3px);box-shadow:0 8px 24px rgba(18,129,60,.5);text-decoration:none}
+.hero-btn.primary:active{transform:translateY(0);box-shadow:0 2px 8px rgba(18,129,60,.3)}
 .hero-btn:focus-visible{outline:2px solid var(--white);outline-offset:4px}
 .hero-btn.primary::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,transparent 30%,rgba(255,255,255,.15) 50%,transparent 70%);transform:translateX(-100%);transition:transform .5s}
 .hero-btn.primary:hover::after{transform:translateX(100%)}
@@ -190,7 +190,7 @@ a:hover{text-decoration:underline}
 .species-group-label{grid-column:1/-1;font-size:.82rem;font-weight:700;color:var(--navy);padding:8px 0 2px;border-bottom:2px solid var(--green);margin-top:8px}
 .species-group-label:first-child{margin-top:0}
 .species-card{background:var(--white);border:2px solid var(--gray-200);border-radius:var(--radius-lg);padding:16px 10px;text-align:center;cursor:pointer;transition:all var(--transition-normal);min-height:48px;position:relative;overflow:hidden}
-.species-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(34,168,79,.04),rgba(26,48,104,.04));opacity:0;transition:opacity var(--transition-normal)}
+.species-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(18,129,60,.04),rgba(26,48,104,.04));opacity:0;transition:opacity var(--transition-normal)}
 .species-card:hover{border-color:var(--navy-light);box-shadow:var(--shadow-md);transform:translateY(-4px)}
 .species-card:hover::before{opacity:1}
 .species-card:active{transform:translateY(-1px);box-shadow:var(--shadow)}
@@ -376,15 +376,15 @@ details.ecvn-adjunct-block[open]>summary.ecvn-adjunct-label{margin-bottom:4px}
 .treatment-drug-cat{font-size:.66rem;color:var(--gray-500);background:var(--gray-100);padding:1px 6px;border-radius:8px}
 .treatment-drug-chip:hover .treatment-drug-cat{color:var(--navy)}
 /* --- Related diseases (shared-symptom differentials, click to jump) --- */
-.related-diseases-section{margin-top:12px;padding:8px 12px;background:rgba(34,168,79,.05);border-left:3px solid var(--green);border-radius:6px}
+.related-diseases-section{margin-top:12px;padding:8px 12px;background:rgba(18,129,60,.05);border-left:3px solid var(--green);border-radius:6px}
 .related-diseases-heading{font-size:.72rem;font-weight:700;color:var(--green);margin-bottom:6px;letter-spacing:.02em}
 .related-diseases-list{display:flex;flex-wrap:wrap;gap:6px}
 .related-disease-chip{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;background:var(--white);border:1px solid var(--gray-300);border-radius:14px;font-size:.74rem;color:var(--gray-800);cursor:pointer;transition:all .15s}
-.related-disease-chip:hover{border-color:var(--green);background:rgba(34,168,79,.08);color:var(--green);transform:translateY(-1px)}
+.related-disease-chip:hover{border-color:var(--green);background:rgba(18,129,60,.08);color:var(--green);transform:translateY(-1px)}
 .related-disease-shared{font-size:.64rem;color:var(--gray-500);background:var(--gray-100);padding:1px 6px;border-radius:8px}
 .related-disease-chip:hover .related-disease-shared{color:var(--green)}
 /* --- Drug → Diseases section (reverse linking shown in drug detail panel) --- */
-.drug-diseases-section{margin-top:14px;padding:10px 12px;background:rgba(34,168,79,.04);border-left:3px solid var(--green);border-radius:6px}
+.drug-diseases-section{margin-top:14px;padding:10px 12px;background:rgba(18,129,60,.04);border-left:3px solid var(--green);border-radius:6px}
 .drug-diseases-heading{font-size:.72rem;font-weight:700;color:var(--green);margin-bottom:8px;letter-spacing:.02em;display:flex;align-items:center;gap:6px}
 .drug-disease-total{background:var(--green);color:var(--white);padding:1px 8px;border-radius:10px;font-size:.65rem}
 .drug-diseases-loading,.drug-diseases-empty{font-size:.74rem;color:var(--gray-500);font-style:italic}
@@ -394,7 +394,7 @@ details.ecvn-adjunct-block[open]>summary.ecvn-adjunct-label{margin-bottom:4px}
 .drug-disease-count{color:var(--gray-400);font-weight:400}
 .drug-disease-chips{display:flex;flex-wrap:wrap;gap:5px}
 .drug-disease-chip{display:inline-flex;align-items:center;gap:4px;padding:3px 9px;background:var(--white);border:1px solid var(--gray-300);border-radius:12px;font-size:.72rem;color:var(--gray-800);text-decoration:none;transition:all .15s;cursor:pointer}
-.drug-disease-chip:hover{border-color:var(--green);background:rgba(34,168,79,.06);color:var(--green);transform:translateY(-1px)}
+.drug-disease-chip:hover{border-color:var(--green);background:rgba(18,129,60,.06);color:var(--green);transform:translateY(-1px)}
 .drug-disease-urgency{font-size:.6rem;padding:0 5px;border-radius:6px;text-transform:uppercase;letter-spacing:.04em}
 .drug-disease-urgency.badge-emergency{background:#fef2f2;color:#dc2626}
 .drug-disease-urgency.badge-high{background:#fff7ed;color:#ea580c}
@@ -416,7 +416,7 @@ details.ecvn-adjunct-block[open]>summary.ecvn-adjunct-label{margin-bottom:4px}
   .treatment-drug-chip,.drug-disease-chip,.anesthesia-drug-link{min-height:36px;display:inline-flex;align-items:center}
 }
 .detail-matched{margin-top:10px;padding:8px 12px;background:rgba(26,48,104,.04);border-radius:var(--radius);font-size:.8rem}
-.detail-tests{margin-top:6px;padding:8px 12px;background:rgba(34,168,79,.04);border-radius:var(--radius);font-size:.8rem}
+.detail-tests{margin-top:6px;padding:8px 12px;background:rgba(18,129,60,.04);border-radius:var(--radius);font-size:.8rem}
 /* --- Clinical details accordion --- */
 .clinical-toggle{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:var(--white);border:none;padding:6px 14px;border-radius:8px;font-size:.76rem;font-weight:600;cursor:pointer;margin-top:10px;transition:background .2s,transform .15s;font-family:var(--font)}
 .clinical-toggle:hover{background:var(--navy-light);transform:translateY(-1px)}
@@ -476,9 +476,9 @@ details.ecvn-adjunct-block[open]>summary.ecvn-adjunct-label{margin-bottom:4px}
 .pain-meter{height:10px;background:var(--gray-200);border-radius:5px;margin-top:6px;overflow:hidden}
 .pain-meter-fill{height:100%;border-radius:5px;transition:width .4s ease-out}
 /* --- Buttons --- */
-.analyze-btn{width:100%;padding:13px;background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--white);border:none;border-radius:var(--radius);font-size:.95rem;font-weight:700;cursor:pointer;transition:all var(--transition-normal);position:relative;overflow:hidden;box-shadow:0 2px 8px rgba(34,168,79,.2)}
-.analyze-btn:hover:not(:disabled){box-shadow:0 4px 16px rgba(34,168,79,.35);transform:translateY(-1px)}
-.analyze-btn:active:not(:disabled){transform:translateY(0);box-shadow:0 1px 4px rgba(34,168,79,.2)}
+.analyze-btn{width:100%;padding:13px;background:linear-gradient(135deg,var(--green),var(--green-dark));color:var(--white);border:none;border-radius:var(--radius);font-size:.95rem;font-weight:700;cursor:pointer;transition:all var(--transition-normal);position:relative;overflow:hidden;box-shadow:0 2px 8px rgba(18,129,60,.2)}
+.analyze-btn:hover:not(:disabled){box-shadow:0 4px 16px rgba(18,129,60,.35);transform:translateY(-1px)}
+.analyze-btn:active:not(:disabled){transform:translateY(0);box-shadow:0 1px 4px rgba(18,129,60,.2)}
 .analyze-btn:disabled{background:var(--gray-300);cursor:not-allowed;box-shadow:none}
 .analyze-btn:focus-visible{outline:2px solid var(--navy-light);outline-offset:2px}
 
@@ -764,8 +764,8 @@ details.ecvn-adjunct-block[open]>summary.ecvn-adjunct-label{margin-bottom:4px}
 .sponsor-btn{display:inline-block;padding:11px 28px;border-radius:24px;font-size:.84rem;font-weight:600;text-decoration:none;transition:all var(--transition-normal);position:relative;overflow:hidden}
 .sponsor-btn-navy{background:var(--navy);color:var(--white);box-shadow:0 2px 8px rgba(26,48,104,.2)}
 .sponsor-btn-navy:hover{background:var(--navy-light);transform:translateY(-2px);box-shadow:0 4px 16px rgba(26,48,104,.3);text-decoration:none}
-.sponsor-btn-green{background:var(--green);color:var(--white);box-shadow:0 2px 8px rgba(34,168,79,.2)}
-.sponsor-btn-green:hover{background:var(--green-dark);transform:translateY(-2px);box-shadow:0 4px 16px rgba(34,168,79,.3);text-decoration:none}
+.sponsor-btn-green{background:var(--green);color:var(--white);box-shadow:0 2px 8px rgba(18,129,60,.2)}
+.sponsor-btn-green:hover{background:var(--green-dark);transform:translateY(-2px);box-shadow:0 4px 16px rgba(18,129,60,.3);text-decoration:none}
 .sponsor-btn:active{transform:translateY(0)}
 
 /* --- Language toggle --- */
@@ -838,7 +838,7 @@ details.ecvn-adjunct-block[open]>summary.ecvn-adjunct-label{margin-bottom:4px}
 .drug-brand-hit{font-size:.68rem;padding:2px 8px;background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;border-radius:10px;margin-left:6px;font-weight:600;white-space:nowrap}
 .drug-weight-calc{display:flex;align-items:center;gap:6px;background:linear-gradient(135deg,#f0fdf4,#dcfce7);border:2px solid #86efac;border-radius:var(--radius);padding:6px 12px;margin-bottom:10px}
 .drug-weight-input{width:70px;padding:6px 8px;border:2px solid var(--gray-200);border-radius:6px;font-size:.86rem;font-family:var(--font);text-align:center}
-.drug-weight-input:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 2px rgba(34,168,79,.15)}
+.drug-weight-input:focus{border-color:var(--green);outline:none;box-shadow:0 0 0 2px rgba(18,129,60,.15)}
 .drug-calc-dose{font-size:.72rem;color:var(--green-dark);font-weight:600;margin-top:2px}
 .drug-dosage-box{margin-top:4px;font-size:.8rem;padding:6px 10px;border-radius:6px}
 .drug-dosage-box.drug-safe{background:#f0fdf4}
@@ -865,7 +865,7 @@ details.ecvn-adjunct-block[open]>summary.ecvn-adjunct-label{margin-bottom:4px}
 .drug-comparison-table thead th:nth-child(2){background:var(--green-dark)}
 .drug-comparison-table tbody th{background:var(--gray-50);color:var(--navy);font-weight:600;width:130px;white-space:nowrap}
 .drug-comparison-table tbody tr:nth-child(even) td{background:#fbfcfe}
-.drug-comparison-table td:nth-child(2){background:rgba(34,168,79,.06)!important;font-weight:500}
+.drug-comparison-table td:nth-child(2){background:rgba(18,129,60,.06)!important;font-weight:500}
 .drug-comparison-table tbody tr:last-child th,.drug-comparison-table tbody tr:last-child td{border-bottom:none}
 .drug-comparison-analysis{margin-top:14px}
 .drug-comparison-analysis h4{font-size:.86rem;color:var(--navy);margin:14px 0 8px;font-weight:700}
@@ -885,7 +885,7 @@ details.ecvn-adjunct-block[open]>summary.ecvn-adjunct-label{margin-bottom:4px}
   .drug-comparison-table tbody th{width:100px}
   .drug-comparison-points li,.drug-comparison-conclusion p{font-size:.76rem}
 }
-.drug-sponsor-link{margin-top:8px;padding:8px 12px;background:var(--green-light);border:1px solid rgba(34,168,79,.3);border-radius:6px;font-size:.8rem}
+.drug-sponsor-link{margin-top:8px;padding:8px 12px;background:var(--green-light);border:1px solid rgba(18,129,60,.3);border-radius:6px;font-size:.8rem}
 .drug-sponsor-name{color:var(--green-dark)}
 .drug-sponsor-vet{color:var(--gray-600)}
 .drug-sponsor-url{color:var(--navy);font-weight:600}
@@ -932,7 +932,7 @@ a.emergency-drug-link:hover,a.emergency-drug-link:focus-visible{color:#dc2626;te
 .dashboard-section{margin-bottom:24px}
 .dashboard-section h3{font-size:.92rem;color:var(--navy);margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid var(--gray-200)}
 .dashboard-kpi-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
-.dashboard-kpi{background:linear-gradient(135deg,rgba(26,48,104,.06),rgba(34,168,79,.04));border:1px solid var(--gray-200);border-radius:8px;padding:12px;text-align:center}
+.dashboard-kpi{background:linear-gradient(135deg,rgba(26,48,104,.06),rgba(18,129,60,.04));border:1px solid var(--gray-200);border-radius:8px;padding:12px;text-align:center}
 .kpi-value{font-size:1.6rem;font-weight:800;color:var(--navy);line-height:1}
 .kpi-label{font-size:.72rem;color:var(--gray-600);margin-top:4px;letter-spacing:.04em}
 .dashboard-bars{display:flex;flex-direction:column;gap:4px}
@@ -1167,7 +1167,7 @@ input:focus,select:focus{box-shadow:0 0 0 3px rgba(42,74,143,.15)}
   @keyframes dropdown-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
   .header-nav.open{display:flex}
   .header-nav button{text-align:left;padding:12px 16px;border-radius:8px}
-  .header-nav button[aria-selected="true"]{background:rgba(34,168,79,.15);color:var(--green);border-left:3px solid var(--green);font-weight:700;box-shadow:none}
+  .header-nav button[aria-selected="true"]{background:rgba(18,129,60,.15);color:var(--green);border-left:3px solid var(--green);font-weight:700;box-shadow:none}
   .hamburger{display:block}
   .breadcrumb-bar{top:var(--header-h,46px);font-size:.72rem}
   .breadcrumb-inner{padding:5px 12px}
@@ -1267,7 +1267,7 @@ body.is-pro .pro-restore{display:none}
 /* --- Multi-Disease Mode Badge --- */
 .multidisease-badge {
   display: inline-block;
-  background: linear-gradient(135deg, #2a4a8f 0%, #22a84f 100%);
+  background: linear-gradient(135deg, #2a4a8f 0%, #12813c 100%);
   color: #fff;
   padding: 6px 14px;
   border-radius: 20px;
@@ -1275,7 +1275,7 @@ body.is-pro .pro-restore{display:none}
   font-weight: 700;
   letter-spacing: 0.5px;
   margin: 0 8px;
-  box-shadow: 0 2px 8px rgba(34, 168, 79, 0.25);
+  box-shadow: 0 2px 8px rgba(18,129,60, 0.25);
 }
 
 /* --- User Guidance --- */
@@ -1416,7 +1416,7 @@ body.is-pro .pro-restore{display:none}
 .multidisease-combinations:focus-within,
 .ambiguity-section:focus-within,
 .clarifying-questions:focus-within {
-  box-shadow: 0 0 0 3px rgba(34, 168, 79, 0.1);
+  box-shadow: 0 0 0 3px rgba(18,129,60, 0.1);
 }
 
 button.question-item:focus-visible,
@@ -1434,7 +1434,7 @@ button.combination-item:focus-visible {
   background: #f8f9fc;
   border: 2px solid #dde1ea;
   border-radius: 12px;
-  border-left: 4px solid #22a84f;
+  border-left: 4px solid #12813c;
 }
 
 .combinations-title {
@@ -1463,15 +1463,15 @@ button.combination-item:focus-visible {
 }
 
 .combination-item:hover {
-  border-color: #22a84f;
-  box-shadow: 0 2px 8px rgba(34, 168, 79, 0.15);
+  border-color: #12813c;
+  box-shadow: 0 2px 8px rgba(18,129,60, 0.15);
   background: #f0fdf4;
 }
 
 .combination-item.selected {
-  border-color: #22a84f;
+  border-color: #12813c;
   background: #e8f8ee;
-  box-shadow: inset 0 0 0 2px rgba(34, 168, 79, 0.2);
+  box-shadow: inset 0 0 0 2px rgba(18,129,60, 0.2);
 }
 
 .combination-diseases {
@@ -1519,7 +1519,7 @@ button.combination-item:focus-visible {
 
 .confidence-fill {
   height: 100%;
-  background: linear-gradient(90deg, #22a84f 0%, #1a8a3e 100%);
+  background: linear-gradient(90deg, #12813c 0%, #0d6830 100%);
   border-radius: 3px;
   transition: width 0.3s ease;
 }
@@ -1601,7 +1601,7 @@ button.combination-item:focus-visible {
   background: #f0fdf4;
   border: 2px solid #86efac;
   border-radius: 10px;
-  border-left: 4px solid #22a84f;
+  border-left: 4px solid #12813c;
 }
 
 .breakdown-title {
@@ -1633,7 +1633,7 @@ button.combination-item:focus-visible {
 }
 
 .breakdown-percentage {
-  color: #22a84f;
+  color: #12813c;
   font-weight: 700;
 }
 
@@ -1647,7 +1647,7 @@ button.combination-item:focus-visible {
 
 .breakdown-fill {
   height: 100%;
-  background: linear-gradient(90deg, #22a84f 0%, #16a34a 100%);
+  background: linear-gradient(90deg, #12813c 0%, #16a34a 100%);
   border-radius: 4px;
   min-width: 2px;
 }
@@ -1703,14 +1703,14 @@ button.combination-item:focus-visible {
 }
 
 .question-item.recommended {
-  border-color: #22a84f;
+  border-color: #12813c;
   background: #f0fdf4;
   font-weight: 600;
 }
 
 .question-item.recommended::before {
   content: '\2B50 ';
-  color: #22a84f;
+  color: #12813c;
 }
 
 .question-text {
@@ -1743,7 +1743,7 @@ button.combination-item:focus-visible {
 .compact .common-diseases-header{font-size:.8rem;margin-bottom:6px}
 .common-diseases-group{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px}
 .common-diseases-tier{font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:10px;white-space:nowrap;flex-shrink:0}
-.tier-very-common{background:#e8f8ee;color:#1a8a3e;border:1px solid #b8e6c8}
+.tier-very-common{background:#e8f8ee;color:#0d6830;border:1px solid #b8e6c8}
 .tier-common{background:#fef9e7;color:#b7791f;border:1px solid #f0e0a0}
 .common-disease-tag{display:inline-block;padding:3px 10px;border-radius:12px;font-size:.76rem;white-space:nowrap}
 button.common-disease-tag{margin:0;box-sizing:border-box;vertical-align:middle;font-family:inherit;line-height:1.4;cursor:pointer;transition:box-shadow .12s ease,transform .12s ease}
@@ -1964,7 +1964,7 @@ button.common-disease-tag:focus-visible{outline:2px solid var(--navy);outline-of
 .empty-state-title{font-size:1rem;font-weight:700;color:var(--navy);margin:0 0 6px}
 .empty-state-desc{font-size:.84rem;color:var(--gray-500);margin:0 0 16px;line-height:1.5}
 .empty-state-btn{padding:10px 24px;background:var(--green);color:var(--white);border:none;border-radius:var(--radius-lg);font-size:.88rem;font-weight:600;cursor:pointer;transition:all var(--transition-normal)}
-.empty-state-btn:hover{background:var(--green-dark);transform:translateY(-2px);box-shadow:0 4px 12px rgba(34,168,79,.3)}
+.empty-state-btn:hover{background:var(--green-dark);transform:translateY(-2px);box-shadow:0 4px 12px rgba(18,129,60,.3)}
 .empty-state-hint{font-size:.8rem;color:var(--green-dark);background:var(--green-light,#eafaf0);border-radius:var(--radius);padding:8px 12px;margin:0 0 16px;line-height:1.5}
 
 /* Cross-species disease search (動物種未選択でも調べられる) */
@@ -2037,7 +2037,7 @@ button.cross-nav-btn{font-family:inherit;min-height:32px}
 
 /* --- Mobile tab transition --- */
 @media(max-width:600px){
-  .mobile-bottom-nav button::after{content:"";position:absolute;inset:4px;border-radius:12px;background:rgba(34,168,79,.15);transform:scale(0);transition:transform .2s ease;pointer-events:none}
+  .mobile-bottom-nav button::after{content:"";position:absolute;inset:4px;border-radius:12px;background:rgba(18,129,60,.15);transform:scale(0);transition:transform .2s ease;pointer-events:none}
   .mobile-bottom-nav button.active::after{transform:scale(1)}
   .mobile-bottom-nav button{position:relative;overflow:hidden}
   .mobile-bottom-nav button span{font-weight:400;transition:font-weight .15s}
@@ -2279,3 +2279,62 @@ button.cross-nav-btn{font-family:inherit;min-height:32px}
 }
 .email-signup-row{flex-wrap:wrap}
 .email-signup-row .email-signup-input{min-width:0;flex:1 1 160px}
+
+/* ===== 白を基調にした配色（2026-12-26） =====
+   背景は白、区切りの面だけ薄い灰。紺はロゴ・見出し・リンク、緑は主ボタンだけ。
+   赤・橙・黄は緊急と警告のために残す。 */
+.header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line)}
+.header.scrolled{box-shadow:0 1px 8px rgba(0,0,0,.06)}
+.logo-vet,.logo-dict,.hero-vet,.hero-dict{color:var(--navy)}
+.logo-sub{color:#5f6470}
+.hamburger svg{color:var(--navy)}
+.header-nav button{color:var(--ink)}
+.header-nav button:hover{background:var(--surface);color:var(--navy)}
+.header-nav button[aria-selected="true"]{background:#e9edf6;color:var(--navy);box-shadow:none}
+.global-search-input{background:var(--surface);border-color:#7d8391;color:var(--ink)}
+.global-search-input::placeholder{color:#5f6470}
+.global-search-input:focus-visible,.global-search-input:focus:not(:focus-visible){background:#fff;border-color:var(--navy);box-shadow:0 0 0 2px rgba(26,48,104,.25)}
+.global-search-container button{color:var(--navy)}
+.lang-toggle{border:1px solid #7d8391}
+.lang-toggle button{color:#5f6470}
+.lang-toggle button.active{background:var(--navy);color:#fff}
+.breadcrumb-bar{background:#fff;border-bottom-color:var(--line)}
+.breadcrumb-current{color:var(--navy)}
+.hero{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
+.hero::before,.hero::after{display:none}
+.hero-badge{background:var(--surface);border-color:var(--line);color:var(--navy)}
+.hero-lead,.hero-stat .label,.hero-credit{color:var(--ink)}
+.hero-audience{color:var(--navy)}
+.hero-trust{color:#5f6470}
+.hero-credit a{color:var(--navy);text-decoration:underline}
+.hero-btn.primary,.hero-btn.primary:hover,.hero-btn.primary:active{box-shadow:none}
+.hero-btn.primary::after{display:none}
+.hero-btn.secondary{background:#fff;border:2px solid var(--navy);color:var(--navy)}
+.hero-btn:focus-visible{outline-color:var(--navy)}
+.hero-stat,.hero-stat-clickable:hover{background:var(--surface);border-color:var(--surface);backdrop-filter:none}
+.hero-stat .num{background:none;-webkit-text-fill-color:currentColor;color:var(--navy)}
+.hero-stat-clickable:focus-visible{outline-color:var(--navy)}
+.footer{background:var(--surface);color:#5f6470;border-top:1px solid var(--line)}
+.footer a,.footer-social-link,.footer-legal a,.footer a:hover{color:var(--navy)}
+.footer-brand,.footer-link-group h4,.footer-link-group p,.footer-regulatory,.footer-bottom,.footer-payment{color:#5f6470}
+.footer-regulatory,.footer-bottom{border-top-color:var(--line)}
+.cookie-consent{background:#fff;color:var(--ink);border-top:1px solid var(--line);box-shadow:0 -2px 12px rgba(0,0,0,.08)}
+.cookie-consent a{color:var(--navy);text-decoration:underline}
+.cookie-btn.reject{border-color:#7d8391}
+.cookie-btn.dismiss{color:#5f6470;border-color:transparent}
+@media(max-width:600px){
+  .header-nav{background:#fff;border-bottom-color:var(--line)}
+  .header-nav button[aria-selected="true"]{background:#e9edf6;color:var(--navy);border-left-color:var(--navy)}
+  .mobile-bottom-nav{background:#fff;border-top-color:var(--line);box-shadow:none}
+  .mobile-bottom-nav button{color:#5f6470}
+  .mobile-bottom-nav button.active{color:var(--navy)}
+  .mobile-bottom-nav button::after{background:#e9edf6}
+  .mobile-bottom-nav button svg,.mobile-bottom-nav button span{position:relative;z-index:1}
+}
+.search-filter-btn.filter-active{background:#e9edf6;color:var(--navy)}
+.search-filter-btn.filter-active svg{stroke:var(--navy)}
+.pricing-badge{background:#9a4d00}
+.sponsor-product .sp-cat{color:#5f6470!important}
+.scroll-top .scroll-arrow,.scroll-top.to-search .scroll-arrow{color:#fff}
+.toast,.symptom-floater{color:#fff}
+.header kbd{background:var(--surface);border-color:var(--line);color:var(--navy)}

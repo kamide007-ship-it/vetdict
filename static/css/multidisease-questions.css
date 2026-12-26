@@ -48,14 +48,14 @@
 }
 
 .question-item.recommended {
-  border-color: #22a84f;
+  border-color: #12813c;
   background: #f0fdf4;
   font-weight: 600;
 }
 
 .question-item.recommended::before {
   content: '\2B50 ';
-  color: #22a84f;
+  color: #12813c;
 }
 
 .question-text {
