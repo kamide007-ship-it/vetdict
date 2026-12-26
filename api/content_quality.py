@@ -35,6 +35,7 @@ SPECIES_NAME_JA = {k: _SPECIES_NAME_JA_OVERRIDES.get(k, v["ja"]) for k, v in SPE
 # EN narrative form: plural ("In dogs, ...") rather than the singular UI label.
 _SPECIES_NAME_EN_PLURAL_OVERRIDES = {
     "fish": "fish",
+    "cattle": "cattle",
     "exotic_other": "exotic animals",
     "guinea_pig": "guinea pigs",
     "sugar_glider": "sugar gliders",

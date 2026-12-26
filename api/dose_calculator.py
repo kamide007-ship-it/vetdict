@@ -182,6 +182,7 @@ _SPECIES_WEIGHT_RANGE = {
     "lizard": (0.005, 10.0),
     "amphibian": (0.001, 5.0),
     "fish": (0.001, 50.0),
+    "cattle": (15.0, 1500.0),
     "exotic_other": (0.005, 100.0),
 }
 

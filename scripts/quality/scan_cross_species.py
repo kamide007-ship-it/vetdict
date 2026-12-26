@@ -45,15 +45,17 @@ SP_JA = {
     "sugar_glider": "フクロモモンガ", "degu": "デグー", "bird": "鳥", "parakeet": "インコ", "parrot": "オウム",
     "reptile": "爬虫類", "tortoise": "リクガメ", "snake": "ヘビ", "lizard": "トカゲ", "amphibian": "両生類",
     "fish": "魚",
+    "cattle": "牛",
 }  # fmt: skip
 # Class membership for within-class vs cross-class severity.
 CLASS = {
-    "mammal": {"dog", "cat", "horse", "rabbit", "hamster", "guinea_pig", "chinchilla",
+    "mammal": {"dog", "cat", "horse", "cattle", "rabbit", "hamster", "guinea_pig", "chinchilla",
                "ferret", "hedgehog", "sugar_glider", "degu"},
     "bird": {"bird", "parakeet", "parrot"},
     "reptile": {"reptile", "tortoise", "snake", "lizard"},
     "amphibian": {"amphibian"},
     "fish": {"fish"},
+    "cattle": {"cattle"},
 }  # fmt: skip
 ALIAS = {"爬虫類": {"reptile", "tortoise", "snake", "lizard"}, "鳥類": {"bird", "parakeet", "parrot"}}
 LABEL_TO_SPECIES = {ja: sp for sp, ja in SP_JA.items()}

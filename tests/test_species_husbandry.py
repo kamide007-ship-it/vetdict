@@ -8,20 +8,20 @@ _REQUIRED_FIELDS = {"name", "name_ja", "temperature", "humidity", "housing", "di
 # Each text field must have both en and ja keys
 _BILINGUAL_FIELDS = {"temperature", "humidity", "housing", "diet", "enrichment", "socialization", "notes"}
 
-# All 21 species from CLAUDE.md
+# All 22 species from CLAUDE.md
 _EXPECTED_SPECIES = {
     "dog", "cat", "horse", "rabbit", "hamster", "guinea_pig", "chinchilla",
     "ferret", "hedgehog", "sugar_glider", "degu", "bird", "parakeet", "parrot",
-    "reptile", "tortoise", "snake", "lizard", "amphibian", "fish", "exotic_other",
+    "reptile", "tortoise", "snake", "lizard", "amphibian", "fish", "cattle", "exotic_other",
 }
 
 
 class TestHusbandryDataStructure:
-    def test_all_21_species_present(self):
+    def test_all_22_species_present(self):
         assert set(HUSBANDRY_DATA.keys()) == _EXPECTED_SPECIES
 
     def test_species_count(self):
-        assert len(HUSBANDRY_DATA) == 21
+        assert len(HUSBANDRY_DATA) == 22
 
     def test_required_fields_present(self):
         for species, data in HUSBANDRY_DATA.items():

@@ -55,6 +55,7 @@ SPECIES_MODULES = {
     "parrot": "api.species.parrot_diseases",
     "amphibian": "api.species.amphibian_diseases",
     "fish": "api.species.fish_diseases",
+    "cattle": "api.species.cattle_diseases",
     "degu": "api.species.degu_diseases",
     "sugar_glider": "api.species.sugar_glider_diseases",
     "exotic_other": "api.species.exotic_other_diseases",

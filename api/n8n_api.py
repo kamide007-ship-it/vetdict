@@ -91,6 +91,7 @@ _FALLBACK_SPECIES = frozenset(
         "lizard",
         "amphibian",
         "fish",
+        "cattle",
         "exotic_other",
     }
 )

@@ -60,6 +60,7 @@ _SPECIES_JA = {
     "lizard": "トカゲ",
     "amphibian": "両生類",
     "fish": "魚",
+    "cattle": "牛",
     "exotic_other": "その他",
 }
 

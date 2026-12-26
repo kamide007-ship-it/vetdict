@@ -157,6 +157,12 @@ SPECIES_META: dict[str, dict[str, str]] = {
         "desc_ja": "白点病・尾ぐされ病など観賞魚の疾患",
         "desc_en": "Ich, fin rot, dropsy and aquarium fish diseases",
     },
+    "cattle": {
+        "name_ja": "牛",
+        "name_en": "Cattle",
+        "desc_ja": "第四胃変位・乳熱・乳房炎・子牛の下痢など牛の疾患",
+        "desc_en": "Displaced abomasum, milk fever, mastitis, calf scours and other cattle diseases",
+    },
     "exotic_other": {
         "name_ja": "その他エキゾチック",
         "name_en": "Exotic Other",
@@ -313,6 +319,7 @@ def _fallback_disease_counts() -> dict[str, int]:
             'lizard': ('api.species.lizard_diseases', 'DISEASES'),
             'amphibian': ('api.species.amphibian_diseases', 'DISEASES'),
             'fish': ('api.species.fish_diseases', 'DISEASES'),
+            'cattle': ('api.species.cattle_diseases', 'DISEASES'),
             'exotic_other': ('api.species.exotic_other_diseases', 'DISEASES'),
         }
 
@@ -367,7 +374,8 @@ def _fallback_disease_counts() -> dict[str, int]:
         "snake": 222,
         "lizard": 219,
         "amphibian": 250,
-        "fish": 45,
+        "fish": 106,
+        "cattle": 56,
         "exotic_other": 265,
     }
 

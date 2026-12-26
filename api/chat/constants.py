@@ -22,6 +22,7 @@ _GENERIC_SPECIES = [
     "lizard",
     "amphibian",
     "fish",
+    "cattle",
     "exotic_other",
 ]
 
@@ -46,6 +47,7 @@ SPECIES_LABELS = {
     "lizard": {"ja": "トカゲ", "en": "Lizard"},
     "amphibian": {"ja": "両生類", "en": "Amphibian"},
     "fish": {"ja": "魚", "en": "Fish"},
+    "cattle": {"ja": "牛", "en": "Cattle"},
     "exotic_other": {"ja": "その他エキゾチック", "en": "Other Exotic"},
 }
 
@@ -166,6 +168,14 @@ _SPECIES_KEYWORDS_JA = [
     ("蛇", "snake"),
     ("鯉", "fish"),
     ("魚", "fish"),
+    # Kept last: "beef" / "cow's milk" in another animal's history must not win.
+    ("cattle", "cattle"),
+    ("heifer", "cattle"),
+    ("calves", "cattle"),
+    ("乳牛", "cattle"),
+    ("子牛", "cattle"),
+    ("肉牛", "cattle"),
+    ("牛", "cattle"),
 ]
 
 # Compounds where a species kanji is part of an unrelated word (false positives).
