@@ -55,6 +55,9 @@ def test_calf_diseases_use_the_under_one_year_stage():
         ("牛が呼吸困難", "dyspnea"),
         ("牛がよだれを垂らしている", "salivation"),
         ("子牛の血便", "bloody_diarrhea"),
+        ("My cow is shaking", "tremor"),
+        ("My cow has pale gums", "pallor"),
+        ("My cow has blood in stool", "bloody_diarrhea"),
     ],
 )
 def test_chat_words_reach_cattle_signs(text, expected):

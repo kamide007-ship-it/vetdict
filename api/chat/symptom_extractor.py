@@ -1230,7 +1230,7 @@ def _extract_species_symptoms(text: str, species: str) -> list[str]:
     aliases = {**SYMPTOM_ALIASES, **_SPECIES_SYMPTOM_ALIASES.get(species, {})}
 
     def _resolve_id(sid: str) -> str | None:
-        return resolve_symptom_id(sid, symptom_names) or species_synonyms.get(sid)
+        return species_synonyms.get(sid) or resolve_symptom_id(sid, symptom_names)
 
     # Phase 1: Longest-match-first alias matching (aliases → species symptom IDs)
     # Track consumed character positions to avoid substring double-matching
