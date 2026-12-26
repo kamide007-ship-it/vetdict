@@ -6,7 +6,7 @@
   background: #f8f9fc;
   border: 2px solid #dde1ea;
   border-radius: 12px;
-  border-left: 4px solid #22a84f;
+  border-left: 4px solid #12813c;
 }
 
 .combinations-title {
@@ -35,15 +35,15 @@
 }
 
 .combination-item:hover {
-  border-color: #22a84f;
-  box-shadow: 0 2px 8px rgba(34, 168, 79, 0.15);
+  border-color: #12813c;
+  box-shadow: 0 2px 8px rgba(18,129,60, 0.15);
   background: #f0fdf4;
 }
 
 .combination-item.selected {
-  border-color: #22a84f;
+  border-color: #12813c;
   background: #e8f8ee;
-  box-shadow: inset 0 0 0 2px rgba(34, 168, 79, 0.2);
+  box-shadow: inset 0 0 0 2px rgba(18,129,60, 0.2);
 }
 
 .combination-diseases {
@@ -91,7 +91,7 @@
 
 .confidence-fill {
   height: 100%;
-  background: linear-gradient(90deg, #22a84f 0%, #1a8a3e 100%);
+  background: linear-gradient(90deg, #12813c 0%, #0d6830 100%);
   border-radius: 3px;
   transition: width 0.3s ease;
 }

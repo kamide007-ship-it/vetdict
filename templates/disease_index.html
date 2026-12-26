@@ -48,13 +48,16 @@
 .disease-link.urgency-emergency{border-left-color:#ef4444}
 .disease-link.urgency-high{border-left-color:#f59e0b}
 .disease-link.urgency-moderate{border-left-color:#3b82f6}
-.index-page .cta-box{background:linear-gradient(135deg,#f0f7ff,#e8f5e9);border:2px solid var(--green);border-radius:var(--radius-lg);padding:20px;text-align:center;margin:24px 0}
+.index-page .cta-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:20px;text-align:center;margin:24px 0}
 .index-page .cta-box a{display:inline-block;padding:12px 28px;background:var(--green);color:var(--white);border-radius:8px;font-weight:700;text-decoration:none;font-size:.92rem}
 .disease-count-info{font-size:.76rem;color:var(--gray-500);margin-bottom:8px}
 @media(max-width:600px){
   .cat-filter-grid{grid-template-columns:repeat(auto-fill,minmax(75px,1fr));gap:4px}
   .cat-filter-btn{padding:8px 4px;font-size:.72rem}
 }
+.cat-panel{background:var(--surface);border-radius:12px;padding:14px;margin-bottom:20px}
+.cat-panel .cat-filter-grid{margin-bottom:0}
+.cat-count{background:var(--surface2);color:var(--mute)}
 </style>
 {% endblock %}
 
@@ -73,6 +76,7 @@
 
   <input type="search" class="search-box" id="diseaseSearch" placeholder="疾患名で検索... (例: 肺炎, malocclusion)" aria-label="疾患名で検索" autocomplete="off" inputmode="search">
 
+  <div class="cat-panel">
   <div class="cat-filter-header">
     <span>カテゴリで探す</span>
   </div>
@@ -83,6 +87,7 @@
       <span class="cat-count">{{ cat.count }}</span>
     </button>
     {% endfor %}
+  </div>
   </div>
 
   <div class="cat-active-indicator" id="catActiveIndicator">

@@ -4,7 +4,7 @@
 /* --- Multi-Disease Mode Badge --- */
 .multidisease-badge {
   display: inline-block;
-  background: linear-gradient(135deg, #2a4a8f 0%, #22a84f 100%);
+  background: linear-gradient(135deg, #2a4a8f 0%, #12813c 100%);
   color: #fff;
   padding: 6px 14px;
   border-radius: 20px;
@@ -12,7 +12,7 @@
   font-weight: 700;
   letter-spacing: 0.5px;
   margin: 0 8px;
-  box-shadow: 0 2px 8px rgba(34, 168, 79, 0.25);
+  box-shadow: 0 2px 8px rgba(18,129,60, 0.25);
 }
 
 /* --- User Guidance --- */
@@ -153,7 +153,7 @@
 .multidisease-combinations:focus-within,
 .ambiguity-section:focus-within,
 .clarifying-questions:focus-within {
-  box-shadow: 0 0 0 3px rgba(34, 168, 79, 0.1);
+  box-shadow: 0 0 0 3px rgba(18,129,60, 0.1);
 }
 
 button.question-item:focus-visible,

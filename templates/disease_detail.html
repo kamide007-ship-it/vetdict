@@ -60,13 +60,14 @@
 .same-cat-link{display:inline-block;padding:5px 12px;background:var(--gray-50);border:1px solid var(--gray-200);border-radius:6px;text-decoration:none;color:var(--gray-700);font-size:.82rem;transition:all .15s}
 .same-cat-link:hover{border-color:var(--green);background:#f0f7ff;color:var(--navy)}
 .disease-page section{margin-bottom:24px}
-.disease-page section h2{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--gray-200)}
+.disease-page section h2{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:10px;padding:7px 12px;background:var(--surface2);border-radius:6px}
+.disease-page section>:not(h2){margin-left:12px;margin-right:12px}
 .disease-page section p{font-size:.9rem;line-height:1.8;color:var(--gray-700)}
 .disease-page .symptoms-grid{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .disease-page .symptom-tag{background:var(--gray-50);border:1px solid var(--gray-200);padding:4px 10px;border-radius:6px;font-size:.8rem;color:var(--gray-700)}
 .disease-page a.symptom-link{text-decoration:none;transition:all .15s}
 .disease-page a.symptom-link:hover{border-color:var(--green);background:#f0f7ff;color:var(--navy)}
-.disease-page .cta-box{background:linear-gradient(135deg,#f0f7ff,#e8f5e9);border:2px solid var(--green);border-radius:var(--radius-lg);padding:20px;text-align:center;margin-top:32px}
+.disease-page .cta-box{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius-lg);padding:20px;text-align:center;margin-top:32px}
 .disease-page .cta-box a{display:inline-block;padding:12px 28px;background:var(--green);color:var(--white);border-radius:8px;font-weight:700;text-decoration:none;font-size:.92rem}
 .disease-page .cta-box a:hover{opacity:.9}
 .disease-page .disclaimer{font-size:.76rem;color:var(--gray-500);margin-top:20px;padding:12px;background:var(--gray-50);border-radius:6px}
@@ -171,7 +172,7 @@
   {% if disease.prognosis_detailed_ja or disease.prognosis_detailed %}
   <section>
     <h2>📊 詳細予後</h2>
-    <div style="background:linear-gradient(135deg,#f0f7ff,#e8f5e9);padding:16px;border-radius:8px;margin-bottom:12px">
+    <div style="background:var(--surface);padding:16px;border-radius:8px;margin-bottom:12px">
       {% if disease.success_rate is not none %}
       <div style="display:flex;justify-content:space-between;padding:6px 0;font-size:.9rem;border-bottom:1px solid rgba(0,0,0,.05)">
         <strong>治療成功率：</strong>

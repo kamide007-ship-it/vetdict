@@ -6,7 +6,7 @@
       <span class="hero-vet">Vet</span>
       <span class="hero-dict">Dict</span>
     </h1>
-    <p class="hero-audience" data-i18n="heroAudience" style="font-size:.88rem;color:rgba(255,255,255,.8);margin-top:4px;font-weight:600">獣医師・獣医学生のための臨床支援ツール</p>
+    <p class="hero-audience" data-i18n="heroAudience" style="font-size:.88rem;margin-top:4px;font-weight:600">獣医師・獣医学生のための臨床支援ツール</p>
   </div>
 
   <!-- Hero Description -->
@@ -14,7 +14,7 @@
     <p class="hero-lead" data-i18n-html="heroLead">臨床症状から鑑別疾患リストを即座に生成。</p>
     <div class="hero-cta">
       <a href="#speciesSection" class="hero-btn primary" data-i18n="heroCta">動物種を選択して鑑別診断を開始</a>
-      <a href="#database" class="hero-btn secondary" style="background:transparent;border:2px solid rgba(255,255,255,.5);color:var(--white)" data-i18n="heroCtaDb">疾患データベースを見る</a>
+      <a href="#database" class="hero-btn secondary" data-i18n="heroCtaDb">疾患データベースを見る</a>
     </div>
   </div>
 
@@ -49,7 +49,7 @@
     <button id="dashboardBtn" type="button" aria-haspopup="dialog" style="padding:8px 18px;background:var(--white);border:2px solid var(--navy);color:var(--navy);border-radius:8px;font-size:.82rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px" data-i18n-aria="dashboardOpenAria" aria-label="統計ダッシュボードを開く">
       <span aria-hidden="true">📊</span><span data-i18n="dashboardOpen">統計ダッシュボード</span>
     </button>
-    <button id="helpGuideBtn" type="button" aria-haspopup="dialog" style="padding:8px 18px;background:var(--white);border:2px solid var(--green);color:var(--green);border-radius:8px;font-size:.82rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px" data-i18n-aria="helpGuideAria" aria-label="使い方ガイドを開く">
+    <button id="helpGuideBtn" type="button" aria-haspopup="dialog" style="padding:8px 18px;background:var(--white);border:2px solid var(--navy);color:var(--navy);border-radius:8px;font-size:.82rem;font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:6px" data-i18n-aria="helpGuideAria" aria-label="使い方ガイドを開く">
       <span aria-hidden="true">📖</span><span data-i18n="helpButton">使い方ガイド</span>
     </button>
   </div>
@@ -58,8 +58,8 @@
   <div class="hero-credit" data-i18n-html="heroCredit">
     開発: <a href="https://www.minamisoma-vet.com/" target="_blank" rel="noopener noreferrer">南相馬アニマルクリニック</a> 獣医師 上手 健太郎 DVM
   </div>
-  <div class="hero-trust" style="display:flex;justify-content:center;flex-wrap:wrap;gap:10px 16px;margin-top:8px;font-size:.72rem;color:rgba(255,255,255,.6)">
-    <span data-i18n="heroTrustSpecies" style="color:rgba(255,255,255,.82);font-weight:600">犬猫〜エキゾチック22動物種対応</span>
+  <div class="hero-trust" style="display:flex;justify-content:center;flex-wrap:wrap;gap:10px 16px;margin-top:8px;font-size:.72rem">
+    <span data-i18n="heroTrustSpecies" style="font-weight:600">犬猫〜エキゾチック22動物種対応</span>
     <span>|</span>
     <span data-i18n="heroTrustRef">190+学術文献に基づく</span>
     <span>|</span>
@@ -89,7 +89,7 @@
 
 <section class="landing-chat" id="landingChat">
   <div class="card" style="max-width:680px;margin:0 auto">
-    <div class="card-header" style="background:var(--navy);color:var(--white)">&#128172; <span data-i18n="landingChatTitle">臨床症状から鑑別診断</span></div>
+    <div class="card-header" style="background:var(--surface);color:var(--navy)">&#128172; <span data-i18n="landingChatTitle">臨床症状から鑑別診断</span></div>
     <div class="card-body" style="padding:0">
       <div class="chat-messages" id="landingChatMessages" style="height:160px;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px">
         <div class="chat-msg bot" data-i18n-html="landingChatHint">臨床症状を入力すると鑑別疾患リストを生成します。<br/><span style="font-size:.76rem;color:var(--gray-500)">例: 「嘔吐 食欲不振 体重減少」「polyuria polydipsia lethargy」</span></div>

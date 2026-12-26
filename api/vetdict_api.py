@@ -3269,7 +3269,7 @@ def rate_limited(e):
             "<body style='font-family:system-ui,sans-serif;max-width:560px;margin:60px auto;padding:0 20px;text-align:center'>"
             "<h1 style='color:#1a3068'>429 — Too Many Requests</h1>"
             "<p>" + RATE_LIMIT_ERROR_MESSAGE + " / Please slow down and try again in a moment.</p>"
-            "<p><a href='/' style='color:#22a84f;font-weight:600'>← Home</a></p></body>",
+            "<p><a href='/' style='color:#12813c;font-weight:600'>← Home</a></p></body>",
             429,
             {"Content-Type": "text/html; charset=utf-8"},
         )
@@ -3285,7 +3285,7 @@ def server_error(e):
             "<body style='font-family:system-ui,sans-serif;max-width:560px;margin:60px auto;padding:0 20px;text-align:center'>"
             "<h1 style='color:#1a3068'>500 — Server Error</h1>"
             "<p>サーバー内部でエラーが発生しました。 / An internal error occurred. Please try again later.</p>"
-            "<p><a href='/' style='color:#22a84f;font-weight:600'>← Home</a></p></body>",
+            "<p><a href='/' style='color:#12813c;font-weight:600'>← Home</a></p></body>",
             500,
             {"Content-Type": "text/html; charset=utf-8"},
         )
