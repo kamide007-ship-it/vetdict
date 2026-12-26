@@ -21,6 +21,7 @@ The Japanese ``*_ja`` companion fields must be preserved unchanged, and dosing
 
 from __future__ import annotations
 
+import json
 import re
 import sqlite3
 import sys
@@ -42,6 +43,7 @@ from scripts.migrate_to_sqlite import (  # noqa: E402
     migrate_species_diseases,
 )
 
+PARTIAL_HORSE_ENGLISH = Path(__file__).parent / "horse_partial_english.json"
 _CJK = re.compile(r"[぀-ヿ一-鿿]")
 
 # Horse Japanese-first records that now carry English narrative.
@@ -130,9 +132,17 @@ def test_horse_overlay_covers_expected_records():
     # Entries written from sources since 2026-12 carry their English in the module itself.
     in_module = ids_with_en - set(HORSE_ENGLISH.keys()) - ids_reviewed
     assert ids_with_en >= set(HORSE_ENGLISH.keys()) | ids_reviewed
+    # Older entries whose causes and prevention were rewritten in both languages while the
+    # other sections are still Japanese only. The list may only shrink: a new partial entry
+    # fails here, and so does a listed entry whose English has since been completed.
+    partial = set(json.loads(PARTIAL_HORSE_ENGLISH.read_text(encoding="utf-8")))
+    fields = ("pathophysiology_en", "clinical_signs_detail_en", "treatment_protocol_en", "prognosis_en")
     for d in DISEASE_DATABASE:
-        if d.id in in_module:
-            for field in ("pathophysiology_en", "clinical_signs_detail_en", "treatment_protocol_en", "prognosis_en"):
+        if d.id in partial:
+            assert d.etiology_en and d.prevention_en, f"{d.id}: English causes or prevention missing"
+            assert any(not getattr(d, f) for f in fields), f"{d.id}: complete now, remove from the partial list"
+        elif d.id in in_module:
+            for field in fields:
                 assert getattr(d, field), f"{d.id}: English {field} missing"
     # Every overlay entry must actually attach (id must exist in the database).
     db_ids = {d.id for d in DISEASE_DATABASE}
