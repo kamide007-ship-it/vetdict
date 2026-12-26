@@ -306,3 +306,25 @@ class TestAnesthesiaDrugLinks:
         linked = [s for s in segs if s["id"]]
         # all three common anesthetics should resolve to drug ids
         assert len(linked) >= 3
+
+
+class TestHorseDiseasePage:
+    """Horse records use their own field names; the page must still show every section."""
+
+    SECTIONS = ("臨床徴候", "原因", "病態生理", "診断", "治療", "予防", "予後")
+
+    def test_page_shows_every_clinical_section(self, client):
+        from api.species.equine_diseases import get_disease
+
+        record = get_disease("ms_chip")
+        body = client.get("/diseases/horse/chip-fracture").data.decode()
+        for heading in self.SECTIONS:
+            assert f"<h2>{heading}" in body, f"{heading} missing on the horse page"
+        assert record.etiology[:20] in body
+        assert record.pathophysiology[:20] in body
+
+    def test_canonical_points_to_the_page_itself(self, client):
+        for path in ("/diseases/horse/chip-fracture", "/diseases/dog/parvovirus-infection"):
+            res = client.get(path)
+            if res.status_code == 200:
+                assert f'<link rel="canonical" href="https://vetdict.info{path}">' in res.data.decode()
