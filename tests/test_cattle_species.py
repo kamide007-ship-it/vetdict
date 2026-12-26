@@ -1,5 +1,8 @@
 """Cattle: patient detection from free text, and calf-only age stages."""
 
+import importlib
+import re
+
 import pytest
 
 from api.chat.constants import detect_species_from_text
@@ -8,6 +11,7 @@ from api.chat.symptom_extractor import (
     _SPECIES_SYMPTOM_ALIASES,
     _extract_species_symptoms,
 )
+from api.health_checker import _translate_test_id_ja
 from api.species.cattle_diseases import DISEASES, SYMPTOM_NAMES
 
 
@@ -76,3 +80,11 @@ def test_negated_cattle_sign_is_not_extracted():
 def test_cattle_chat_tables_use_existing_signs():
     targets = set(_SPECIES_ID_SYNONYMS["cattle"].values()) | set(_SPECIES_SYMPTOM_ALIASES["cattle"].values())
     assert targets <= set(SYMPTOM_NAMES)
+
+
+@pytest.mark.parametrize("species", ["cattle", "sheep", "fish"])
+def test_every_recommended_test_has_a_japanese_name(species):
+    module = importlib.import_module(f"api.species.{species}_diseases")
+    ids = {test for disease in module.DISEASES for test in disease.get("recommended_tests") or []}
+    missing = sorted(i for i in ids if not re.search(r"[ぁ-んァ-ヶ一-龥]", _translate_test_id_ja(i)) and i != "ggt")
+    assert not missing
