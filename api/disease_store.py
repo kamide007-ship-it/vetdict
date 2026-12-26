@@ -160,8 +160,8 @@ SPECIES_META: dict[str, dict[str, str]] = {
     "cattle": {
         "name_ja": "牛",
         "name_en": "Cattle",
-        "desc_ja": "第四胃変位・乳熱・乳房炎・子牛の下痢など牛の疾患",
-        "desc_en": "Displaced abomasum, milk fever, mastitis, calf scours and other cattle diseases",
+        "desc_ja": "第四胃変位・乳熱・乳房炎・子牛の下痢・蹄病・肺炎など牛の疾患",
+        "desc_en": "Displaced abomasum, milk fever, mastitis, calf scours, lameness, pneumonia and other cattle diseases",
     },
     "sheep": {
         "name_ja": "羊",
@@ -382,7 +382,7 @@ def _fallback_disease_counts() -> dict[str, int]:
         "lizard": 219,
         "amphibian": 250,
         "fish": 106,
-        "cattle": 56,
+        "cattle": 185,
         "sheep": 80,
         "exotic_other": 265,
     }

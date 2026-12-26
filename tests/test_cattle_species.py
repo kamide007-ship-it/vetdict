@@ -58,6 +58,11 @@ def test_calf_diseases_use_the_under_one_year_stage():
         ("My cow is shaking", "tremor"),
         ("My cow has pale gums", "pallor"),
         ("My cow has blood in stool", "bloody_diarrhea"),
+        ("牛の蹄底に傷がある", "foot_lesions"),
+        ("牛の乳頭に水ぶくれがある", "teat_lesions"),
+        ("牛が体をこすりつける", "itching"),
+        ("牛の子宮脱", "prolapse"),
+        ("My cow is bleeding from the nose", "bleeding"),
     ],
 )
 def test_chat_words_reach_cattle_signs(text, expected):
