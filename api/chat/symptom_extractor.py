@@ -1090,6 +1090,129 @@ def resolve_symptom_id(sid: str, symptom_names: dict) -> str | None:
     return None
 
 
+# 種ごとの補い。共通の別名（SYMPTOM_ALIASES）が指す ID を、その種の ID につなぐ。
+# 共通の ID_SYNONYMS に足すと他の種の照合も変わるため、種を限って持つ。
+_SPECIES_ID_SYNONYMS: dict[str, dict[str, str]] = {
+    "cattle": {
+        "seizures": "seizure",
+        "tremors": "tremor",
+        "pale_gums": "pallor",
+        "pale_mucous_membranes": "pallor",
+        "excessive_drooling": "salivation",
+        "difficulty_breathing": "dyspnea",
+        "open_mouth_breathing": "dyspnea",
+        "rapid_heart_rate": "tachycardia",
+        "difficulty_standing": "recumbency",
+        "hind_limb_paralysis": "recumbency",
+        "hind_limb_weakness": "weakness",
+        "exercise_intolerance": "weakness",
+        "loss_of_balance": "ataxia",
+        "mammary_swelling": "udder_swelling",
+        "eye_discharge": "tearing",
+        "squinting": "tearing",
+        "cloudy_eye": "corneal_opacity",
+        "blood_in_urine": "red_urine",
+        "decreased_urination": "stranguria",
+        "blood_in_stool": "bloody_diarrhea",
+        "constipation": "scant_feces",
+        "reduced_fecal_output": "scant_feces",
+        "crusting": "crusts",
+        "lumps_and_bumps": "skin_nodules",
+        "hunched_posture": "arched_back",
+        "abdominal_pain": "colic",
+        "mouth_lesions": "oral_ulcers",
+        "stunted_growth": "poor_growth",
+        "low_body_temperature": "hypothermia",
+        "aggression": "behavior_change",
+        "excessive_vocalization": "behavior_change",
+        "anxiety": "excitement",
+    },
+}
+
+# 種ごとの言い方。共通の別名より先に、長い語から当てる。
+_SPECIES_SYMPTOM_ALIASES: dict[str, dict[str, str]] = {
+    "cattle": {
+        "起立不能": "recumbency",
+        "立てない": "recumbency",
+        "立てません": "recumbency",
+        "起立できない": "recumbency",
+        "is down": "recumbency",
+        "downer": "recumbency",
+        "cannot stand": "recumbency",
+        "can't stand": "recumbency",
+        "unable to rise": "recumbency",
+        "乳量が減": "milk_drop",
+        "乳量低下": "milk_drop",
+        "乳量が落": "milk_drop",
+        "乳が出ない": "milk_drop",
+        "milk yield": "milk_drop",
+        "milk production": "milk_drop",
+        "乳房が腫": "udder_swelling",
+        "乳房の腫": "udder_swelling",
+        "乳房が硬": "udder_swelling",
+        "swollen udder": "udder_swelling",
+        "乳にブツ": "abnormal_milk",
+        "水っぽい乳": "abnormal_milk",
+        "clots in milk": "abnormal_milk",
+        "体細胞": "high_scc",
+        "somatic cell": "high_scc",
+        "反芻しない": "rumen_stasis",
+        "反芻が止ま": "rumen_stasis",
+        "ルーメンが動かない": "rumen_stasis",
+        "not ruminating": "rumen_stasis",
+        "腹が張": "abdominal_distension",
+        "お腹が張": "abdominal_distension",
+        "鼓脹": "abdominal_distension",
+        "bloated": "abdominal_distension",
+        "流産": "abortion",
+        "aborted": "abortion",
+        "死産": "stillbirth",
+        "stillborn": "stillbirth",
+        "後産が出ない": "retained_placenta",
+        "後産停滞": "retained_placenta",
+        "胎盤停滞": "retained_placenta",
+        "種が止まらない": "infertility",
+        "受胎しない": "infertility",
+        "不受胎": "infertility",
+        "発情が来ない": "irregular_estrus",
+        "発情が不規則": "irregular_estrus",
+        "奇形": "congenital_deformity",
+        "脱水": "dehydration",
+        "発育不良": "poor_growth",
+        "発育が悪い": "poor_growth",
+        "血便": "bloody_diarrhea",
+        "血液の混じった下痢": "bloody_diarrhea",
+        "bloody diarrhea": "bloody_diarrhea",
+        "痙攣": "seizure",
+        "けいれん": "seizure",
+        "seizure": "seizure",
+        "convuls": "seizure",
+        "震え": "tremor",
+        "ふるえ": "tremor",
+        "結膜が白": "pallor",
+        "粘膜が白": "pallor",
+        "貧血": "pallor",
+        "低体温": "hypothermia",
+        "体が冷たい": "hypothermia",
+        "胸垂": "brisket_edema",
+        "顎の下がむく": "submandibular_edema",
+        "bottle jaw": "submandibular_edema",
+        "背中を丸め": "arched_back",
+        "背を丸め": "arched_back",
+        "陰嚢が腫": "testicular_swelling",
+        "精巣が腫": "testicular_swelling",
+        "喀血": "hemoptysis",
+        "coughing blood": "hemoptysis",
+        "疝痛": "colic",
+        "腹を蹴": "colic",
+        "ケトン臭": "ketone_breath",
+        "かさぶた": "crusts",
+        "涙が": "tearing",
+        "流涙": "tearing",
+    },
+}
+
+
 def _extract_species_symptoms(text: str, species: str) -> list[str]:
     """Extract symptom IDs from text using species-specific SYMPTOM_NAMES.
 
@@ -1103,14 +1226,16 @@ def _extract_species_symptoms(text: str, species: str) -> list[str]:
     text_lower = normalize_chat_text(text).lower()
     matched: set[str] = set()
     symptom_names = sp_data["symptom_names"]
+    species_synonyms = _SPECIES_ID_SYNONYMS.get(species, {})
+    aliases = {**SYMPTOM_ALIASES, **_SPECIES_SYMPTOM_ALIASES.get(species, {})}
 
     def _resolve_id(sid: str) -> str | None:
-        return resolve_symptom_id(sid, symptom_names)
+        return resolve_symptom_id(sid, symptom_names) or species_synonyms.get(sid)
 
     # Phase 1: Longest-match-first alias matching (aliases → species symptom IDs)
     # Track consumed character positions to avoid substring double-matching
     # (e.g. "外陰部が腫れてる" should not also match "腫れてる")
-    _sorted_aliases = sorted(SYMPTOM_ALIASES.keys(), key=len, reverse=True)
+    _sorted_aliases = sorted(aliases.keys(), key=len, reverse=True)
     _consumed: set[int] = set()
     for alias in _sorted_aliases:
         pos = text_lower.find(alias)
@@ -1126,7 +1251,7 @@ def _extract_species_symptoms(text: str, species: str) -> list[str]:
                 # 短いサブストリングの再マッチも防ぐ
                 _consumed |= alias_range
                 continue
-            symptom_id = SYMPTOM_ALIASES[alias]
+            symptom_id = aliases[alias]
             resolved = _resolve_id(symptom_id)
             if resolved:
                 matched.add(resolved)
