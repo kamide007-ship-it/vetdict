@@ -43,6 +43,19 @@ SPECIES_PREVALENCE = {
     # DOG — 50 entries
     # ==================================================================
     "dog": {
+        "Granulomatous Colitis": "uncommon",
+        "Subcutaneous Dirofilariosis (Dirofilaria repens)": "rare",
+        "Giant Kidney Worm Infection (Dioctophyme renale)": "rare",
+        "Canine Nasal Mite Infestation (Pneumonyssoides caninum)": "uncommon",
+        "Nasal Capillariosis (Eucoleus boehmi)": "rare",
+        "American Trypanosomiasis (Chagas Disease)": "rare",
+        "Glucagonoma": "rare",
+        "Congenital Ichthyosis (Golden Retriever Type)": "uncommon",
+        "Centronuclear Myopathy (CNM)": "rare",
+        "Neuronal Ceroid Lipofuscinosis (NCL)": "rare",
+        "Plague (Yersinia pestis Infection)": "rare",
+        "Pseudorabies (Aujeszky's Disease)": "rare",
+        "Lung Fluke Infection (Paragonimiasis)": "rare",
         # 2026-12 gap audit additions
         "Transmissible Venereal Tumor (TVT)": "uncommon",
         "Pneumothorax": "uncommon",
@@ -255,6 +268,13 @@ SPECIES_PREVALENCE = {
     # CAT — 230+ entries (expanded from ~73)
     # ==================================================================
     "cat": {
+        "Pyruvate Kinase Deficiency": "uncommon",
+        "Feline Liver Fluke Infection (Platynosomum)": "uncommon",
+        "Highly Pathogenic Avian Influenza H5N1 in Cats": "rare",
+        "Capital Physeal Fracture (Slipped Capital Femoral Epiphysis)": "uncommon",
+        "Patellar Fracture and Dental Anomaly Syndrome (PADS)": "rare",
+        "Refeeding Syndrome": "uncommon",
+        "Lung Fluke Infection (Paragonimiasis)": "rare",
         # 2026-10 第83弾: 嘔吐単独主訴で未tierの稀な神経・肝・食道エントリが上位
         # （キー・ガスケル症候群は英国の散発例、筋無力症クリーゼは稀 — Little, The Cat）
         "Feline Dysautonomia (Key-Gaskell Syndrome) - Acute": "rare",
@@ -619,6 +639,21 @@ SPECIES_PREVALENCE = {
     # McFarlane 2011 (PPID); Gerding & Gilger 2016 (ERU)
     # ==================================================================
     "horse": {
+        "Larval Cyathostominosis": "uncommon",
+        "Strongylus vulgaris Infection (Verminous Arteritis)": "rare",
+        "Ascarid Impaction (Parascaris spp.)": "uncommon",
+        "Tapeworm Infection (Anoplocephala perfoliata)": "uncommon",
+        "Bot Fly Larvae (Gasterophilosis)": "common",
+        "Pinworm Infection (Oxyuris equi)": "uncommon",
+        "Strongyloides westeri Infection in Foals": "uncommon",
+        "Trichostrongylus axei Infection (Stomach Worm)": "rare",
+        "Fragile Foal Syndrome (Warmblood Fragile Foal Syndrome)": "rare",
+        "Granulosa Cell Tumor": "uncommon",
+        "Congenital Stationary Night Blindness": "rare",
+        "Synchronous Diaphragmatic Flutter (Thumps)": "uncommon",
+        "Exhausted Horse Syndrome": "uncommon",
+        "Chorioptic Mange (Leg Mange)": "uncommon",
+        "Cholangiohepatitis": "uncommon",
         # 2026-10 第69弾: 体重減少単独主訴を皮膚腫瘍の2所見エントリが独占していた
         "Fibrosarcoma": "uncommon",
         "Hemangiosarcoma": "rare",
