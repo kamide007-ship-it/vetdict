@@ -55,6 +55,9 @@
   .cat-filter-grid{grid-template-columns:repeat(auto-fill,minmax(75px,1fr));gap:4px}
   .cat-filter-btn{padding:8px 4px;font-size:.72rem}
 }
+.cat-panel{background:var(--surface);border-radius:12px;padding:14px;margin-bottom:20px}
+.cat-panel .cat-filter-grid{margin-bottom:0}
+.cat-count{background:var(--surface2);color:var(--mute)}
 </style>
 {% endblock %}
 
@@ -73,6 +76,7 @@
 
   <input type="search" class="search-box" id="diseaseSearch" placeholder="疾患名で検索... (例: 肺炎, malocclusion)" aria-label="疾患名で検索" autocomplete="off" inputmode="search">
 
+  <div class="cat-panel">
   <div class="cat-filter-header">
     <span>カテゴリで探す</span>
   </div>
@@ -83,6 +87,7 @@
       <span class="cat-count">{{ cat.count }}</span>
     </button>
     {% endfor %}
+  </div>
   </div>
 
   <div class="cat-active-indicator" id="catActiveIndicator">

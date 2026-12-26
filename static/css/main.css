@@ -2,7 +2,7 @@
 :root{
   --navy:#1a3068;--navy-dark:#0f1d42;--navy-light:#2a4a8f;
   --green:#12813c;--green-dark:#0d6830;--green-light:#e8f8ee;
-  --white:#fff;--bg:#fff;--surface:#f5f5f7;--ink:#1d1d1f;--line:#d8dbe3;
+  --white:#fff;--bg:#fff;--surface:#f5f5f7;--logo-lime:#69a315;--surface2:#e8eaef;--mute:#5f6470;--ink:#1d1d1f;--line:#d8dbe3;
   --gray-50:#f8f9fc;--gray-100:#eef0f5;--gray-200:#dde1ea;--gray-300:#c5cbd8;
   /* gray-500 darkened from #596380 for WCAG AA contrast on light bg (~5.0:1 vs --bg) */
   --gray-500:#4f566e;--gray-600:#42485d;--gray-700:#2f3447;--gray-900:#1a1d2e;
@@ -2285,7 +2285,8 @@ button.cross-nav-btn{font-family:inherit;min-height:32px}
    赤・橙・黄は緊急と警告のために残す。 */
 .header{background:rgba(255,255,255,.94);border-bottom:1px solid var(--line)}
 .header.scrolled{box-shadow:0 1px 8px rgba(0,0,0,.06)}
-.logo-vet,.logo-dict,.hero-vet,.hero-dict{color:var(--navy)}
+.logo-vet,.hero-vet{color:var(--navy)}
+.logo-dict,.hero-dict{color:var(--logo-lime)}
 .logo-sub{color:#5f6470}
 .hamburger svg{color:var(--navy)}
 .header-nav button{color:var(--ink)}
@@ -2298,7 +2299,7 @@ button.cross-nav-btn{font-family:inherit;min-height:32px}
 .lang-toggle{border:1px solid #7d8391}
 .lang-toggle button{color:#5f6470}
 .lang-toggle button.active{background:var(--navy);color:#fff}
-.breadcrumb-bar{background:#fff;border-bottom-color:var(--line)}
+.breadcrumb-bar{background:var(--surface);border-bottom-color:var(--line)}
 .breadcrumb-current{color:var(--navy)}
 .hero{background:#fff;color:var(--ink);border-bottom:1px solid var(--line)}
 .hero::before,.hero::after{display:none}
@@ -2338,3 +2339,13 @@ button.cross-nav-btn{font-family:inherit;min-height:32px}
 .scroll-top .scroll-arrow,.scroll-top.to-search .scroll-arrow{color:#fff}
 .toast,.symptom-floater{color:#fff}
 .header kbd{background:var(--surface);border-color:var(--line);color:var(--navy)}
+/* 灰の使い分け：面1（--surface）＝区切りの帯、面2（--surface2）＝見出しと件数、字（--mute）＝補足。
+   入力や選択をする所は白のまま残す。 */
+.landing-chat{background:var(--surface);margin-top:0;padding-top:24px}
+.landing-chat .card,.landing-chat .card:hover{border:1px solid var(--line);box-shadow:none}
+.landing-chat .card-header{background:var(--surface2)}
+.main-content,.pricing-section{border-image:conic-gradient(var(--surface) 0 0) fill 0//0 100vw}
+.main-content{padding-top:24px}
+.share-section{background:#fff;border-top-color:var(--line)}
+.section-title{padding-bottom:8px;border-bottom:1px solid var(--line)}
+.main-content .card-header,.main-content .card-header.accent{background:var(--surface2);color:var(--navy);border-bottom-color:var(--line)}

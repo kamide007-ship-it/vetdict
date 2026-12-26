@@ -51,13 +51,13 @@
 .meta-cat{background:#f0f7ff;color:#1565c0}
 .meta-safe{background:#e8f5e9;color:#2e7d32}
 .drug-page section{margin-bottom:24px}
-.drug-page section h2{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--gray-200)}
+.drug-page section h2{font-size:1rem;font-weight:700;color:var(--navy);margin-bottom:8px;padding:7px 12px;background:var(--surface2);border-radius:6px}
 .drug-page section p{font-size:.9rem;line-height:1.8;color:var(--gray-700)}
 .dose-table{width:100%;border-collapse:collapse;font-size:.84rem}
 .dose-table th,.dose-table td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--gray-200);vertical-align:top}
 .dose-table th{background:var(--gray-50);color:var(--navy);font-weight:700;white-space:nowrap}
 .dose-table .sp-cell{white-space:nowrap;font-weight:600;color:var(--navy)}
-.dose-table .dose-cell{font-family:var(--font-mono,monospace);color:var(--gray-800);white-space:nowrap}
+.dose-table .dose-cell{font-family:var(--font-mono,monospace);color:var(--gray-800);min-width:230px;line-height:1.6}
 .dose-table .notes-cell{color:var(--gray-600);font-size:.78rem;line-height:1.6}
 .safe-yes{color:#2e7d32;font-weight:700}
 .safe-no{color:#c62828;font-weight:700}
@@ -75,7 +75,7 @@
 .drug-page .cta-box a{display:inline-block;padding:12px 28px;background:var(--green);color:var(--white);border-radius:8px;font-weight:700;text-decoration:none;font-size:.92rem}
 .drug-page .disclaimer{font-size:.76rem;color:var(--gray-500);margin-top:20px;padding:12px;background:var(--gray-50);border-radius:6px;line-height:1.7}
 @media(max-width:600px){
-  .dose-table .dose-cell,.dose-table .sp-cell{white-space:normal}
+  .dose-table .dose-cell,.dose-table .sp-cell{white-space:normal;min-width:0}
   .dose-table th,.dose-table td{padding:6px 6px}
 }
 </style>
