@@ -662,6 +662,36 @@ def _disease_slug(disease) -> str:
     return _re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
+def _horse_page_fields(record: dict) -> dict:
+    """Give a horse record the field names the disease page reads.
+
+    Horse records use their own names (name_en, etiology, treatment_protocol ...),
+    so without this the page silently drops the cause, pathophysiology, diagnosis
+    and treatment sections. Same mapping as the disease browser in health_checker.
+    """
+    g = record.get
+    exams = [(e[1], e[2]) for e in g("recommended_exams") or [] if isinstance(e, tuple | list) and len(e) >= 3]
+    return {
+        **record,
+        "name": g("name_en") or "",
+        "description": g("clinical_signs_detail_en") or "",
+        "clinical_signs": g("clinical_signs_detail_en") or "",
+        "clinical_signs_ja": g("clinical_signs_detail") or "",
+        "causes": g("etiology_en") or "",
+        "causes_ja": g("etiology") or g("risk_factors") or "",
+        "pathophysiology": g("pathophysiology_en") or "",
+        "pathophysiology_ja": g("pathophysiology") or "",
+        "treatment": g("treatment_protocol_en") or "",
+        "treatment_ja": g("treatment_protocol") or g("general_management") or "",
+        "prevention": g("prevention_en") or "",
+        "prevention_ja": g("prevention") or "",
+        "prognosis": g("prognosis_en") or "",
+        "prognosis_ja": g("prognosis") or "",
+        "recommended_tests": [en for _ja, en in exams],
+        "recommended_tests_display": [{"id": en, "name_ja": ja, "name_en": en} for ja, en in exams],
+    }
+
+
 def _render_treatment_adjunct_html(text):
     """Render treatment text, splitting the sponsored ECVN block into a clearly
     labelled PR/own-product note (server-side mirror of app.js
@@ -1234,6 +1264,9 @@ def disease_detail(species: str, disease_slug: str):
                 )
             }
 
+    if species_key == "horse" and "etiology" in disease:
+        disease = _horse_page_fields(disease)
+
     # Fill empty clinical_signs / diagnosis sections from the record's own
     # signs and recommended tests (same read-time grounding as the SPA disease
     # browser in health_checker) so the SEO page shows the sections its SQLite
@@ -1379,6 +1412,7 @@ def disease_detail(species: str, disease_slug: str):
 
     return render_template(
         "disease_detail.html",
+        disease_slug=disease_slug,
         disease=disease,
         treatment_html=treatment_html,
         species=species_key,

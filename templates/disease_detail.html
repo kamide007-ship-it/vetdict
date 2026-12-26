@@ -14,8 +14,8 @@
 <meta name="twitter:title" content="{{ disease.name_ja or disease.name }} | VetDict">
 <meta name="twitter:description" content="{{ (disease.description_ja or disease.description or '')[:200] }}">
 <meta name="twitter:image" content="https://vetdict.info/static/og-image.png">
-<meta property="og:url" content="https://vetdict.info/diseases/{{ species }}/{{ disease.name | lower | replace(' ', '-') | replace('(', '') | replace(')', '') | replace('/', '-') }}">
-<link rel="canonical" href="https://vetdict.info/diseases/{{ species }}/{{ disease.name | lower | replace(' ', '-') | replace('(', '') | replace(')', '') | replace('/', '-') }}">
+<meta property="og:url" content="https://vetdict.info/diseases/{{ species }}/{{ disease_slug }}">
+<link rel="canonical" href="https://vetdict.info/diseases/{{ species }}/{{ disease_slug }}">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
