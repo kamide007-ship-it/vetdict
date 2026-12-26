@@ -583,6 +583,7 @@ _DISEASE_MODULES: dict[str, str] = {
     "lizard": "api.species.lizard_diseases",
     "amphibian": "api.species.amphibian_diseases",
     "fish": "api.species.fish_diseases",
+    "cattle": "api.species.cattle_diseases",
     "exotic_other": "api.species.exotic_other_diseases",
 }
 
@@ -607,6 +608,7 @@ _SPECIES_ICONS: dict[str, str] = {
     "lizard": "\U0001f98e",
     "amphibian": "\U0001f438",
     "fish": "\U0001f41f",
+    "cattle": "\U0001f404",
     "exotic_other": "\U0001f999",
 }
 
@@ -919,7 +921,7 @@ def diseases_search():
 
 @app.route("/diseases")
 def diseases_hub():
-    """Top-level diseases hub page listing all 21 species with disease counts."""
+    """Top-level diseases hub page listing all 22 species with disease counts."""
     from api.disease_store import SPECIES_META
 
     species_list = []
@@ -1457,6 +1459,7 @@ _DRUG_SPECIES_LABELS: dict[str, tuple[str, str]] = {
     "lizard": ("トカゲ", "Lizard"),
     "amphibian": ("両生類", "Amphibian"),
     "fish": ("魚", "Fish"),
+    "cattle": ("牛", "Cattle"),
     "pig": ("豚", "Pig"),
     "exotic_other": ("その他エキゾチック", "Exotic Other"),
     "others": ("その他", "Other"),
@@ -2228,6 +2231,7 @@ def api_dashboard_stats_detailed():
         ("lizard", "api.species.lizard_diseases", "DISEASES"),
         ("amphibian", "api.species.amphibian_diseases", "DISEASES"),
         ("fish", "api.species.fish_diseases", "DISEASES"),
+        ("cattle", "api.species.cattle_diseases", "DISEASES"),
         ("exotic_other", "api.species.exotic_other_diseases", "DISEASES"),
     ]
 

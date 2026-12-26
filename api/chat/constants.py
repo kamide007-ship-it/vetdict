@@ -22,6 +22,7 @@ _GENERIC_SPECIES = [
     "lizard",
     "amphibian",
     "fish",
+    "cattle",
     "exotic_other",
 ]
 
@@ -46,6 +47,7 @@ SPECIES_LABELS = {
     "lizard": {"ja": "トカゲ", "en": "Lizard"},
     "amphibian": {"ja": "両生類", "en": "Amphibian"},
     "fish": {"ja": "魚", "en": "Fish"},
+    "cattle": {"ja": "牛", "en": "Cattle"},
     "exotic_other": {"ja": "その他エキゾチック", "en": "Other Exotic"},
 }
 
@@ -104,6 +106,11 @@ _SPECIES_KEYWORDS_EN = [
     ("guppy", "fish"),
     ("koi", "fish"),
     ("fish", "fish"),
+    ("cattle", "cattle"),
+    ("heifer", "cattle"),
+    ("heifers", "cattle"),
+    ("calf", "cattle"),
+    ("calves", "cattle"),
     ("snake", "snake"),
     ("bird", "bird"),
 ]
@@ -166,6 +173,10 @@ _SPECIES_KEYWORDS_JA = [
     ("蛇", "snake"),
     ("鯉", "fish"),
     ("魚", "fish"),
+    ("乳牛", "cattle"),
+    ("子牛", "cattle"),
+    ("肉牛", "cattle"),
+    ("牛", "cattle"),
 ]
 
 # Compounds where a species kanji is part of an unrelated word (false positives).
@@ -197,9 +208,41 @@ _JA_BLOCKED_COMPOUNDS = (
     "焼鳥",
     "兎唇",
     "ヘビー",
+    # 牛乳・牛肉など、食べ物や別の言葉に入る「牛」は患畜ではない。
+    # 「牛乳」は「牛乳房炎」「牛乳頭腫」と重なるため、下の正規表現で扱う。
+    "牛肉",
+    "牛脂",
+    "牛皮",
+    "牛骨",
+    "牛革",
+    "牛すじ",
+    "牛スジ",
+    "牛筋",
+    "牛レバー",
+    "牛タン",
+    "牛アキレス",
+    "牛ひき",
+    "牛ミンチ",
+    "牛ガム",
+    "牛ひづめ",
+    "牛タンパク",
+    "牛由来",
+    "牛血清",
+    "牛初乳",
+    "牛丼",
+    "牛蒡",
+    "牛歩",
+    "蝸牛",
+    "海牛",
 )
 
+_JA_COW_MILK = re.compile(r"牛乳(?![房頭熱])")
+
 _EN_KEYWORD_PATTERNS = [(re.compile(r"\b" + re.escape(kw) + r"\b"), sp) for kw, sp in _SPECIES_KEYWORDS_EN]
+# "cow's milk" in a diet history is food, not the patient.
+_EN_KEYWORD_PATTERNS.append(
+    (re.compile(r"\bcows?\b(?!['\u2019]?s?[\s-]+milk\b(?! (?:fever|drop|yield|production)))"), "cattle")
+)
 
 
 def detect_species_from_text(message):
@@ -223,6 +266,7 @@ def detect_species_from_text(message):
                 break
             blocked_ranges.append((j, j + len(compound)))
             start = j + 1
+    blocked_ranges.extend(m.span() for m in _JA_COW_MILK.finditer(message))
 
     def _is_blocked(pos, length):
         return any(a <= pos and pos + length <= b for a, b in blocked_ranges)

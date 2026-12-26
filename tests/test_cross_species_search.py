@@ -21,7 +21,7 @@ class TestDiseaseSearchIndex:
         """The committed index artifact covers every species with names."""
         index = _disease_search_index()
         assert len(index) > 5000
-        assert len({e["species"] for e in index}) == 21
+        assert len({e["species"] for e in index}) == 22
         assert all(e.get("name") or e.get("name_ja") for e in index)
 
 

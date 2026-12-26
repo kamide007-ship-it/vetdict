@@ -28,7 +28,7 @@ A clinical decision support platform for veterinarians and veterinary students �
 
 ### Disease Database
 - 7,000+ diseases with Japanese / English bilingual descriptions
-- 21 species: Dog (622), Cat (550), Horse (621), Rabbit (452), Bird (551), Parakeet (459), Parrot (283), Guinea Pig (346), Hamster (321), Chinchilla (278), Ferret (277), Hedgehog (244), Sugar Glider (221), Degu (201), Reptile (286), Tortoise (288), Snake (248), Lizard (250), Amphibian (258), Fish (45), Exotic Other (292)
+- 22 species: Dog (622), Cat (550), Horse (621), Rabbit (452), Bird (551), Parakeet (459), Parrot (283), Guinea Pig (346), Hamster (321), Chinchilla (278), Ferret (277), Hedgehog (244), Sugar Glider (221), Degu (201), Reptile (286), Tortoise (288), Snake (248), Lizard (250), Amphibian (258), Fish (45), Exotic Other (292)
 
 ### Drug Dictionary
 - 610+ drugs across 49 categories with species-specific dosage, safety, routes, formulations, and drug interactions
@@ -76,7 +76,7 @@ vetdict/
 │   ├── health_checker.py   # Checkbox UI blueprint
 │   ├── diagnostic_chat.py  # Chat interface
 │   ├── drug_dictionary.py  # Drug database
-│   └── species/            # 21 species disease modules
+│   └── species/            # 22 species disease modules
 ├── reco2/                  # AI integrity control layer
 │   ├── engine.py           # Evaluation algorithm (psi scoring)
 │   ├── input_gate.py       # Input risk analysis

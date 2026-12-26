@@ -1,4 +1,4 @@
-"""Species husbandry / care environment data for all 21 species.
+"""Species husbandry / care environment data for all 22 species.
 
 Each species entry contains bilingual (ja/en) information about:
 - temperature: Optimal temperature range
@@ -1605,6 +1605,59 @@ HUSBANDRY_DATA: dict = {
                     "ja": "最も費用と手間がかかる水槽タイプ。新しい魚は全て隔離（白点病/ウーディニウムが水槽を壊滅させる）。銅系薬品は無脊椎動物を殺す。始める前に徹底的にリサーチ — 学習曲線が急。",
                 },
             },
+        ],
+    },
+    # =========================================================================
+    # 牛 (Cattle)
+    # =========================================================================
+    "cattle": {
+        "name": "Cattle",
+        "name_ja": "牛",
+        "temperature": {
+            "en": "Adult cattle handle cold well but not heat; high-yielding cows start to suffer when it is warm and humid. Provide shade, moving air and cooling in summer. Newborn calves need dry bedding and shelter from draughts.",
+            "ja": "成牛は寒さに強く、暑さに弱い。泌乳量の多い牛は、蒸し暑いだけで負担が出る。夏は日陰、送風、体を冷やす設備を用意する。生まれたばかりの子牛には、乾いた敷料と隙間風を防ぐ場所が要る。",
+        },
+        "humidity": {
+            "en": "Humidity adds to heat load, and damp, stale air favours pneumonia. Ventilate the barn all year, including winter.",
+            "ja": "湿度が高いほど暑さの負担は増す。湿ってよどんだ空気は肺炎を招く。冬も含め、一年を通して牛舎を換気する。",
+        },
+        "housing": {
+            "en": "Give every cow a clean, dry, soft place to lie down and enough feeding space for all to eat together. Floors should be non-slip and scraped often to protect feet and udders. Keep a separate calving pen and an isolation pen.",
+            "ja": "どの牛にも、清潔で乾いた柔らかい寝場所と、全頭が一緒に食べられる飼槽の幅を確保する。床は滑りにくくし、こまめに除糞して蹄と乳房を守る。分娩房と隔離房は分けて用意する。",
+        },
+        "diet": {
+            "en": "Forage is the base of the ration; the rumen needs long fibre. Change feeds gradually, never let hungry cattle reach free grain, and keep clean water in reach at all times. Plan the dry period and the weeks around calving separately.",
+            "ja": "飼料の土台は粗飼料で、第一胃には長い繊維が欠かせない。飼料の切り替えは少しずつ行う。空腹の牛を穀物に近づけない。きれいな水をいつでも飲めるようにする。乾乳期と分娩前後の飼料は別に組む。",
+        },
+        "enrichment": {
+            "en": "Grazing or an exercise yard, a brush to rub on, and calm handling all help. Calves benefit from being able to suck and from hay to chew.",
+            "ja": "放牧や運動場、体をこすれるブラシ、穏やかな扱いが役に立つ。子牛には、吸う行動ができることと、かめる乾草があるとよい。",
+        },
+        "socialization": {
+            "en": "Cattle are herd animals with a stable rank order. Isolation is stressful, and each regrouping brings fighting and lower intake, so keep moves few.",
+            "ja": "牛は順位のある群れで暮らす。1頭だけにすると強い負担になる。群れ替えのたびに争いが起き、食べる量も落ちるため、移動は少なくする。",
+        },
+        "notes": {
+            "en": "Cattle are food animals: every medicine carries a withdrawal period for milk and meat, so keep written treatment records. Quarantine and test bought-in animals. Report suspected notifiable disease to the Livestock Hygiene Service Center (Japan) or the local authority at once.",
+            "ja": "牛は食用の家畜で、薬には乳と肉の休薬期間がある。治療の記録を必ず残す。導入牛は隔離して検査する。監視伝染病を疑えば、すぐ家畜保健衛生所へ連絡する。",
+        },
+        "subtypes": [
+            {
+                "name": "Newborn and Pre-weaned Calf",
+                "name_ja": "新生子牛・哺乳子牛",
+                "housing": {
+                    "en": "Clean, deep-bedded, draught-free pen, away from adult manure.",
+                    "ja": "成牛の糞から離した、清潔で敷料の厚い、隙間風の入らない房で飼う。",
+                },
+                "diet": {
+                    "en": "Good-quality colostrum as soon as possible after birth, ideally within the first hours, because absorption of antibodies falls quickly and stops within about a day.",
+                    "ja": "生まれたらできるだけ早く、質のよい初乳を十分に飲ませる。抗体を吸収する力は急に落ち、約1日でなくなる。",
+                },
+                "notes": {
+                    "en": "Diarrhoea and pneumonia are the main threats. Dip the navel, check appetite and faeces every day.",
+                    "ja": "主な敵は下痢と肺炎である。臍を消毒し、食欲と糞を毎日確かめる。",
+                },
+            }
         ],
     },
     # =========================================================================
