@@ -16,6 +16,7 @@ from functools import lru_cache
 from flask import Blueprint, jsonify, request
 
 from api.content_quality import enrich_disease_content
+from api.test_labels import TEST_LABELS_JA
 
 logger = logging.getLogger(__name__)
 
@@ -255,7 +256,8 @@ def _translate_test_id_ja(tid: str) -> str:
         return tid
     if _CJK_PATTERN.search(tid):
         return tid
-    return _TEST_ID_JA.get(tid.lower(), _humanize_test_id(tid))
+    key = tid.lower()
+    return _TEST_ID_JA.get(key) or TEST_LABELS_JA.get(key) or _humanize_test_id(tid)
 
 
 def _translate_test_id_en(tid: str) -> str:

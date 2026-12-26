@@ -18,6 +18,8 @@ from __future__ import annotations
 from dataclasses import dataclass, field
 from typing import Any
 
+from api.test_labels import TEST_LABELS_JA
+
 # レッドフラグ症状 - これらが入力された場合は緊急疾患を優先
 RED_FLAG_SYMPTOMS = {
     "respiratory_distress",
@@ -240,7 +242,7 @@ def _humanize_id(
         entry = _DEFAULT_TEST_NAMES[sid]
         return {"id": sid, "name_ja": entry["ja"], "name_en": entry["en"]}
     en = sid.replace("_", " ").strip().capitalize()
-    return {"id": sid, "name_ja": en, "name_en": en}
+    return {"id": sid, "name_ja": TEST_LABELS_JA.get(sid, en), "name_en": en}
 
 
 def _detect_red_flags_in_input(input_symptom_ids: list[str]) -> list[str]:
