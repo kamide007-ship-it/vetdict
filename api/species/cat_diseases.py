@@ -8730,7 +8730,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Feline Motion Sickness (Travel Sickness)",
         "name_ja": "猫の乗り物酔い（動揺病）",
-        "symptoms": {"vomiting", "drooling", "lethargy", "anxiety", "vocalization_changes"},
+        "symptoms": {"behavioral_changes", "drooling", "lethargy", "vocalization_changes", "vomiting"},
         "description": "Nausea, hypersalivation and vomiting provoked by travel, mediated by the vestibular system. In cats the fear and stress of travel and the carrier usually dominate, so signs are as much about anxiety (restlessness, vocalisation, drooling, inappropriate elimination) as about vomiting. It is more common in cats not habituated to the carrier and to car travel.",
         "description_ja": "移動によって誘発される悪心・過流涎・嘔吐で、前庭系を介して起こる。猫では移動やキャリーに対する恐怖・ストレスが主体となることが多く、嘔吐と同程度に不安徴候（落ち着かない・鳴く・流涎・不適切排泄）が目立つ。キャリーや車移動に慣れていない猫で多い。",
         "pathophysiology": "Vestibular input from vehicle motion reaches the emetic centre via the vestibular nuclei and the chemoreceptor trigger zone (neurokinin-1/substance P and histaminergic pathways). In cats a large conditioned fear/stress component — of the carrier, handling and the car — amplifies autonomic signs, so anxiety and motion sickness are closely intertwined.",
@@ -8757,14 +8757,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Feline Electrical Cord Injury (Electrocution)",
         "name_ja": "猫の感電（電気コード咬傷）",
-        "symptoms": {
-            "burn_marks",
-            "drooling",
-            "oral_ulcers",
-            "difficulty_breathing",
-            "open_mouth_breathing",
-            "collapse",
-        },
+        "symptoms": {"burn_marks", "collapse", "drooling", "labored_breathing", "open_mouth_breathing", "oral_ulcers"},
         "description": "Injury from biting or chewing an electrical cord (mainly kittens) or contact with a live wire. Low-voltage household current typically causes electrothermal burns at the lip commissures and tongue and, characteristically, DELAYED non-cardiogenic (neurogenic) pulmonary edema several hours later; high-voltage current can cause cardiac arrhythmias and arrest. In a cat, open-mouth breathing signals severe respiratory distress and is an emergency. A cat that looks stable can deteriorate hours after the shock.",
         "description_ja": "電気コードを咬む・噛む（主に子猫）、または通電中の配線への接触で生じる損傷。低電圧の家庭用電流では口角・舌の電気熱傷が典型で、特徴的に数時間後に遅発性の非心原性（神経原性）肺水腫を来す。高電圧では心不整脈・心停止を生じうる。猫の開口呼吸は重度の呼吸窮迫を示す救急徴候である。受傷直後は安定して見えても数時間後に悪化しうる。",
         "pathophysiology": "Current passing through tissue generates electrothermal burns at the contact points and can trigger arrhythmias. The hallmark neurogenic pulmonary edema arises from a massive sympathetic (catecholamine) surge that shifts blood into the pulmonary circulation and raises capillary permeability; it is often delayed 1-36 h. Oral burns demarcate and slough over several days and may create an oronasal fistula. Cats tolerate respiratory compromise and handling stress poorly, so minimal-stress handling is essential.",
@@ -12102,7 +12095,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Pseudopregnancy (Feline)",
         "name_ja": "猫の偽妊娠（想像妊娠）",
-        "symptoms": {"mammary_masses", "swelling", "lethargy", "anxiety"},
+        "symptoms": {"behavioral_changes", "lethargy", "mammary_masses", "swelling"},
         "description": "Non-pregnant state with pregnancy-like signs after ovulation in unmated queens, caused by prolonged luteal function.",
         "description_ja": "発情排卵後の非妊娠状態で妊娠様徴候を呈する。猫では交配誘発排卵なので未交配でも発生可能。",
         "pathophysiology": "Cats are induced ovulators, but ovulation can occur without mating (e.g. after stroking or environmental stimuli). The resulting non-pregnant luteal phase causes sustained progesterone and, as it ends, mammary hyperplasia and lactation with nesting behaviour, reduced courtship and sometimes polydipsia. Clinically overt pseudopregnancy is much less common in cats than in dogs.",
@@ -12145,7 +12138,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Ovarian Cysts (Feline)",
         "name_ja": "猫の卵巣嚢胞（持続性発情）",
-        "symptoms": {"prolonged_estrus", "vaginal_discharge", "lethargy"},
+        "symptoms": {"behavioral_changes", "lethargy", "vaginal_discharge", "vocalization_changes"},
         "description": "Ovarian cysts causing persistent estrus or nymphomania in queens due to anovulation or interrupted estrous cycles.",
         "description_ja": "卵巣嚢胞による持続性発情またはnymph omania。排卵障害や発情周期の中断に伴う。",
         "pathophysiology": "Fluid-filled ovarian cysts disturb ovarian hormone secretion. Oestrogen-producing (follicular) cysts cause persistent oestrogen exposure and prolonged oestrus (behavioural oestrus lasting >3 weeks); ovulation fails (anovulation) or luteinisation after ovulation is incomplete, and the cat's response to the induced-ovulation stimulus is altered.",
@@ -12271,14 +12264,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Feline Sepsis and Septic Shock",
         "name_ja": "猫の敗血症・敗血症性ショック",
-        "symptoms": {
-            "collapse",
-            "fever",
-            "low_temperature",
-            "pale_gums",
-            "rapid_breathing",
-            "weak_pulse",
-        },
+        "symptoms": {"collapse", "fever", "hypothermia", "labored_breathing", "pale_gums", "weakness"},
         "description": "Life-threatening systemic infection with organ dysfunction in cats. Cats often present hypothermic (not febrile), bradycardic (not tachycardic) - opposite to dogs/humans. Distinct shock organ pattern: lungs and airways (vs dogs: liver/GI). High mortality without aggressive ICU care.",
         "description_ja": "猫の臓器機能不全を伴う生命を脅かす全身感染症。犬・ヒトと異なり低体温（発熱でない）・徐脈（頻脈でない）が多い。ショック標的臓器も犬と異なり肺・気道（犬：肝・消化管）。集中治療なしでは死亡率高。",
         "pathophysiology": "Pathogen-associated molecular patterns (PAMPs - LPS, peptidoglycan) activate TLRs/NLRs on macrophages -> NF-kB -> cytokine storm (TNF-alpha, IL-1, IL-6). Endothelial activation: increased permeability, leukocyte adhesion. Coagulation: tissue factor expression, antithrombin/protein C consumption -> DIC. CAT-SPECIFIC PATHOPHYSIOLOGY: (1) Hypothermia (rectal <37.5°C) far more common than fever - poor prognostic sign; relative bradycardia common despite shock (heart rates 120-160 bpm normal in shock); (2) Lung is dominant shock organ in cats - early onset of acute lung injury / ARDS-like syndrome with rapid respiratory deterioration; (3) Cats prone to septic peritonitis from pyometra rupture, GI perforation (foreign body), bite wounds, pyothorax extension; (4) Reduced compensatory cardiovascular reserve -> rapid progression to refractory shock. Distributive shock: NO + bradykinin -> vasodilation -> low SVR. Mitochondrial dysfunction -> cytopathic hypoxia. MODS: lungs (ALI/ARDS), kidneys (AKI), heart (myocardial depression), CNS (septic encephalopathy), GI (translocation), liver, coagulation (DIC).",
@@ -12309,13 +12295,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Feline Anaphylaxis",
         "name_ja": "猫のアナフィラキシー",
-        "symptoms": {
-            "collapse",
-            "difficulty_breathing",
-            "rapid_breathing",
-            "skin_redness",
-            "weak_pulse",
-        },
+        "symptoms": {"collapse", "labored_breathing", "skin_lesions", "weakness"},
         "description": "IgE-mediated systemic hypersensitivity reaction. Unlike dogs (hepatic shock organ), CATS have lung/airway shock pattern - severe bronchoconstriction + pulmonary edema dominate. Bee/wasp stings, drug reactions (antibiotics, NSAIDs), vaccines main triggers.",
         "description_ja": "IgE介在性全身性過敏反応。犬（肝臓がショック標的）と異なり、猫は肺・気道がショック標的 — 重度気管支攣縮＋肺水腫が主体。ハチ刺傷、薬剤反応（抗菌薬、NSAIDs）、ワクチンが主誘因。",
         "pathophysiology": "Sensitization phase: prior exposure to allergen -> antigen-specific IgE produced -> binds FcepsilonRI on mast cells/basophils. Re-exposure: antigen cross-links adjacent IgE-FcepsilonRI -> degranulation -> preformed mediators (histamine, tryptase, heparin) + newly synthesized (LTC4, LTD4, PGD2, PAF). FELINE-SPECIFIC SHOCK ORGAN: lungs and airways are dominant target tissue (vs dogs: liver/GI). Mechanisms: (1) severe bronchoconstriction from histamine + LTC4/LTD4 -> respiratory distress, wheezing, cyanosis - resembles severe asthma attack but with systemic signs; (2) pulmonary edema from increased capillary permeability; (3) glottic edema -> upper airway obstruction; (4) peripheral vasodilation -> distributive shock; (5) GI signs (vomiting, diarrhea) common in cats too. Biphasic anaphylaxis: 5-20% have late-phase recurrence 6-24h after initial resolution. Common triggers: hymenoptera venoms, antibiotics (especially penicillins, cephalosporins), NSAIDs, propofol (rare), vaccines (FeLV, rabies most common), iodinated contrast, transfusion reactions, food allergens (rare). Anaphylactoid reactions (non-IgE mediated): direct mast cell degranulation by drugs (vancomycin, opioids), can mimic true anaphylaxis but no prior sensitization.",
@@ -12345,12 +12325,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Feline Mamushi Pit Viper Envenomation (Japan)",
         "name_ja": "猫のマムシ咬傷（日本特異的）",
-        "symptoms": {
-            "low_temperature",
-            "pain_on_touch",
-            "skin_redness",
-            "swelling",
-        },
+        "symptoms": {"hypothermia", "pain", "skin_lesions", "swelling"},
         "description": "Mamushi (Gloydius blomhoffii) bite in cats - more severe per body weight than dogs due to smaller size + cats often hide making delayed presentation common. Hemorrhagic + cytotoxic venom causing severe local swelling, VICC, AKI.",
         "description_ja": "猫のマムシ（Gloydius blomhoffii）咬傷 — 体重当たりの毒量が犬より重く、猫は隠れる習性で来院遅延が多い。出血毒・細胞毒で重度局所腫脹・VICC・急性腎障害。",
         "pathophysiology": "Same toxin pathophysiology as dogs (SVMP, PLA2, serine proteases) but FELINE-SPECIFIC FEATURES: (1) smaller body size = higher venom dose per kg -> more severe systemic effects; (2) cats often hide after envenomation - frequently presented 12-24h post-bite with established VICC, AKI; (3) higher mortality than dogs even with treatment (5-15% vs <2% for dogs); (4) bite location: paw/leg most common (cats less likely to face-sniff snakes), face/muzzle 15-20%; (5) more pronounced cardiovascular collapse (cats less reserve); (6) higher rate of acute kidney injury from myoglobinuria + direct nephrotoxicity; (7) skin necrosis frequent due to thinner subcutaneous tissue. Severity grading: Grade I (local swelling), II (limb swelling), III (whole limb), IV (systemic VICC/AKI).",
@@ -12416,12 +12391,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Methimazole Adverse Drug Reactions in Cats",
         "name_ja": "猫のメチマゾール副作用（甲状腺機能亢進症治療）",
-        "symptoms": {
-            "fever",
-            "pale_gums",
-            "skin_itching",
-            "skin_redness",
-        },
+        "symptoms": {"fever", "itching", "pale_gums", "skin_lesions"},
         "description": "Adverse drug reactions to methimazole (anti-thyroid medication) in 15-20% of treated hyperthyroid cats. Range from mild GI upset to severe hematological toxicity (agranulocytosis, thrombocytopenia), hepatotoxicity, and facial pruritus syndrome. Most reactions resolve with discontinuation but may necessitate alternative treatment.",
         "description_ja": "甲状腺機能亢進症治療の抗甲状腺薬メチマゾールへの副作用。治療猫の15-20%に発現。軽度消化器症状から重度血液毒性（顆粒球減少症、血小板減少症）、肝毒性、顔面掻痒症候群まで多彩。多くは薬剤中止で寛解するが、代替治療必要となることも。",
         "pathophysiology": "Methimazole inhibits thyroid peroxidase (TPO) -> blocks T4/T3 synthesis. Adverse effect mechanisms: (1) GI upset (10-15% of cats) - direct mucosal irritation, dose-related; (2) Facial pruritus syndrome (2-3% of cats) - immune-mediated facial dermatitis with intense pruritus, self-trauma to face/neck; appears within 4 weeks of starting; mechanism poorly understood, possibly hapten-mediated immunologic; (3) Hepatotoxicity (1-2%) - drug-induced cholestatic hepatitis, hepatocellular necrosis; idiosyncratic, not dose-related; (4) Bone marrow toxicity (1-3%) - agranulocytosis (severe neutropenia <1000/microL), thrombocytopenia, less commonly aplastic anemia; idiosyncratic immune-mediated mechanism; (5) Coagulopathy - vitamin K-dependent factor reduction; (6) Lupus-like syndrome (rare) - ANA-positive, polyarthritis; (7) Acquired myasthenia gravis (rare) - immune-mediated. Most reactions occur within first 3 months of treatment, especially first 3-4 weeks. Risk factors: high doses (>5 mg/cat/day), prolonged duration, concurrent medications, breed predisposition (exotic shorthair higher risk reported).",
@@ -12451,7 +12421,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Feline Mosquito Bite Hypersensitivity",
         "name_ja": "猫の蚊刺過敏症（蚊刺症）",
-        "symptoms": {"skin_lesions", "skin_redness", "skin_itching", "scratching", "facial_swelling", "fever"},
+        "symptoms": {"facial_swelling", "fever", "itching", "skin_lesions"},
         "description": "Cat-specific hypersensitivity reaction to mosquito saliva proteins, causing distinctive crusting/ulcerative dermatitis predominantly on bridge of nose, ear pinnae, paw pads, and other thinly-haired areas. Seasonal in temperate climates, year-round in tropical/Japan summer-fall. Common cause of feline 'eosinophilic granuloma complex' confusion.",
         "description_ja": "猫特異的な蚊唾液タンパクへの過敏反応で、特徴的な痂皮/潰瘍性皮膚炎が鼻梁、耳介、肉球、他薄毛域に主に出現。温帯気候で季節性、熱帯/日本夏-秋で通年性。猫の好酸球性肉芽腫症候群混同の頻原因。",
         "pathophysiology": "Type I (immediate) and Type IV (delayed) hypersensitivity to mosquito salivary proteins (Aedes spp., Culex spp.) - prior exposure required for sensitization. Reaction sites: thin-haired areas where mosquitoes preferentially feed - bridge of nose, ear pinnae (especially margins), paw pads (rare), scrotum/perineum. Sequelae: (1) initial papules/erythema 24-48h post-bite; (2) progressive crusting + ulceration as bites accumulate; (3) self-trauma from intense pruritus worsens lesions; (4) secondary bacterial infection (often Staphylococcus); (5) eosinophilic infiltration histologically (mimics eosinophilic granuloma complex - distinguishing requires history + biopsy + allergen testing). Distinguished from other feline dermatoses: (a) seasonal pattern (warm months); (b) outdoor access (indoor-only cats rarely affected unless mosquito intrusion); (c) lesion distribution (face/ear/paws specifically); (d) eosinophilia on systemic CBC + tissue biopsy showing eosinophilic dermatitis with focal perforating folliculitis. Pathognomonic histology: eosinophil-rich dermatitis with mosquito 'mouth part' fragments occasionally visible. Most outdoor cats develop some sensitization after age 2-3.",
@@ -12505,7 +12475,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Feline Small Cell Intestinal Lymphoma",
         "name_ja": "猫小細胞性腸リンパ腫",
-        "symptoms": {"weight_loss", "vomiting", "diarrhea", "appetite_loss", "lethargy", "appetite_increase"},
+        "symptoms": {"appetite_loss", "diarrhea", "increased_appetite", "lethargy", "vomiting", "weight_loss"},
         "description": "Most common form of feline lymphoma in modern era - low-grade T-cell lymphoma of the small intestine in older cats. Slowly progressive disease with chronic vomiting, weight loss, and diarrhea. Differentiating from inflammatory bowel disease (IBD) is challenging - may represent same disease spectrum. Excellent response to chlorambucil + prednisolone with median survival 1.5-2 years.",
         "description_ja": "現代の猫リンパ腫最頻型 — 高齢猫の小腸の低悪性度T細胞リンパ腫。慢性嘔吐、体重減少、下痢を伴う緩徐進行性疾患。炎症性腸疾患（IBD）との鑑別が課題 — 同一疾患スペクトラムかもしれない。クロラムブシル＋プレドニゾロンへの優良反応で生存期間中央値1.5-2年。",
         "pathophysiology": "Low-grade malignancy of small lymphocytes (T-cells, mainly CD3+) infiltrating the intestinal mucosa and lamina propria, especially small intestine (jejunum-ileum); colon less affected. Pathology: monomorphic population of small/medium lymphocytes diffusely infiltrating villi (often expanded); cells may extend through intestinal wall. Distinguished from large cell (high-grade) intestinal lymphoma by cell size + clinical course. Distinguished from IBD by: (1) histology (monoclonal cell population vs IBD polyclonal); (2) PARR (PCR for antigen receptor rearrangement) - clonal T-cell receptor gene rearrangement; (3) immunohistochemistry (CD3+, monoclonal); (4) absence of significant plasma cell infiltrate (vs IBD plasma cell-rich). NOTE: IBD and small cell lymphoma may exist on a spectrum - some cats progress from IBD to lymphoma over years. Chronic Helicobacter infection, dietary antigens, immune dysregulation suspected as drivers. Most affected cats are >9 years old (median 12-13). Clinical course: chronic insidious onset over months to years; gradual weight loss (often unrecognized initially); intermittent vomiting (often hairball-like, unproductive); chronic diarrhea (sometimes with melena/hematochezia in advanced); hyporexia or paradoxical hyperphagia (cobalamin deficiency causes B12 hunger). Cobalamin deficiency very common (50-80%) - both diagnostic and treatment target.",
@@ -12535,7 +12505,7 @@ DISEASES: List[Dict[str, Any]] = [
     {
         "name": "Feline Patellar Luxation",
         "name_ja": "猫の膝蓋骨脱臼",
-        "symptoms": {"limping_rl", "limping_rr", "stiffness", "pain_on_touch", "reluctance_move"},
+        "symptoms": {"lameness", "pain", "reluctance_to_jump", "stiffness"},
         "description": "Congenital or acquired medial/lateral displacement of patella from trochlear groove. Less common in cats than dogs but increasingly recognized in Devon Rex, Abyssinian, and other purebred lines. Medial luxation predominates (75%); often bilateral. Many cats are sub-clinical and tolerate well; surgical correction for symptomatic Grade III-IV.",
         "description_ja": "膝蓋骨の滑車溝からの先天性または後天性内側/外側変位。犬より頻度低いがデボンレックス、アビシニアン、他純血種血統で増加認識。内側脱臼優位（75%）；しばしば両側性。多くの猫が不顕性で良好耐容；症候性Grade III-IV手術修正。",
         "pathophysiology": "Patellar luxation results from misalignment of quadriceps mechanism: shallow trochlear groove, malformed femoral/tibial bones (varus or valgus), lateralization of tibial tuberosity, dysplastic quadriceps muscles. In cats, often anatomic predisposition is subtle compared to dogs. Pathology grading (Putnam classification, same as dogs): Grade I (patella manually luxated but returns to groove); Grade II (luxates spontaneously, manually replaced); Grade III (constantly luxated, manually reducible but reluxates); Grade IV (constantly luxated, cannot be reduced - severe anatomic abnormality). MEDIAL LUXATION (75%): most common, varus deformity, internal rotation of stifle; LATERAL LUXATION (25%): genu valgum, valgus deformity. Clinical course in cats often subtle - cats compensate well, may show only intermittent skipping or 'bunny-hopping' gait. Older cats with concurrent osteoarthritis may show more severe lameness. Predisposed breeds: Devon Rex (highest prevalence - up to 40%), Abyssinian, Burmese, Maine Coon, Persian, Chartreux. Often bilateral (50%+). Onset: congenital cases recognized 4-6 months; traumatic cases acute lameness with history of fall/jump. Comorbidities: hip dysplasia, cruciate ligament disease (less common in cats), patellar fractures.",
@@ -12645,7 +12615,7 @@ DISEASES: List[Dict[str, Any]] = [
         # 2026-12 gap audit, checked against sources. Can Vet J 2013 (PMID 24155467); Merck Vet Manual
         "name": "Capital Physeal Fracture (Slipped Capital Femoral Epiphysis)",
         "name_ja": "大腿骨頭すべり症（骨端線の離開）",
-        "symptoms": {"lameness", "limping_rl", "limping_rr", "pain_on_touch", "reluctance_to_jump"},
+        "symptoms": {"lameness", "pain", "reluctance_to_jump"},
         "description": "The femoral head slips at its growth plate. It is typical of young, neutered, often overweight male cats and can occur without obvious trauma.",
         "description_ja": "大腿骨の頭が、成長板のところでずれる病気です。去勢した若い太めの雄猫に多く、はっきりしたけががなくても起こります。",
         "causes": "Delayed physeal closure after early neutering combined with excess weight, together with dysplasia of the growth plate itself. Both hips may be affected.",
@@ -12734,7 +12704,7 @@ DISEASES: List[Dict[str, Any]] = [
         # 2026-12 gap audit, checked against sources. Merck Vet Manual (lung flukes); Food Waterborne Parasitol 2023 (10.1016/j.fawpar.2022.e00184); JAVMA 2010 (10.2460/javma.237.7.781)
         "name": "Lung Fluke Infection (Paragonimiasis)",
         "name_ja": "肺吸虫症（パラゴニムス症）",
-        "symptoms": {"coughing", "labored_breathing", "lethargy", "rapid_breathing", "wheezing"},
+        "symptoms": {"coughing", "labored_breathing", "lethargy", "wheezing"},
         "description": "Flukes form cysts in the lungs of cats that eat freshwater crabs or crayfish. The chronic cough is easily mistaken for feline asthma.",
         "description_ja": "淡水のカニやザリガニを食べた猫の、肺に吸虫が嚢胞を作る病気です。長引く咳が出るため、猫喘息とまちがえられます。",
         "causes": "Paragonimus kellicotti in North America; P. westermani and others in Asia, including Japan. Seen in outdoor cats that hunt along streams.",
