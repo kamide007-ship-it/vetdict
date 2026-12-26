@@ -61,6 +61,7 @@ _SPECIES_JA = {
     "amphibian": "両生類",
     "fish": "魚",
     "cattle": "牛",
+    "sheep": "羊",
     "exotic_other": "その他",
 }
 

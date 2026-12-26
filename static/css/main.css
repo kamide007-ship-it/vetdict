@@ -58,6 +58,7 @@ a:hover{text-decoration:underline}
 .logo-sub{display:block;font-size:.7rem;font-weight:500;color:rgba(255,255,255,.75);letter-spacing:.5px;margin-top:-2px}
 .header-nav{display:flex;gap:4px;flex-wrap:wrap;position:relative}
 .header-nav button{color:rgba(255,255,255,.85);font-size:.82rem;padding:10px 14px;min-height:44px;border-radius:8px;transition:background var(--transition-fast),color var(--transition-fast),transform var(--transition-fast);cursor:pointer;font-weight:500;border:none;background:transparent;font-family:var(--font);position:relative}
+@media(min-width:900px) and (max-width:1439px){html[lang="en"] .header-nav{gap:0}html[lang="en"] .header-nav button,html[lang="en"] .header-nav a{padding-left:8px;padding-right:8px;font-size:.76rem}}
 .header-nav button:hover{background:rgba(255,255,255,.12);color:var(--white)}
 .header-nav button:active{transform:scale(.96)}
 .header-nav button:focus-visible{outline:2px solid var(--navy-light);outline-offset:2px}

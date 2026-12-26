@@ -569,7 +569,7 @@ _BIRDS_CS = frozenset({"bird", "parakeet", "parrot", "exotic_other"})
 # 常生歯（切歯・臼歯が生涯伸び続ける）を持つ草食・齧歯類と馬（長冠歯） — 歯のトリミングが適応となる群
 _ELODONT_CS = frozenset({"rabbit", "guinea_pig", "chinchilla", "degu", "hamster", "horse", "exotic_other"})
 _HERBIVORE_SMALL_MAMMALS = frozenset({"rabbit", "guinea_pig", "chinchilla", "degu", "hamster", "exotic_other"})
-_HERBIVORES = _HERBIVORE_SMALL_MAMMALS | frozenset({"horse", "cattle", "tortoise", "lizard", "reptile"})
+_HERBIVORES = _HERBIVORE_SMALL_MAMMALS | frozenset({"horse", "cattle", "sheep", "tortoise", "lizard", "reptile"})
 _BIRDS = frozenset({"bird", "parakeet", "parrot"})
 
 _CROSS_SPECIES_CLAUSES: tuple[tuple[str, frozenset[str]], ...] = (
@@ -939,6 +939,7 @@ _SPECIES_LABEL_JA: Dict[str, str] = {
     "amphibian": "両生類",
     "fish": "魚",
     "cattle": "牛",
+    "sheep": "羊",
     "exotic_other": "その他",
     "exotic other": "その他",
 }

@@ -584,6 +584,7 @@ _DISEASE_MODULES: dict[str, str] = {
     "amphibian": "api.species.amphibian_diseases",
     "fish": "api.species.fish_diseases",
     "cattle": "api.species.cattle_diseases",
+    "sheep": "api.species.sheep_diseases",
     "exotic_other": "api.species.exotic_other_diseases",
 }
 
@@ -609,6 +610,7 @@ _SPECIES_ICONS: dict[str, str] = {
     "amphibian": "\U0001f438",
     "fish": "\U0001f41f",
     "cattle": "\U0001f404",
+    "sheep": "\U0001f411",
     "exotic_other": "\U0001f999",
 }
 
@@ -1460,6 +1462,7 @@ _DRUG_SPECIES_LABELS: dict[str, tuple[str, str]] = {
     "amphibian": ("両生類", "Amphibian"),
     "fish": ("魚", "Fish"),
     "cattle": ("牛", "Cattle"),
+    "sheep": ("羊", "Sheep"),
     "pig": ("豚", "Pig"),
     "exotic_other": ("その他エキゾチック", "Exotic Other"),
     "others": ("その他", "Other"),
@@ -2232,6 +2235,7 @@ def api_dashboard_stats_detailed():
         ("amphibian", "api.species.amphibian_diseases", "DISEASES"),
         ("fish", "api.species.fish_diseases", "DISEASES"),
         ("cattle", "api.species.cattle_diseases", "DISEASES"),
+        ("sheep", "api.species.sheep_diseases", "DISEASES"),
         ("exotic_other", "api.species.exotic_other_diseases", "DISEASES"),
     ]
 

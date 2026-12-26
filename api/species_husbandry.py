@@ -1,4 +1,4 @@
-"""Species husbandry / care environment data for all 22 species.
+"""Species husbandry / care environment data for all 23 species.
 
 Each species entry contains bilingual (ja/en) information about:
 - temperature: Optimal temperature range
@@ -1656,6 +1656,59 @@ HUSBANDRY_DATA: dict = {
                 "notes": {
                     "en": "Diarrhoea and pneumonia are the main threats. Dip the navel, check appetite and faeces every day.",
                     "ja": "主な敵は下痢と肺炎である。臍を消毒し、食欲と糞を毎日確かめる。",
+                },
+            }
+        ],
+    },
+    # =========================================================================
+    # 羊 (Sheep)
+    # =========================================================================
+    "sheep": {
+        "name": "Sheep",
+        "name_ja": "羊",
+        "temperature": {
+            "en": "Fleeced adult sheep tolerate cold well but overheat in warm, humid weather. Give shade and moving air, and shear before the hot season. Wet newborn lambs and freshly shorn sheep chill quickly and need shelter.",
+            "ja": "毛のある成羊は寒さに強いが、蒸し暑さには弱い。日陰と風通しを用意し、暑くなる前に毛刈りをする。ぬれた新生子羊と毛刈り直後の羊は冷えやすく、風雨をしのぐ場所が要る。",
+        },
+        "humidity": {
+            "en": "Damp ground softens the skin between the claws and favours footrot, and stale, humid barn air favours pneumonia. Keep bedding dry and ventilate without draughts at lamb level.",
+            "ja": "湿った地面は趾間の皮膚をふやかし、腐蹄症を招く。湿ってよどんだ舎内の空気は肺炎を招く。敷料を乾かし、子羊の高さに隙間風が当たらないように換気する。",
+        },
+        "housing": {
+            "en": "Dry, well-drained lying area, enough trough space for all to eat at once, individual pens for ewes with newborn lambs, and an isolation pen. Fences must be safe for horns and fleece and keep dogs out.",
+            "ja": "水はけのよい乾いた寝場所と、全頭が一度に食べられる飼槽の幅を確保する。分娩直後の母子用の個別房と、隔離房も用意する。柵は角や羊毛が引っかからず、犬が入れないものにする。",
+        },
+        "diet": {
+            "en": "Good pasture or hay is the base. Change feeds slowly and keep grain out of reach. Raise energy in the last weeks of pregnancy according to body condition and lamb number. Use a mineral mix made for sheep: feeds for cattle or pigs can carry too much copper and poison them.",
+            "ja": "よい牧草か乾草が土台になる。飼料はゆっくり切り替え、穀物は届かない所に置く。妊娠末期は、体の肉づきと胎子の数に合わせてエネルギーを増やす。ミネラルは羊用を使う。牛用や豚用の飼料は銅が多く、羊には中毒の恐れがある。",
+        },
+        "enrichment": {
+            "en": "Space to graze and walk, raised or varied ground, and calm, predictable handling.",
+            "ja": "草を食べて歩ける広さ、起伏のある地面、静かで決まった手順の扱いがよい。",
+        },
+        "socialization": {
+            "en": "Sheep are strongly flock-bound. A sheep kept alone, or separated for treatment, is badly stressed, so keep a companion in sight. A sheep standing apart from the flock is often ill.",
+            "ja": "羊は群れへの結びつきがとても強い。1頭だけにすると強い負担になるため、治療中も仲間が見えるようにする。群れから離れて立つ羊は、病気のことが多い。",
+        },
+        "notes": {
+            "en": "Sheep are food animals: every medicine carries a withdrawal period, so keep written records. Check body condition, eyelid colour, feet and the breech regularly, and base worm control on faecal egg counts. Quarantine bought-in sheep. Pregnant women should avoid lambing ewes and aborted material. Report suspected notifiable disease to the Livestock Hygiene Service Center (Japan) or the local authority at once.",
+            "ja": "羊は食用の家畜で、薬には休薬期間がある。治療の記録を必ず残す。肉づき、まぶたの裏の色、蹄、尻まわりを定期的に見る。寄生虫の対策は糞便の虫卵数をもとに決める。導入羊は隔離する。妊娠中の人は、分娩中の羊や流産したものに近づかない。監視伝染病を疑えば、すぐ家畜保健衛生所へ連絡する。",
+        },
+        "subtypes": [
+            {
+                "name": "Newborn Lamb",
+                "name_ja": "新生子羊",
+                "housing": {
+                    "en": "Clean, dry, draught-free pen with its mother for the first day or two.",
+                    "ja": "生後1〜2日は、清潔で乾いた、隙間風の入らない房で母羊と過ごさせる。",
+                },
+                "diet": {
+                    "en": "Colostrum as early as possible after birth; tube-feed lambs that cannot suck.",
+                    "ja": "生まれたらできるだけ早く初乳を飲ませる。吸えない子羊には管で飲ませる。",
+                },
+                "notes": {
+                    "en": "Chilling and starvation are the main threats in the first days. Dip the navel and check that the belly is full.",
+                    "ja": "最初の数日の主な敵は、冷えと飢えである。臍を消毒し、腹が満ちているかを確かめる。",
                 },
             }
         ],

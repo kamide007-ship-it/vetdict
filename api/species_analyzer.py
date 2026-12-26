@@ -35,6 +35,7 @@ _SPECIES_MODULE_MAP = {
     "ferret": ("api.species.ferret_diseases", "analyze_symptoms"),
     "fish": ("api.species.fish_diseases", "analyze_symptoms"),
     "cattle": ("api.species.cattle_diseases", "analyze_symptoms"),
+    "sheep": ("api.species.sheep_diseases", "analyze_symptoms"),
     "guinea_pig": ("api.species.guinea_pig_diseases", "analyze_symptoms"),
     "hamster": ("api.species.hamster_diseases", "analyze_symptoms"),
     "hedgehog": ("api.species.hedgehog_diseases", "analyze_symptoms"),
@@ -467,6 +468,7 @@ _SPECIES_KEYS = [
     "amphibian",
     "fish",
     "cattle",
+    "sheep",
     "exotic_other",
     "horse",
 ]

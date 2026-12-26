@@ -30,6 +30,7 @@ _NON_DOG_SPECIES = [
     "amphibian",
     "fish",
     "cattle",
+    "sheep",
     "exotic_other",
     "horse",
 ]
@@ -46,7 +47,7 @@ class TestSpeciesHandlers:
         assert set(SPECIES_HANDLERS.keys()) == expected
 
     def test_handler_count(self):
-        assert len(SPECIES_HANDLERS) == 22
+        assert len(SPECIES_HANDLERS) == 23
 
     def test_dog_handler_is_none(self):
         """Dog is handled specially, so handler is None."""

@@ -58,6 +58,7 @@ SPECIES_MODULE_MAP: dict[str, tuple[str, str]] = {
     "amphibian": ("api.species.amphibian_diseases", "DISEASES"),
     "fish": ("api.species.fish_diseases", "DISEASES"),
     "cattle": ("api.species.cattle_diseases", "DISEASES"),
+    "sheep": ("api.species.sheep_diseases", "DISEASES"),
     "exotic_other": ("api.species.exotic_other_diseases", "DISEASES"),
 }
 
