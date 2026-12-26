@@ -409,12 +409,12 @@ class TestDiseasesAPI:
 
 
 class TestSpeciesMetaConsistency:
-    """Validate that SPECIES_META matches the JS-side SPECIES array (22 species)."""
+    """Validate that SPECIES_META matches the JS-side SPECIES array (23 species)."""
 
     def test_species_meta_has_22_entries(self):
         from api.disease_store import SPECIES_META
 
-        assert len(SPECIES_META) == 22
+        assert len(SPECIES_META) == 23
 
     def test_all_expected_species_present(self):
         from api.disease_store import SPECIES_META
@@ -441,6 +441,7 @@ class TestSpeciesMetaConsistency:
             "amphibian",
             "fish",
             "cattle",
+            "sheep",
             "exotic_other",
         }
         assert set(SPECIES_META.keys()) == expected
@@ -450,7 +451,7 @@ class TestFallbackWhenDbEmpty:
     """When SQLite has no diseases, get_species_stats falls back to modules/JSON."""
 
     def test_fallback_returns_all_species(self, tmp_path, monkeypatch):
-        """Even with an empty DB, all 22 species should be returned."""
+        """Even with an empty DB, all 23 species should be returned."""
         path = str(tmp_path / "empty.db")
         init_db(path)
         import contextlib
@@ -465,9 +466,9 @@ class TestFallbackWhenDbEmpty:
         invalidate_cache()
 
         result = get_species_stats()
-        assert result["total_species"] == 22
+        assert result["total_species"] == 23
         species_ids = {s["id"] for s in result["species"]}
-        assert len(species_ids) == 22
+        assert len(species_ids) == 23
 
 
 class TestSymptomCategoriesFormatDetection:

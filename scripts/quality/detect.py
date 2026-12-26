@@ -74,7 +74,7 @@ def _overlay_by_name(species: str) -> dict:
 ALL_SPECIES = (
     "dog", "cat", "horse", "rabbit", "hamster", "guinea_pig", "chinchilla",
     "ferret", "hedgehog", "sugar_glider", "degu", "bird", "parakeet", "parrot",
-    "reptile", "tortoise", "snake", "lizard", "amphibian", "fish", "cattle", "exotic_other",
+    "reptile", "tortoise", "snake", "lizard", "amphibian", "fish", "cattle", "sheep", "exotic_other",
 )  # fmt: skip
 
 

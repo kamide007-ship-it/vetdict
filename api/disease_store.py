@@ -163,6 +163,12 @@ SPECIES_META: dict[str, dict[str, str]] = {
         "desc_ja": "第四胃変位・乳熱・乳房炎・子牛の下痢など牛の疾患",
         "desc_en": "Displaced abomasum, milk fever, mastitis, calf scours and other cattle diseases",
     },
+    "sheep": {
+        "name_ja": "羊",
+        "name_en": "Sheep",
+        "desc_ja": "捻転胃虫・腐蹄症・妊娠中毒症・ハエうじ症など羊の疾患",
+        "desc_en": "Barber's pole worm, footrot, pregnancy toxemia, flystrike and other sheep diseases",
+    },
     "exotic_other": {
         "name_ja": "その他エキゾチック",
         "name_en": "Exotic Other",
@@ -320,6 +326,7 @@ def _fallback_disease_counts() -> dict[str, int]:
             'amphibian': ('api.species.amphibian_diseases', 'DISEASES'),
             'fish': ('api.species.fish_diseases', 'DISEASES'),
             'cattle': ('api.species.cattle_diseases', 'DISEASES'),
+            'sheep': ('api.species.sheep_diseases', 'DISEASES'),
             'exotic_other': ('api.species.exotic_other_diseases', 'DISEASES'),
         }
 
@@ -376,6 +383,7 @@ def _fallback_disease_counts() -> dict[str, int]:
         "amphibian": 250,
         "fish": 106,
         "cattle": 56,
+        "sheep": 80,
         "exotic_other": 265,
     }
 

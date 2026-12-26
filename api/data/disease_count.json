@@ -1,5 +1,5 @@
 {
-  "total": 6689,
+  "total": 6769,
   "species": {
     "dog": 634,
     "cat": 555,
@@ -22,6 +22,7 @@
     "amphibian": 251,
     "fish": 106,
     "cattle": 56,
+    "sheep": 80,
     "exotic_other": 265
   }
 }

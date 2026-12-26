@@ -1037,7 +1037,7 @@ class TestSpeciesStatsEndpoint:
     def test_species_count_matches_total_species(self, client):
         payload = client.get("/api/species-stats").get_json()
         assert payload["total_species"] == len(payload["species"])
-        assert payload["total_species"] == 22
+        assert payload["total_species"] == 23
 
     def test_totals_are_non_negative_integers(self, client):
         payload = client.get("/api/species-stats").get_json()
@@ -1155,6 +1155,7 @@ class TestHusbandryEndpoint:
             "amphibian",
             "fish",
             "cattle",
+            "sheep",
             "exotic_other",
             "horse",
         ]

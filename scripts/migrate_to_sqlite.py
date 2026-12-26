@@ -42,6 +42,7 @@ SPECIES_MODULES = {
     "amphibian": "api.species.amphibian_diseases",
     "fish": "api.species.fish_diseases",
     "cattle": "api.species.cattle_diseases",
+    "sheep": "api.species.sheep_diseases",
     "degu": "api.species.degu_diseases",
     "sugar_glider": "api.species.sugar_glider_diseases",
     "exotic_other": "api.species.exotic_other_diseases",
@@ -323,6 +324,7 @@ def migrate_json_enrichments(conn) -> int:
         "Tortoise": "tortoise",
         "Fish": "fish",
         "Cattle": "cattle",
+        "Sheep": "sheep",
         "Cat": "cat",
         "Dog": "dog",
     }

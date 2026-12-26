@@ -12290,6 +12290,7 @@ def find_drugs_for_disease(species: str, disease_name: str, lang: str = "") -> L
             "amphibian": ("api.species.amphibian_diseases", "DISEASES"),
             "fish": ("api.species.fish_diseases", "DISEASES"),
             "cattle": ("api.species.cattle_diseases", "DISEASES"),
+            "sheep": ("api.species.sheep_diseases", "DISEASES"),
             "exotic_other": ("api.species.exotic_other_diseases", "DISEASES"),
         }
         sp_key = (species or "dog").lower()
@@ -12372,6 +12373,7 @@ def _build_drug_to_diseases_index() -> dict[str, list[dict]]:
         "amphibian": ("api.species.amphibian_diseases", "DISEASES"),
         "fish": ("api.species.fish_diseases", "DISEASES"),
         "cattle": ("api.species.cattle_diseases", "DISEASES"),
+        "sheep": ("api.species.sheep_diseases", "DISEASES"),
         "exotic_other": ("api.species.exotic_other_diseases", "DISEASES"),
     }
     index: dict[str, list[dict]] = {}
@@ -12449,6 +12451,7 @@ def _build_drug_to_diseases_index() -> dict[str, list[dict]]:
         "Amphibian": "amphibian",
         "Fish": "fish",
         "Cattle": "cattle",
+        "Sheep": "sheep",
         "Exotic Other": "exotic_other",
     }
     for entry in _overlay:

@@ -23,6 +23,7 @@ _GENERIC_SPECIES = [
     "amphibian",
     "fish",
     "cattle",
+    "sheep",
     "exotic_other",
 ]
 
@@ -48,6 +49,7 @@ SPECIES_LABELS = {
     "amphibian": {"ja": "両生類", "en": "Amphibian"},
     "fish": {"ja": "魚", "en": "Fish"},
     "cattle": {"ja": "牛", "en": "Cattle"},
+    "sheep": {"ja": "羊", "en": "Sheep"},
     "exotic_other": {"ja": "その他エキゾチック", "en": "Other Exotic"},
 }
 
@@ -111,6 +113,10 @@ _SPECIES_KEYWORDS_EN = [
     ("heifers", "cattle"),
     ("calf", "cattle"),
     ("calves", "cattle"),
+    ("sheep", "sheep"),
+    ("lambs", "sheep"),
+    ("ewe", "sheep"),
+    ("ewes", "sheep"),
     ("snake", "snake"),
     ("bird", "bird"),
 ]
@@ -177,6 +183,10 @@ _SPECIES_KEYWORDS_JA = [
     ("子牛", "cattle"),
     ("肉牛", "cattle"),
     ("牛", "cattle"),
+    ("子羊", "sheep"),
+    ("ひつじ", "sheep"),
+    ("ヒツジ", "sheep"),
+    ("羊", "sheep"),
 ]
 
 # Compounds where a species kanji is part of an unrelated word (false positives).
@@ -234,6 +244,26 @@ _JA_BLOCKED_COMPOUNDS = (
     "牛歩",
     "蝸牛",
     "海牛",
+    # 羊肉・羊毛・羊水など。「山羊」は別の動物。
+    "山羊",
+    "羊肉",
+    "子羊肉",
+    "羊毛",
+    "羊水",
+    "羊膜",
+    "羊皮",
+    "羊羹",
+    "羊脂",
+    "羊革",
+    "羊歯",
+    "羊腸",
+    "羊乳",
+    "羊赤血球",
+    "羊由来",
+    "ひつじ雲",
+    "羊の肉",
+    "羊のミルク",
+    "羊毛布",
 )
 
 _JA_COW_MILK = re.compile(r"牛乳(?![房頭熱])")
@@ -243,6 +273,16 @@ _EN_KEYWORD_PATTERNS = [(re.compile(r"\b" + re.escape(kw) + r"\b"), sp) for kw, 
 _EN_KEYWORD_PATTERNS.append(
     (re.compile(r"\bcows?\b(?!['\u2019]?s?[\s-]+milk\b(?! (?:fever|drop|yield|production)))"), "cattle")
 )
+# "lamb and rice", "lamb-based diet" and similar are food, not the patient.
+_EN_KEYWORD_PATTERNS.append(
+    (
+        re.compile(
+            r"\blamb\b(?!(?:[\s-]+|, )(?:and|&|or|meat|based|flavou?red?|diet|food|kibble|chops?|bones?|lung|treats?|meal|protein|recipe|formula)\b)"
+        ),
+        "sheep",
+    )
+)
+_EN_KEYWORD_PATTERNS.append((re.compile(r"\brams?\b"), "sheep"))
 
 
 def detect_species_from_text(message):

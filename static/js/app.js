@@ -1,4 +1,4 @@
-const SPECIES_ICONS={dog:"\u{1F415}",cat:"\u{1F408}",horse:"\u{1F434}",rabbit:"\u{1F407}",hamster:"\u{1F439}",guinea_pig:"\u{1F43E}",chinchilla:"\u{1F43E}",ferret:"\u{1F43E}",hedgehog:"\u{1F994}",sugar_glider:"\u{1F43E}",degu:"\u{1F43E}",bird:"\u{1F426}",parakeet:"\u{1F424}",parrot:"\u{1F99C}",reptile:"\u{1F98E}",tortoise:"\u{1F422}",snake:"\u{1F40D}",lizard:"\u{1F98E}",amphibian:"\u{1F438}",fish:"\u{1F41F}",cattle:"\u{1F404}",exotic_other:"\u{1F43E}"};
+const SPECIES_ICONS={dog:"\u{1F415}",cat:"\u{1F408}",horse:"\u{1F434}",rabbit:"\u{1F407}",hamster:"\u{1F439}",guinea_pig:"\u{1F43E}",chinchilla:"\u{1F43E}",ferret:"\u{1F43E}",hedgehog:"\u{1F994}",sugar_glider:"\u{1F43E}",degu:"\u{1F43E}",bird:"\u{1F426}",parakeet:"\u{1F424}",parrot:"\u{1F99C}",reptile:"\u{1F98E}",tortoise:"\u{1F422}",snake:"\u{1F40D}",lizard:"\u{1F98E}",amphibian:"\u{1F438}",fish:"\u{1F41F}",cattle:"\u{1F404}",sheep:"\u{1F411}",exotic_other:"\u{1F43E}"};
 
 /* ===== Admin / Pro access control ===== */
 // Admin verification handled server-side
@@ -105,7 +105,7 @@ const I18N={
     cardEmergency:"🚨 緊急プロトコル / クイックリファレンス",emergencyImportant:"⚠ 重要:",emergencyDisclaimer:"緊急時は同時並行的に対応が必要です。本プロトコルは標準的な対応の参考ですが、実際の施行には熟練した獣医師の臨床判断が必須です。各薬品の用量・投与経路は処方前に必ず再確認してください。",
     emergencyTriggerSigns:"認識すべき徴候",emergencyKeyDrugs:"主要薬剤",emergencyMonitoring:"モニタリング指標",emergencyStepsTitle:"対応プロトコル",emergencyTimeTarget:"目標時間",
     landingChatTitle:"臨床症状から鑑別診断",
-    heroTrustSpecies:"犬猫〜エキゾチック22動物種対応",heroTrustRef:"190+学術文献に基づく",heroTrustTests:"3,800+自動テスト検証済み",heroTrustOss:"オープンソース開発",
+    heroTrustSpecies:"犬猫〜エキゾチック23動物種対応",heroTrustRef:"190+学術文献に基づく",heroTrustTests:"3,800+自動テスト検証済み",heroTrustOss:"オープンソース開発",
     landingChatHint:'臨床症状を入力すると鑑別疾患リストを生成します。<br/><span style="font-size:.76rem;color:var(--gray-500)">例: 「嘔吐 食欲不振 体重減少」「polyuria polydipsia lethargy」</span>',
     heroBadge:"現役獣医師が開発 — 臨床現場の鑑別診断を支援",
     heroAudience:"獣医師・獣医学生のための臨床支援ツール",
@@ -277,7 +277,7 @@ const I18N={
     quickNavDefault:"データベースを直接閲覧",
     emptyStateSelectSpecies:"動物種を選択してください",
     emptyStateDiseaseDb:"動物種を選択すると、その種に対応する疾患データベースが表示されます",
-    emptyStateDiseaseDbHint:"または上の検索ボックスに病名を入力すると、全22動物種から横断検索できます",
+    emptyStateDiseaseDbHint:"または上の検索ボックスに病名を入力すると、全23動物種から横断検索できます",
     xspeciesSearching:"全動物種から検索中…",
     xspeciesResultsLabel:"全種横断の検索結果（種を選ばずに調べられます）",
     emptyStateDrugs:"薬品辞書は動物種に関わらず全薬品を表示できます",
@@ -340,12 +340,12 @@ const I18N={
     pricingBadge:"オープンベータ",
     pricingHeader:"全機能無料",
     pricingPeriodOriginal:"¥980/月",
-    pricingFeature1:"鑑別診断リスト生成（全22動物種）",
+    pricingFeature1:"鑑別診断リスト生成（全23動物種）",
     pricingFeature2:`疾患データベース<strong>${DISEASES_LABEL}疾患</strong>閲覧`,
     pricingFeature3:"薬品辞書<strong>600+薬品</strong>・種別投与量",
     pricingFeature4:"臨床相談チャット<strong>無制限</strong>",
     pricingFeature5:"検査値入力・疼痛スケール対応",
-    pricingFeature6:"エキゾチック含む全22動物種対応",
+    pricingFeature6:"エキゾチック含む全23動物種対応",
     pricingCtaText:"現在すべて無料でご利用中",
     pricingNote:"正式リリース後は一部機能が有料プラン（¥980/月）に移行予定です",
     signupHeading:"🔔 正式リリース時に<span style=\"color:var(--green)\">早期割引</span>で通知を受け取る",
@@ -396,7 +396,7 @@ const I18N={
     cardEmergency:"🚨 Emergency Protocols / Quick Reference",emergencyImportant:"⚠ Important:",emergencyDisclaimer:"Emergencies require simultaneous parallel actions. These protocols are standard references; actual execution requires experienced clinical judgment. Always verify drug doses and routes before administration.",
     emergencyTriggerSigns:"Recognize",emergencyKeyDrugs:"Key drugs",emergencyMonitoring:"Monitoring",emergencyStepsTitle:"Protocol",emergencyTimeTarget:"Time target",
     landingChatTitle:"Differential Diagnosis from Clinical Signs",
-    heroTrustSpecies:"22 species — from dogs & cats to exotics",heroTrustRef:"Based on 190+ academic references",heroTrustTests:"Verified by 3,800+ automated tests",heroTrustOss:"Open-source development",
+    heroTrustSpecies:"23 species — from dogs & cats to exotics",heroTrustRef:"Based on 190+ academic references",heroTrustTests:"Verified by 3,800+ automated tests",heroTrustOss:"Open-source development",
     landingChatHint:'Enter clinical signs to generate a differential diagnosis list.<br/><span style="font-size:.76rem;color:var(--gray-500)">e.g. "vomiting anorexia weight loss" "polyuria polydipsia lethargy"</span>',
     heroBadge:"Built by a practicing veterinarian — Clinical decision support",
     heroAudience:"A clinical tool for veterinarians and veterinary students",
@@ -567,7 +567,7 @@ const I18N={
     quickNavDefault:"Browse databases directly",
     emptyStateSelectSpecies:"Select a species",
     emptyStateDiseaseDb:"Select a species to view its disease database",
-    emptyStateDiseaseDbHint:"Or type a disease name in the search box above to search across all 22 species",
+    emptyStateDiseaseDbHint:"Or type a disease name in the search box above to search across all 23 species",
     xspeciesSearching:"Searching all species…",
     xspeciesResultsLabel:"Cross-species results (no species selection needed)",
     emptyStateDrugs:"The drug dictionary shows all drugs regardless of species",
@@ -630,12 +630,12 @@ const I18N={
     pricingBadge:"Open Beta",
     pricingHeader:"All features free",
     pricingPeriodOriginal:"¥980/month",
-    pricingFeature1:"Differential diagnosis list (all 22 species)",
+    pricingFeature1:"Differential diagnosis list (all 23 species)",
     pricingFeature2:`Disease database <strong>${DISEASES_LABEL} diseases</strong>`,
     pricingFeature3:"Drug dictionary <strong>600+ drugs</strong> with species-specific dosing",
     pricingFeature4:"Clinical chat <strong>unlimited</strong>",
     pricingFeature5:"Lab values & pain scale input",
-    pricingFeature6:"All 22 species (incl. exotics)",
+    pricingFeature6:"All 23 species (incl. exotics)",
     pricingCtaText:"All features currently free",
     pricingNote:"After official launch, some features will move to a paid plan (¥980/month)",
     signupHeading:"🔔 Get notified at launch with an <span style=\"color:var(--green)\">early-bird discount</span>",
@@ -1473,7 +1473,7 @@ function setupGlobalSearch(){
          見えた（ガバペンチン/デポメドロールの実機報告の経路その2）。 */
       const _order=t=>t==="disease"?0:t==="drug"?1:2;
       const _cmp=(a,b)=>((b.nameHit?1:0)-(a.nameHit?1:0))||(_order(a.type)-_order(b.type));
-      /* 全種横断: 動物種を選ばなくても全22種から疾患をヒットさせる（ローカルに無い種の疾患を補完） */
+      /* 全種横断: 動物種を選ばなくても全23種から疾患をヒットさせる（ローカルに無い種の疾患を補完） */
       if(globalSearchTypeFilter!=="drug"){
         const spFilter=globalSearchSpeciesFilter?"&species="+encodeURIComponent(globalSearchSpeciesFilter):"";
         fetchWithTimeout(`/api/diseases?q=${encodeURIComponent(rawQ)}&limit=20${spFilter}`).then(r=>r.json()).then(data=>{
@@ -1869,11 +1869,12 @@ function setDefaultStats(){
     {id:"amphibian",name:"両生類",nameEn:"Amphibian",icon:"\u{1F438}",diseases:251,drugs:19,description:"Chytrid fungus and amphibian diseases",description_ja:"カエル・イモリのツボカビ症など"},
     {id:"fish",name:"魚",nameEn:"Fish",icon:"\u{1F41F}",diseases:106,drugs:29,description:"Ich, fin rot, dropsy and aquarium fish diseases",description_ja:"白点病・尾ぐされ病・松かさ病など観賞魚の疾患"},
     {id:"cattle",name:"牛",nameEn:"Cattle",icon:"\u{1F404}",diseases:56,drugs:0,description:"Displaced abomasum, milk fever, mastitis and calf scours",description_ja:"第四胃変位・乳熱・乳房炎・子牛の下痢"},
+    {id:"sheep",name:"羊",nameEn:"Sheep",icon:"\u{1F411}",diseases:80,drugs:0,description:"Barber's pole worm, footrot, pregnancy toxemia and flystrike",description_ja:"捻転胃虫・腐蹄症・妊娠中毒症・ハエうじ症"},
     {id:"exotic_other",name:"その他エキゾチック",nameEn:"Exotic Other",icon:"\u{1F43E}",diseases:265,drugs:3,description:"Diseases of other exotic animals",description_ja:"その他のエキゾチックアニマルの疾患"},
   ];
   pendingStats={
     diseases:6525,
-    species:22,
+    species:23,
     drugs:685,
     symptoms:110,
     protocols:188
@@ -1923,13 +1924,13 @@ function renderSpeciesGrid(){
     "小動物":["rabbit","hamster","guinea_pig","chinchilla","ferret","hedgehog","sugar_glider","degu"],
     "鳥類":["bird","parakeet","parrot"],
     "爬虫類・両生類・魚":["reptile","tortoise","snake","lizard","amphibian","fish"],
-    "馬・牛・その他":["horse","cattle","exotic_other"],
+    "馬・牛・羊・その他":["horse","cattle","sheep","exotic_other"],
   }:{
     "Dogs & Cats":["dog","cat"],
     "Small Animals":["rabbit","hamster","guinea_pig","chinchilla","ferret","hedgehog","sugar_glider","degu"],
     "Birds":["bird","parakeet","parrot"],
     "Reptiles, Amphibians & Fish":["reptile","tortoise","snake","lizard","amphibian","fish"],
-    "Horses, Cattle & Other":["horse","cattle","exotic_other"],
+    "Horses, Cattle, Sheep & Other":["horse","cattle","sheep","exotic_other"],
   };
   let html="";
   for(const[groupName,ids] of Object.entries(groups)){
@@ -3888,7 +3889,7 @@ function _renderHelpGuideContent(){
     {
       title:"🩺 1. 鑑別診断（症状チェッカー）",
       steps:[
-        "対応動物種（22種）から該当する種を選択",
+        "対応動物種（23種）から該当する種を選択",
         "観察された臨床症状をチェックボックスで選択（複数可）",
         "任意：血液検査値・痛みスコア・年齢・品種を入力",
         "「鑑別診断を実行」で IDF重み付け＋特異度＋有病率補正のランキング表示",
